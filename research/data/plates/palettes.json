@@ -1,0 +1,527 @@
+[
+ {
+  "name": "Bihbahan page",
+  "ground_kind": "light",
+  "source_plates": [
+   "b4 file p241 (printed 221): Mountains and Streams, Persian miniature, Bihbahan 1398"
+  ],
+  "roles": {
+   "ground": "#C7B094",
+   "ground_2": null,
+   "sheet": "#D7CEC3",
+   "text": "#2C2823",
+   "text_on_sheet": "#2C2823",
+   "line": "#784B35",
+   "thread": "#BA7846",
+   "thread_as_text": "#6F3700",
+   "now": "#38527F"
+  },
+  "oklch": {
+   "ground": [
+    0.77,
+    0.047,
+    72.5
+   ],
+   "sheet": [
+    0.856,
+    0.018,
+    73.052
+   ],
+   "text": [
+    0.279,
+    0.011,
+    73.481
+   ],
+   "text_on_sheet": [
+    0.279,
+    0.011,
+    73.481
+   ],
+   "line": [
+    0.459,
+    0.07,
+    46.542
+   ],
+   "thread": [
+    0.632,
+    0.106,
+    56.502
+   ],
+   "thread_as_text": [
+    0.402,
+    0.099,
+    55.789
+   ],
+   "now": [
+    0.439,
+    0.081,
+    260.842
+   ]
+  },
+  "contrast": {
+   "text/ground": 7.02,
+   "text/sheet": 9.41,
+   "thread/ground": 1.72,
+   "thread_as_text/ground": 4.53,
+   "line/ground": 3.52,
+   "now/ground": 3.75
+  },
+  "changes": [
+   "text darkened #35312C -> #2C2823 for 7:1 on ground and sheet",
+   "thread used as large text: #BA7846 -> #6F3700 for 4.5:1 on the ground (the measured #BA7846 stays for fills, rules and marks)"
+  ],
+  "notes": "Largest area buff hills (35%), pale paper of the calligraphy (21%), browns 18%, ochre 8%, blue 6%, near-black 6%. Text is the black stream and ink; thread the ochre, the strongest colour; now the blue of the night sky."
+ },
+ {
+  "name": "Lorsch plaster",
+  "ground_kind": "light",
+  "source_plates": [
+   "b4 file p240 (printed 220): 9th-century fresco room, Abbey Gateway, Lorsch"
+  ],
+  "roles": {
+   "ground": "#DAC7BA",
+   "ground_2": null,
+   "sheet": "#DED0C4",
+   "text": "#252623",
+   "text_on_sheet": "#252623",
+   "line": "#795643",
+   "thread": "#845E49",
+   "thread_as_text": "#724D39",
+   "now": "#B18D7D"
+  },
+  "oklch": {
+   "ground": [
+    0.842,
+    0.028,
+    56.698
+   ],
+   "sheet": [
+    0.866,
+    0.023,
+    63.165
+   ],
+   "text": [
+    0.266,
+    0.006,
+    121.835
+   ],
+   "text_on_sheet": [
+    0.266,
+    0.006,
+    121.835
+   ],
+   "line": [
+    0.485,
+    0.055,
+    49.499
+   ],
+   "thread": [
+    0.516,
+    0.059,
+    49.918
+   ],
+   "thread_as_text": [
+    0.456,
+    0.059,
+    49.163
+   ],
+   "now": [
+    0.673,
+    0.05,
+    45.199
+   ]
+  },
+  "contrast": {
+   "text/ground": 9.32,
+   "text/sheet": 10.09,
+   "thread/ground": 3.5,
+   "thread_as_text/ground": 4.53,
+   "line/ground": 3.99,
+   "now/ground": 1.84
+  },
+  "changes": [
+   "thread used as large text: #845E49 -> #724D39 for 4.5:1 on the ground (the measured #845E49 stays for fills, rules and marks)"
+  ],
+  "notes": "The quietest praised plate (mean chroma 0.039): pale rose plaster 42%, rose-brown 33%, brown 16%, dark 8%. Accent and now are deliberately weak; the hierarchy is carried by lightness."
+ },
+ {
+  "name": "Ushak field",
+  "ground_kind": "mid",
+  "source_plates": [
+   "b4 file p223 (printed 203): Ushak carpet, 16th century",
+   "b4 file p201: Anatolian keyhole carpet (family)"
+  ],
+  "roles": {
+   "ground": "#D59462",
+   "ground_2": null,
+   "sheet": "#E4DFD3",
+   "text": "#271113",
+   "text_on_sheet": "#271113",
+   "line": "#68302D",
+   "thread": "#AE3022",
+   "thread_as_text": "#780500",
+   "now": "#41292B"
+  },
+  "oklch": {
+   "ground": [
+    0.72,
+    0.103,
+    57.784
+   ],
+   "sheet": [
+    0.904,
+    0.017,
+    88.005
+   ],
+   "text": [
+    0.211,
+    0.037,
+    14.927
+   ],
+   "text_on_sheet": [
+    0.211,
+    0.037,
+    14.927
+   ],
+   "line": [
+    0.384,
+    0.081,
+    24.72
+   ],
+   "thread": [
+    0.502,
+    0.165,
+    30.122
+   ],
+   "thread_as_text": [
+    0.362,
+    0.145,
+    30.047
+   ],
+   "now": [
+    0.311,
+    0.036,
+    13.89
+   ]
+  },
+  "contrast": {
+   "text/ground": 7.01,
+   "text/sheet": 13.43,
+   "thread/ground": 2.54,
+   "thread_as_text/ground": 4.53,
+   "line/ground": 4.02,
+   "now/ground": 5.23
+  },
+  "changes": [
+   "text darkened #41292B -> #271113 for 7:1 on ground and sheet",
+   "thread used as large text: #AE3022 -> #780500 for 4.5:1 on the ground (the measured #AE3022 stays for fills, rules and marks)"
+  ],
+  "notes": "Apricot field 43%, reds 38%, dark red-brown 9%, near-black 6%, cream 5%. Every boundary carries a thin line (thin-structure share of the reds 0.75 to 0.99)."
+ },
+ {
+  "name": "Coffee House green",
+  "ground_kind": "mid",
+  "source_plates": [
+   "b4 file p196 (printed 176): Matisse, Arab Coffee House"
+  ],
+  "roles": {
+   "ground": "#7FAC98",
+   "ground_2": null,
+   "sheet": "#C0C2A5",
+   "text": "#121913",
+   "text_on_sheet": "#121913",
+   "line": "#896F4B",
+   "thread": "#C29651",
+   "thread_as_text": "#4E3300",
+   "now": "#896F4B"
+  },
+  "oklch": {
+   "ground": [
+    0.706,
+    0.057,
+    165.658
+   ],
+   "sheet": [
+    0.805,
+    0.04,
+    110.486
+   ],
+   "text": [
+    0.204,
+    0.016,
+    148.964
+   ],
+   "text_on_sheet": [
+    0.204,
+    0.016,
+    148.964
+   ],
+   "line": [
+    0.558,
+    0.061,
+    75.04
+   ],
+   "thread": [
+    0.7,
+    0.102,
+    77.063
+   ],
+   "thread_as_text": [
+    0.344,
+    0.072,
+    76.426
+   ],
+   "now": [
+    0.558,
+    0.061,
+    75.04
+   ]
+  },
+  "contrast": {
+   "text/ground": 7.03,
+   "text/sheet": 9.8,
+   "thread/ground": 1.06,
+   "thread_as_text/ground": 4.59,
+   "line/ground": 1.86,
+   "now/ground": 1.86
+  },
+  "changes": [
+   "text darkened #343B34 -> #121913 for 7:1 on ground and sheet",
+   "thread used as large text: #C29651 -> #4E3300 for 4.5:1 on the ground (the measured #C29651 stays for fills, rules and marks)",
+   "body text reaches 7:1 on the green ground only as near-black #121913; prefer the sheet for long reading"
+  ],
+  "notes": "Measured green-turquoise 59%, ochre 18%, pale grey-green 18%, brown 3%, black 2% (his own count: green 66, white 23, ochre 9, black 2)."
+ },
+ {
+  "name": "Martinez floor",
+  "ground_kind": "mid",
+  "source_plates": [
+   "b3 file p607 (printed 593): finished Martinez terrazzo floor",
+   "b3 file p633 (printed 619): Martinez house, grey-blue wall and white trim"
+  ],
+  "roles": {
+   "ground": "#A06A4F",
+   "ground_2": null,
+   "sheet": "#D6B790",
+   "text": "#000000",
+   "text_on_sheet": "#000000",
+   "line": "#F0F3F4",
+   "thread": "#1F639B",
+   "thread_as_text": null,
+   "now": "#1F639B"
+  },
+  "oklch": {
+   "ground": [
+    0.575,
+    0.08,
+    47.23
+   ],
+   "sheet": [
+    0.797,
+    0.063,
+    73.094
+   ],
+   "text": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "text_on_sheet": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "line": [
+    0.962,
+    0.003,
+    219.533
+   ],
+   "thread": [
+    0.486,
+    0.112,
+    247.824
+   ],
+   "thread_as_text": [
+    0.12,
+    0.034,
+    250.139
+   ],
+   "now": [
+    0.486,
+    0.112,
+    247.824
+   ]
+  },
+  "contrast": {
+   "text/ground": 4.67,
+   "text/sheet": 11.04,
+   "thread/ground": 1.41,
+   "thread_as_text/ground": 4.51,
+   "line/ground": 4.03,
+   "now/ground": 1.41
+  },
+  "changes": [
+   "text darkened #3C363D -> #000000 and still only 4.67:1 on the red ground: on this mid-tone ground body text cannot reach 7:1 with any colour, so body text goes only on the sheet (11.0:1) and the ground carries large text only (4.67 >= 4.5)",
+   "the blue thread cannot be text on the red ground at 4.5:1 without turning black; use it for fills, rules and marks only"
+  ],
+  "notes": "Floor measured red 69, pale yellow 30, white 1 (his design 57:40:3; the small blue crosses fall inside the clusters). Blue, dark roof and white trim from the house plate."
+ },
+ {
+  "name": "Gawhar Shad night",
+  "ground_kind": "dark",
+  "source_plates": [
+   "b4 file p221 (printed 201): tile mosaic, Gawhar Shad (boundaries and hairlines)",
+   "b4 file p243: Darb-i-Kushk mosaic (family)"
+  ],
+  "roles": {
+   "ground": "#413B67",
+   "ground_2": "#302524",
+   "sheet": "#D7CAB7",
+   "text": "#E1D4C1",
+   "text_on_sheet": "#302524",
+   "line": "#D7CAB7",
+   "thread": "#C4723B",
+   "thread_as_text": "#EE9962",
+   "now": "#CCA46A"
+  },
+  "oklch": {
+   "ground": [
+    0.38,
+    0.074,
+    288.619
+   ],
+   "ground_2": [
+    0.277,
+    0.017,
+    24.278
+   ],
+   "sheet": [
+    0.844,
+    0.03,
+    77.515
+   ],
+   "text": [
+    0.875,
+    0.029,
+    77.526
+   ],
+   "text_on_sheet": [
+    0.277,
+    0.017,
+    24.278
+   ],
+   "line": [
+    0.844,
+    0.03,
+    77.515
+   ],
+   "thread": [
+    0.633,
+    0.125,
+    52.299
+   ],
+   "thread_as_text": [
+    0.758,
+    0.124,
+    52.717
+   ],
+   "now": [
+    0.742,
+    0.089,
+    75.955
+   ]
+  },
+  "contrast": {
+   "text/ground": 7.03,
+   "sheet_text/sheet": 9.2,
+   "thread/ground": 2.84,
+   "thread_as_text/ground": 4.58,
+   "line/ground": 6.36,
+   "now/ground": 4.44,
+   "text/ground_2": 10.16
+  },
+  "changes": [
+   "text lightened #D7CAB7 -> #E1D4C1 for 7:1 on both grounds",
+   "thread used as large text: #C4723B -> #EE9962 for 4.5:1 on the ground (the measured #C4723B stays for fills, rules and marks)"
+  ],
+  "notes": "Near-black 33%, ultramarine-violet 31%, gold-ochre 16%, pale outline 8%, grey 6%, brown 6%. Bright orange (C 0.125) sits only inside pale outlines."
+ },
+ {
+  "name": "Sala alcove",
+  "ground_kind": "dark",
+  "source_plates": [
+   "b3 file p644 (printed 630): hand-painted children's bed alcoves, Sala house"
+  ],
+  "roles": {
+   "ground": "#481214",
+   "ground_2": "#181110",
+   "sheet": "#A8D0C9",
+   "text": "#A8D0C9",
+   "text_on_sheet": "#181110",
+   "line": "#DD9453",
+   "thread": "#2F94B4",
+   "thread_as_text": "#3397B7",
+   "now": "#DD9453"
+  },
+  "oklch": {
+   "ground": [
+    0.275,
+    0.082,
+    22.326
+   ],
+   "ground_2": [
+    0.186,
+    0.012,
+    27.695
+   ],
+   "sheet": [
+    0.827,
+    0.043,
+    183.427
+   ],
+   "text": [
+    0.827,
+    0.043,
+    183.427
+   ],
+   "text_on_sheet": [
+    0.186,
+    0.012,
+    27.695
+   ],
+   "line": [
+    0.727,
+    0.12,
+    60.796
+   ],
+   "thread": [
+    0.623,
+    0.102,
+    223.494
+   ],
+   "thread_as_text": [
+    0.633,
+    0.101,
+    223.444
+   ],
+   "now": [
+    0.727,
+    0.12,
+    60.796
+   ]
+  },
+  "contrast": {
+   "text/ground": 9.13,
+   "sheet_text/sheet": 11.12,
+   "thread/ground": 4.38,
+   "thread_as_text/ground": 4.56,
+   "line/ground": 6.15,
+   "now/ground": 6.15,
+   "text/ground_2": 11.12
+  },
+  "changes": [
+   "thread used as large text: #2F94B4 -> #3397B7 for 4.5:1 on the ground (the measured #2F94B4 stays for fills, rules and marks)"
+  ],
+  "notes": "Deep red 33%, near-black 27%, bright red 23% (C 0.17), turquoise 6%, blue 5%, pale aqua 3%, orange 3%. His own built room, a dark ground carried by red rather than blue."
+ }
+]

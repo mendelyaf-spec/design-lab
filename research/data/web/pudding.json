@@ -1,0 +1,1422 @@
+{
+ "name": "The Pudding",
+ "slug": "pudding",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://pudding.cool/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgb(255, 255, 255)",
+     "w": 1440,
+     "text": "Skip to main content\n\nA digital publicat"
+    },
+    "bodyBgChain": {
+     "body": "rgb(255, 255, 255)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": null,
+    "h2": null,
+    "h3": {
+     "tag": "h3",
+     "font": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+     "size": "32px",
+     "weight": "500",
+     "lh": "32px",
+     "ls": "-0.8px",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 394,
+     "text": "dear santa"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+     "size": "12.8px",
+     "weight": "500",
+     "lh": "17.92px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 140,
+     "text": ""
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Atlas Grotesk\", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 365,
+     "text": "We pour our heart into these stories, bu",
+     "parentW": 365,
+     "chars": 166
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 394,
+     "text": "dear santa\n\nAn analysis of 52,109 letter"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Atlas Grotesk\", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 226,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+     "size": "12.8px",
+     "weight": "400",
+     "lh": "12.8px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 102,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 6786
+    },
+    "maxContainerW": 1280,
+    "mainW": 1280,
+    "rootProps": {
+     "--color-black": "#000000",
+     "--color-white": "#ffffff",
+     "--color-gray-50": "rgb(247, 247, 247)",
+     "--color-gray-100": "rgb(239, 239, 239)",
+     "--color-gray-200": "rgb(223, 223, 223)",
+     "--color-gray-300": "rgb(202, 202, 202)",
+     "--color-gray-400": "rgb(168, 168, 168)",
+     "--color-gray-500": "rgb(135, 135, 135)",
+     "--color-gray-600": "rgb(109, 109, 109)",
+     "--color-gray-700": "rgb(78, 78, 78)",
+     "--color-gray-800": "rgb(55, 55, 55)",
+     "--color-gray-900": "rgb(38, 38, 38)",
+     "--color-gray-1000": "rgb(25, 25, 25)",
+     "--color-purple": "#a239ca",
+     "--color-electric-green": "#3AE660",
+     "--color-blue": "#4717f6",
+     "--color-green": "#3AE660",
+     "--color-red": "#ff533d",
+     "--color-yellow": "#e5e338",
+     "--12px": ".75rem",
+     "--14px": ".875rem",
+     "--16px": "1rem",
+     "--18px": "1.125rem",
+     "--20px": "1.25rem",
+     "--22px": "1.375rem",
+     "--24px": "1.5rem",
+     "--28px": "1.75rem",
+     "--32px": "2rem",
+     "--36px": "2.25rem",
+     "--40px": "2.5rem",
+     "--44px": "2.75rem",
+     "--48px": "3rem",
+     "--56px": "3.5rem",
+     "--64px": "4rem",
+     "--80px": "5rem",
+     "--96px": "6rem",
+     "--112px": "7rem",
+     "--128px": "8rem",
+     "--sans": "\"Atlas Grotesk\", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+     "--serif": "\"Gooper SemiCondensed\", Iowan Old Style, Times New Roman, Times, serif",
+     "--mono": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+     "--z-bottom": "-100",
+     "--z-middle": "0",
+     "--z-top": "100",
+     "--z-overlay": "1000",
+     "--border-radius": "3px",
+     "--font-body": "var(--serif)",
+     "--font-form": "var(--mono)",
+     "--color-bg": "var(--color-gray-1000)",
+     "--color-fg": "var(--color-gray-100)",
+     "--color-primary": "var(--color-gray-1000)",
+     "--color-link": "var(--color-gray-100)",
+     "--color-secondary-gray": "var(--color-gray-400)",
+     "--color-link-hover": "var(--color-gray-400)",
+     "--color-focus": "var(--color-electric-green)",
+     "--color-mark": "var(--color-yellow)",
+     "--color-selection": "var(--color-gray-300)",
+     "--color-border": "var(--color-gray-700)",
+     "--color-button-bg": "var(--color-gray-100)",
+     "--color-button-fg": "var(--color-gray-900)",
+     "--color-button-hover": "var(--color-gray-300)",
+     "--color-input-bg": "var(--color-gray-900)",
+     "--color-input-fg": "var(--color-gray-50)",
+     "--color-placeholder": "var(--color-gray-400)",
+     "--color-default-story-bg": "var(--color-gray-800)",
+     "--font-size-giant": "clamp(3rem, 4vw, 5rem)",
+     "--font-size-large": "clamp(1.5rem, 2.5vw, 2.5rem)",
+     "--font-size-medium": "clamp(1rem, 1.75vw, 1.5rem)",
+     "--font-size-small": "clamp(15px, 1.25vw, 1rem)",
+     "--font-size-xsmall": "clamp(12px, 1vw, .8rem)",
+     "--font-weight-bold": "900",
+     "--font-weight-normal": "400",
+     "--font-weight-thin": "100",
+     "--margin": "16px",
+     "--width-column-wide": "1280px",
+     "--width-column-regular": "720px",
+     "--width-padded": "80vw",
+     "--margin-left": "10vw",
+     "--width-padded-mobile": "90vw",
+     "--margin-left-mobile": "5vw",
+     "--left-tilt": "-2deg",
+     "--right-tilt": "2deg",
+     "--left-tilt-double": "-4deg",
+     "--right-tilt-double": "4deg",
+     "--transition-fast": ".1s",
+     "--transition-medium": ".2s",
+     "--transition-slow": ".5s",
+     "--transition-ease": "ease-in",
+     "--fade": "linear-gradient(180deg, rgba(25, 25, 25, 0) 0%, rgba(25, 25, 25, .8) 30%, rgba(2",
+     "--1s": "1s"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://pudding.cool/_app/immutable/assets/0.C2Vp5USR.css",
+     "https://pudding.cool/_app/immutable/assets/Story.C1ahabKR.css",
+     "https://pudding.cool/_app/immutable/assets/2.DkyQtU2H.css",
+     "https://pudding.cool/_app/immutable/assets/Filters.DX9ElI68.css",
+     "https://pudding.cool/_app/immutable/assets/Stories.E6MWasA7.css",
+     "https://pudding.cool/_app/immutable/assets/HeroText.DbGaW3nx.css",
+     "https://pudding.cool/_app/immutable/assets/1.DUhG7jci.css"
+    ],
+    "elements": 694,
+    "computedTransitions": {
+     "0.25s, 0.25s | ease, ease": 92,
+     "0.2s, 0.2s | ease, ease": 1,
+     "0.1s | ease": 6,
+     "0.25s | ease": 3
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://gc.zgo.at/count.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "Atlas Grotesk",
+     "Atlas Typewriter",
+     "Gooper SemiCondensed"
+    ]
+   },
+   "inlineLen": 0,
+   "anims": [
+    {
+     "at": "load",
+     "anims": [
+      {
+       "type": "Animation",
+       "name": "",
+       "dur": 500,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "Animation",
+       "name": "",
+       "dur": 500,
+       "easing": "linear",
+       "delay": 0
+      }
+     ]
+    },
+    {
+     "at": "hover nav a, header a",
+     "anims": [
+      {
+       "type": "CSSTransition",
+       "name": "transform",
+       "dur": 250,
+       "easing": "ease",
+       "delay": 0
+      }
+     ]
+    },
+    {
+     "at": "hover main a, article a, a[href*=collection], a[href*=object], a[href*=blog], li a",
+     "anims": [
+      {
+       "type": "CSSTransition",
+       "name": "transform",
+       "dur": 250,
+       "easing": "ease",
+       "delay": 0
+      },
+      {
+       "type": "CSSTransition",
+       "name": "transform",
+       "dur": 250,
+       "easing": "ease",
+       "delay": 0
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     65.8
+    ],
+    [
+     "#951f1f",
+     8.0
+    ],
+    [
+     "#fcfbf9",
+     5.8
+    ],
+    [
+     "#4445ed",
+     4.9
+    ],
+    [
+     "#93c46a",
+     4.8
+    ],
+    [
+     "#e7e6e5",
+     3.0
+    ],
+    [
+     "#f9f6f5",
+     2.6
+    ],
+    [
+     "#a18081",
+     2.3
+    ],
+    [
+     "#fdfffe",
+     1.8
+    ],
+    [
+     "#f9fbfa",
+     0.5
+    ],
+    [
+     "#fffffd",
+     0.4
+    ],
+    [
+     "#fafbf1",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "story",
+   "url": "https://pudding.cool/2026/11/pi",
+   "status": 200,
+   "fullErr": "TimeoutError: page.screenshot: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - takin",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-story-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-story-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "oklch(1 0 0)",
+     "w": 1440,
+     "text": "Skip to main content\nBOSS BUTTON\nFRIEND "
+    },
+    "bodyBgChain": {
+     "body": "oklch(1 0 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "144px",
+     "weight": "700",
+     "lh": "129.6px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1108,
+     "text": "The Afterlife of Pi"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "115.2px",
+     "weight": "700",
+     "lh": "132.48px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 800,
+     "text": "1853"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "64px",
+     "weight": "700",
+     "lh": "73.6px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 800,
+     "text": "References"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "32px",
+     "weight": "400",
+     "lh": "48px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 800,
+     "text": "Today, the record for the most calculate",
+     "parentW": 800,
+     "chars": 513
+    },
+    "link": {
+     "tag": "a",
+     "font": "Arial, sans-serif",
+     "size": "14px",
+     "weight": "400",
+     "lh": "21px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Introduction"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 160,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "Arial",
+     "size": "14px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(239, 239, 239)",
+     "w": 116,
+     "text": "BOSS BUTTON"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 54843
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--category-blue": "#47a",
+     "--category-red": "#e67",
+     "--category-green": "#283",
+     "--category-yellow": "#cb4",
+     "--category-cyan": "#6ce",
+     "--category-purple": "#a37",
+     "--category-gray": "#bbb",
+     "--color-black": "oklch(0% 0 0)",
+     "--color-white": "oklch(100% 0 0)",
+     "--color-gray-50": "oklch(98.5% 0 0)",
+     "--color-gray-100": "oklch(97% 0 0)",
+     "--color-gray-200": "oklch(92.2% 0 0)",
+     "--color-gray-300": "oklch(87% 0 0)",
+     "--color-gray-400": "oklch(70.8% 0 0)",
+     "--color-gray-500": "oklch(55.6% 0 0)",
+     "--color-gray-600": "oklch(43.9% 0 0)",
+     "--color-gray-700": "oklch(37.1% 0 0)",
+     "--color-gray-800": "oklch(26.9% 0 0)",
+     "--color-gray-900": "oklch(20.5% 0 0)",
+     "--color-gray-950": "oklch(14.5% 0 0)",
+     "--color-blue": "#00e",
+     "--color-purple": "#551a8b",
+     "--color-yellow": "#ff0",
+     "--color-red": "#e00",
+     "--color-fg-a4": "#595959",
+     "--color-fg-a3": "#767676",
+     "--color-fg-a2": "#949494",
+     "--12px": ".75rem",
+     "--14px": ".875rem",
+     "--16px": "1rem",
+     "--18px": "1.125rem",
+     "--20px": "1.25rem",
+     "--22px": "1.375rem",
+     "--24px": "1.5rem",
+     "--28px": "1.75rem",
+     "--32px": "2rem",
+     "--36px": "2.25rem",
+     "--40px": "2.5rem",
+     "--44px": "2.75rem",
+     "--48px": "3rem",
+     "--56px": "3.5rem",
+     "--64px": "4rem",
+     "--80px": "5rem",
+     "--96px": "6rem",
+     "--112px": "7rem",
+     "--128px": "8rem",
+     "--144px": "9rem",
+     "--160px": "10rem",
+     "--font-sans": "Arial, sans-serif",
+     "--font-serif": "Times New Roman, Times, serif",
+     "--font-mono": "Menlo, Consolas, Monaco, monospace",
+     "--z-bottom": "-1",
+     "--z-base": "1",
+     "--z-top": "10",
+     "--z-overlay": "100",
+     "--z-modal": "1000",
+     "--font-body": "var(--font-serif)",
+     "--font-form": "var(--font-sans)",
+     "--radius-xs": ".125rem",
+     "--radius-sm": ".25rem",
+     "--radius-md": ".5rem",
+     "--radius-lg": "1rem",
+     "--color-bg": "var(--color-white)",
+     "--color-fg": "var(--color-black)",
+     "--color-primary": "var(--color-red)",
+     "--color-link": "var(--color-blue)",
+     "--color-link-hover": "var(--color-blue)",
+     "--color-link-active": "var(--color-red)",
+     "--color-link-visited": "var(--color-purple)",
+     "--color-mark": "var(--color-yellow)",
+     "--fs-small": "var(--18px)",
+     "--spacing": "4rem",
+     "--1s": "1s"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://pudding.cool/2026/11/pi/_app/immutable/assets/0.Dho4Kyy1.css",
+     "https://pudding.cool/2026/11/pi/_app/immutable/assets/2.GALsCDCr.css"
+    ],
+    "elements": 4233,
+    "computedTransitions": {
+     "0.25s, 0.25s | ease, ease": 3,
+     "0.25s | ease": 2
+    },
+    "computedAnimations": {
+     "svelte-1648rxg-tick-a 12s | ease": 2,
+     "svelte-1648rxg-tick-b 12s | ease": 1,
+     "svelte-1648rxg-tick-c 12s | ease": 1,
+     "svelte-1648rxg-tick-d 12s | ease": 1,
+     "svelte-1648rxg-tick-pi 12s | ease": 1,
+     "svelte-1648rxg-clone-a 12s | ease": 1,
+     "svelte-1648rxg-clone-b 12s | ease": 1,
+     "svelte-1648rxg-clone-c 12s | ease": 1,
+     "svelte-1648rxg-wheel 12s | ease": 1,
+     "svelte-1648rxg-unwrap 12s | ease": 1,
+     "svelte-1648rxg-trace 12s | ease": 1
+    },
+    "vtn": 1,
+    "scripts": [
+     "https://gc.zgo.at/count.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": []
+   },
+   "inlineLen": 0,
+   "anims": [
+    {
+     "at": "load",
+     "anims": [
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-tick-a",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-tick-a",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-tick-b",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-tick-c",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-tick-d",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-tick-pi",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-clone-a",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-clone-b",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-clone-c",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-wheel",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-unwrap",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "svelte-1648rxg-trace",
+       "dur": 12000,
+       "easing": "linear",
+       "delay": 0
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     96.1
+    ],
+    [
+     "#000000",
+     1.0
+    ],
+    [
+     "#efefef",
+     0.7
+    ],
+    [
+     "#959292",
+     0.5
+    ],
+    [
+     "#767070",
+     0.4
+    ],
+    [
+     "#282828",
+     0.4
+    ],
+    [
+     "#cecccc",
+     0.3
+    ],
+    [
+     "#fafafa",
+     0.2
+    ],
+    [
+     "#030303",
+     0.2
+    ],
+    [
+     "#eeeded",
+     0.1
+    ],
+    [
+     "#a92c2c",
+     0.1
+    ],
+    [
+     "#feefef",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://pudding.cool/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgb(255, 255, 255)",
+     "w": 412,
+     "text": "Skip to main content\n\nA digital publicat"
+    },
+    "bodyBgChain": {
+     "body": "rgb(255, 255, 255)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": null,
+    "h2": null,
+    "h3": {
+     "tag": "h3",
+     "font": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+     "size": "24.72px",
+     "weight": "500",
+     "lh": "24.72px",
+     "ls": "-0.8px",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "dear santa"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+     "size": "12px",
+     "weight": "500",
+     "lh": "16.8px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 140,
+     "text": ""
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Atlas Grotesk\", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+     "size": "14px",
+     "weight": "400",
+     "lh": "19.6px",
+     "ls": "normal",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 166,
+     "text": "We pour our heart into these stories, bu",
+     "parentW": 166,
+     "chars": 166
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Gooper SemiCondensed\", \"Iowan Old Style\", \"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "dear santa\n\nAn analysis of 52,109 letter"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Atlas Grotesk\", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(38, 38, 38)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 185,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+     "size": "12px",
+     "weight": "400",
+     "lh": "12px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 102,
+     "text": ""
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 17975
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--color-black": "#000000",
+     "--color-white": "#ffffff",
+     "--color-gray-50": "rgb(247, 247, 247)",
+     "--color-gray-100": "rgb(239, 239, 239)",
+     "--color-gray-200": "rgb(223, 223, 223)",
+     "--color-gray-300": "rgb(202, 202, 202)",
+     "--color-gray-400": "rgb(168, 168, 168)",
+     "--color-gray-500": "rgb(135, 135, 135)",
+     "--color-gray-600": "rgb(109, 109, 109)",
+     "--color-gray-700": "rgb(78, 78, 78)",
+     "--color-gray-800": "rgb(55, 55, 55)",
+     "--color-gray-900": "rgb(38, 38, 38)",
+     "--color-gray-1000": "rgb(25, 25, 25)",
+     "--color-purple": "#a239ca",
+     "--color-electric-green": "#3AE660",
+     "--color-blue": "#4717f6",
+     "--color-green": "#3AE660",
+     "--color-red": "#ff533d",
+     "--color-yellow": "#e5e338",
+     "--12px": ".75rem",
+     "--14px": ".875rem",
+     "--16px": "1rem",
+     "--18px": "1.125rem",
+     "--20px": "1.25rem",
+     "--22px": "1.375rem",
+     "--24px": "1.5rem",
+     "--28px": "1.75rem",
+     "--32px": "2rem",
+     "--36px": "2.25rem",
+     "--40px": "2.5rem",
+     "--44px": "2.75rem",
+     "--48px": "3rem",
+     "--56px": "3.5rem",
+     "--64px": "4rem",
+     "--80px": "5rem",
+     "--96px": "6rem",
+     "--112px": "7rem",
+     "--128px": "8rem",
+     "--sans": "\"Atlas Grotesk\", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+     "--serif": "\"Gooper SemiCondensed\", Iowan Old Style, Times New Roman, Times, serif",
+     "--mono": "\"Atlas Typewriter\", Menlo, Consolas, Monaco, monospace",
+     "--z-bottom": "-100",
+     "--z-middle": "0",
+     "--z-top": "100",
+     "--z-overlay": "1000",
+     "--border-radius": "3px",
+     "--font-body": "var(--serif)",
+     "--font-form": "var(--mono)",
+     "--color-bg": "var(--color-gray-1000)",
+     "--color-fg": "var(--color-gray-100)",
+     "--color-primary": "var(--color-gray-1000)",
+     "--color-link": "var(--color-gray-100)",
+     "--color-secondary-gray": "var(--color-gray-400)",
+     "--color-link-hover": "var(--color-gray-400)",
+     "--color-focus": "var(--color-electric-green)",
+     "--color-mark": "var(--color-yellow)",
+     "--color-selection": "var(--color-gray-300)",
+     "--color-border": "var(--color-gray-700)",
+     "--color-button-bg": "var(--color-gray-100)",
+     "--color-button-fg": "var(--color-gray-900)",
+     "--color-button-hover": "var(--color-gray-300)",
+     "--color-input-bg": "var(--color-gray-900)",
+     "--color-input-fg": "var(--color-gray-50)",
+     "--color-placeholder": "var(--color-gray-400)",
+     "--color-default-story-bg": "var(--color-gray-800)",
+     "--font-size-giant": "clamp(3rem, 4vw, 5rem)",
+     "--font-size-large": "clamp(1.5rem, 2.5vw, 2.5rem)",
+     "--font-size-medium": "clamp(1rem, 1.75vw, 1.5rem)",
+     "--font-size-small": "clamp(15px, 1.25vw, 1rem)",
+     "--font-size-xsmall": "clamp(12px, 1vw, .8rem)",
+     "--font-weight-bold": "900",
+     "--font-weight-normal": "400",
+     "--font-weight-thin": "100",
+     "--margin": "16px",
+     "--width-column-wide": "1280px",
+     "--width-column-regular": "720px",
+     "--width-padded": "80vw",
+     "--margin-left": "10vw",
+     "--width-padded-mobile": "90vw",
+     "--margin-left-mobile": "5vw",
+     "--left-tilt": "-2deg",
+     "--right-tilt": "2deg",
+     "--left-tilt-double": "-4deg",
+     "--right-tilt-double": "4deg",
+     "--transition-fast": ".1s",
+     "--transition-medium": ".2s",
+     "--transition-slow": ".5s",
+     "--transition-ease": "ease-in",
+     "--fade": "linear-gradient(180deg, rgba(25, 25, 25, 0) 0%, rgba(25, 25, 25, .8) 30%, rgba(2",
+     "--1s": "1s"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://pudding.cool/_app/immutable/assets/0.C2Vp5USR.css",
+     "https://pudding.cool/_app/immutable/assets/Story.C1ahabKR.css",
+     "https://pudding.cool/_app/immutable/assets/2.DkyQtU2H.css",
+     "https://pudding.cool/_app/immutable/assets/Filters.DX9ElI68.css",
+     "https://pudding.cool/_app/immutable/assets/Stories.E6MWasA7.css",
+     "https://pudding.cool/_app/immutable/assets/HeroText.DbGaW3nx.css",
+     "https://pudding.cool/_app/immutable/assets/1.DUhG7jci.css"
+    ],
+    "elements": 694,
+    "computedTransitions": {
+     "0.25s, 0.25s | ease, ease": 92,
+     "0.2s, 0.2s | ease, ease": 1,
+     "0.1s | ease": 6,
+     "0.25s | ease": 3
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://gc.zgo.at/count.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "Atlas Grotesk",
+     "Atlas Typewriter",
+     "Gooper SemiCondensed"
+    ]
+   },
+   "inlineLen": 0,
+   "palette12": [
+    [
+     "#ffffff",
+     58.5
+    ],
+    [
+     "#93c469",
+     13.3
+    ],
+    [
+     "#7a3333",
+     7.8
+    ],
+    [
+     "#f3f4f5",
+     4.0
+    ],
+    [
+     "#fdfdfe",
+     3.7
+    ],
+    [
+     "#fbfbfb",
+     3.4
+    ],
+    [
+     "#aa7d7d",
+     2.4
+    ],
+    [
+     "#e6e2e3",
+     2.3
+    ],
+    [
+     "#c3c4c3",
+     2.3
+    ],
+    [
+     "#cdcfce",
+     1.2
+    ],
+    [
+     "#fffffd",
+     0.6
+    ],
+    [
+     "#fdfffe",
+     0.3
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "story",
+   "url": "https://pudding.cool/2026/11/pi",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-story-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pudding-story-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "oklch(1 0 0)",
+     "w": 412,
+     "text": "Skip to main content\nCONTENTS\n\nThis stor"
+    },
+    "bodyBgChain": {
+     "body": "oklch(1 0 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "41.2px",
+     "weight": "700",
+     "lh": "37.08px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 317,
+     "text": "The Afterlife of Pi"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "48px",
+     "weight": "700",
+     "lh": "55.2px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "1853"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "32.96px",
+     "weight": "700",
+     "lh": "37.904px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "References"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "20px",
+     "weight": "400",
+     "lh": "30px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "Today, the record for the most calculate",
+     "parentW": 380,
+     "chars": 513
+    },
+    "link": {
+     "tag": "a",
+     "font": "Arial, sans-serif",
+     "size": "14px",
+     "weight": "400",
+     "lh": "21px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Introduction"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Times New Roman\", Times, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "oklch(0 0 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 160,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "Arial",
+     "size": "14px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(239, 239, 239)",
+     "w": 0,
+     "text": "BOSS BUTTON"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 38077
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--category-blue": "#47a",
+     "--category-red": "#e67",
+     "--category-green": "#283",
+     "--category-yellow": "#cb4",
+     "--category-cyan": "#6ce",
+     "--category-purple": "#a37",
+     "--category-gray": "#bbb",
+     "--color-black": "oklch(0% 0 0)",
+     "--color-white": "oklch(100% 0 0)",
+     "--color-gray-50": "oklch(98.5% 0 0)",
+     "--color-gray-100": "oklch(97% 0 0)",
+     "--color-gray-200": "oklch(92.2% 0 0)",
+     "--color-gray-300": "oklch(87% 0 0)",
+     "--color-gray-400": "oklch(70.8% 0 0)",
+     "--color-gray-500": "oklch(55.6% 0 0)",
+     "--color-gray-600": "oklch(43.9% 0 0)",
+     "--color-gray-700": "oklch(37.1% 0 0)",
+     "--color-gray-800": "oklch(26.9% 0 0)",
+     "--color-gray-900": "oklch(20.5% 0 0)",
+     "--color-gray-950": "oklch(14.5% 0 0)",
+     "--color-blue": "#00e",
+     "--color-purple": "#551a8b",
+     "--color-yellow": "#ff0",
+     "--color-red": "#e00",
+     "--color-fg-a4": "#595959",
+     "--color-fg-a3": "#767676",
+     "--color-fg-a2": "#949494",
+     "--12px": ".75rem",
+     "--14px": ".875rem",
+     "--16px": "1rem",
+     "--18px": "1.125rem",
+     "--20px": "1.25rem",
+     "--22px": "1.375rem",
+     "--24px": "1.5rem",
+     "--28px": "1.75rem",
+     "--32px": "2rem",
+     "--36px": "2.25rem",
+     "--40px": "2.5rem",
+     "--44px": "2.75rem",
+     "--48px": "3rem",
+     "--56px": "3.5rem",
+     "--64px": "4rem",
+     "--80px": "5rem",
+     "--96px": "6rem",
+     "--112px": "7rem",
+     "--128px": "8rem",
+     "--144px": "9rem",
+     "--160px": "10rem",
+     "--font-sans": "Arial, sans-serif",
+     "--font-serif": "Times New Roman, Times, serif",
+     "--font-mono": "Menlo, Consolas, Monaco, monospace",
+     "--z-bottom": "-1",
+     "--z-base": "1",
+     "--z-top": "10",
+     "--z-overlay": "100",
+     "--z-modal": "1000",
+     "--font-body": "var(--font-serif)",
+     "--font-form": "var(--font-sans)",
+     "--radius-xs": ".125rem",
+     "--radius-sm": ".25rem",
+     "--radius-md": ".5rem",
+     "--radius-lg": "1rem",
+     "--color-bg": "var(--color-white)",
+     "--color-fg": "var(--color-black)",
+     "--color-primary": "var(--color-red)",
+     "--color-link": "var(--color-blue)",
+     "--color-link-hover": "var(--color-blue)",
+     "--color-link-active": "var(--color-red)",
+     "--color-link-visited": "var(--color-purple)",
+     "--color-mark": "var(--color-yellow)",
+     "--fs-small": "var(--18px)",
+     "--spacing": "4rem",
+     "--1s": "1s"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://pudding.cool/2026/11/pi/_app/immutable/assets/0.Dho4Kyy1.css",
+     "https://pudding.cool/2026/11/pi/_app/immutable/assets/2.GALsCDCr.css"
+    ],
+    "elements": 4224,
+    "computedTransitions": {
+     "0.25s, 0.25s | ease, ease": 3,
+     "0.25s | ease": 2
+    },
+    "computedAnimations": {
+     "svelte-1648rxg-tick-a 12s | ease": 2,
+     "svelte-1648rxg-tick-b 12s | ease": 1,
+     "svelte-1648rxg-tick-c 12s | ease": 1,
+     "svelte-1648rxg-tick-d 12s | ease": 1,
+     "svelte-1648rxg-tick-pi 12s | ease": 1,
+     "svelte-1648rxg-clone-a 12s | ease": 1,
+     "svelte-1648rxg-clone-b 12s | ease": 1,
+     "svelte-1648rxg-clone-c 12s | ease": 1,
+     "svelte-1648rxg-wheel 12s | ease": 1,
+     "svelte-1648rxg-unwrap 12s | ease": 1,
+     "svelte-1648rxg-trace 12s | ease": 1
+    },
+    "vtn": 1,
+    "scripts": [
+     "https://gc.zgo.at/count.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": []
+   },
+   "inlineLen": 0,
+   "palette12": [
+    [
+     "#ffffff",
+     89.0
+    ],
+    [
+     "#efefef",
+     1.9
+    ],
+    [
+     "#000000",
+     1.8
+    ],
+    [
+     "#fdfdfd",
+     1.2
+    ],
+    [
+     "#666363",
+     1.1
+    ],
+    [
+     "#2f2020",
+     1.0
+    ],
+    [
+     "#8e8e8e",
+     0.9
+    ],
+    [
+     "#e7e7e7",
+     0.8
+    ],
+    [
+     "#cdcccc",
+     0.8
+    ],
+    [
+     "#aeaaaa",
+     0.6
+    ],
+    [
+     "#f7f7f7",
+     0.5
+    ],
+    [
+     "#f2f1f1",
+     0.3
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 87353,
+  "cubicBezier": [
+   [
+    "cubic-bezier(.55, 0, 1, .45)",
+    2
+   ],
+   [
+    "cubic-bezier(.65,0,.35,1)",
+    1
+   ]
+  ],
+  "linearFn": 0,
+  "transitionDur": [
+   [
+    "1s",
+    98
+   ],
+   [
+    ".1s",
+    2
+   ],
+   [
+    ".3s",
+    2
+   ]
+  ],
+  "animationDur": [],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 4,
+  "clampFont": [
+   [
+    "clamp(var(--24px, 24px),6vw,var(--28px, 28px))",
+    1
+   ],
+   [
+    "clamp(var(--20px, 20px),6vw,var(--24px, 24px))",
+    1
+   ],
+   [
+    "clamp(var(--16px),4vw,var(--20px, 20px))",
+    1
+   ],
+   [
+    "clamp(var(--24px, 24px),2.75vw,var(--32px, 32px))",
+    1
+   ],
+   [
+    "clamp(var(--24px,24px), 6vw, var(--28px,28px))",
+    1
+   ],
+   [
+    "clamp(var(--20px,20px), 6vw, var(--24px,24px))",
+    1
+   ],
+   [
+    "clamp(var(--16px), 4vw, var(--20px,20px))",
+    1
+   ],
+   [
+    "clamp(var(--24px,24px), 2.75vw, var(--32px,32px))",
+    1
+   ],
+   [
+    "clamp(var(--32px), 10vw, var(--160px))",
+    1
+   ],
+   [
+    "clamp(var(--20px), 3vw, var(--32px))",
+    1
+   ]
+  ],
+  "maxWidths": [
+   [
+    "160px",
+    4
+   ],
+   [
+    "180px",
+    4
+   ],
+   [
+    "25em",
+    3
+   ],
+   [
+    "300px",
+    2
+   ],
+   [
+    "900px",
+    2
+   ],
+   [
+    "320px",
+    2
+   ],
+   [
+    "200px",
+    2
+   ],
+   [
+    "45rem",
+    2
+   ],
+   [
+    "360px",
+    1
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "150px",
+    1
+   ],
+   [
+    "16em",
+    1
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://pudding.cool/_app/immutable/assets/0.C2Vp5USR.css",
+  "https://pudding.cool/_app/immutable/assets/Story.C1ahabKR.css",
+  "https://pudding.cool/_app/immutable/assets/2.DkyQtU2H.css",
+  "https://pudding.cool/_app/immutable/assets/Filters.DX9ElI68.css",
+  "https://pudding.cool/_app/immutable/assets/Stories.E6MWasA7.css",
+  "https://pudding.cool/_app/immutable/assets/HeroText.DbGaW3nx.css",
+  "https://pudding.cool/_app/immutable/assets/1.DUhG7jci.css",
+  "inline:home:desk",
+  "https://pudding.cool/2026/11/pi/_app/immutable/assets/0.Dho4Kyy1.css",
+  "https://pudding.cool/2026/11/pi/_app/immutable/assets/2.GALsCDCr.css",
+  "inline:story:desk",
+  "inline:home:phone",
+  "inline:story:phone"
+ ]
+}

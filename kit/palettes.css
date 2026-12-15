@@ -1,0 +1,92 @@
+/* Design lab palettes. Each sets the same colour roles, so any lab page can be shown in any of them:
+   --ground (the frame), --sheet (where reading happens), --band (the deep field: top line, player, rail), --thread (the one strong
+   colour, small), --now (the brightest point: what matters this moment), --hair (boundaries), with --on-* for text on each.
+   Martinez is the default: the only one inside the measured ranges of Alexander's colour plates (fields of about 50, 23, 11, 10, 6 %).
+   From the Rabbi Yaffe lectures lab, 2026-12-10 (research/notes/alexander_colour_plates_measured.md). */
+:root,[data-pal=bound]{
+  --ground:#20304A;--ground-2:#2A3C5A;--ground-3:#17243A;--on-ground:#EFE9D8;--on-ground-2:#AAB4C6;--line-ground:rgba(239,233,216,.17);
+  --sheet:#F8F6EF;--sheet-2:#EFECE2;--on-sheet:#1B2231;--on-sheet-2:#56607A;--line-sheet:#D9D4C4;
+  --thread:#CBA552;--thread-2:#E6CD8B;--thread-sheet:#86661C;--link:#27457F;--now:#A4372C;
+  --a:#234A3C;--e:#20304A;--w:#4B2739;
+  --band:#17243A;--on-band:#EFE9D8;--on-band-2:#AAB4C6;--line-band:rgba(239,233,216,.16);--on-thread:#17243A;
+  --shadow:0 1px 0 rgba(255,255,255,.55) inset,0 22px 44px -22px rgba(6,12,26,.7),0 3px 8px rgba(6,12,26,.28);
+  --hair:color-mix(in srgb,var(--thread) 58%,transparent);
+  color-scheme:light;
+}
+/* Tallit: wool white, dark bands, one blue thread. No sheets against cloth: structure comes from bands. */
+[data-pal=tallit]{
+  --ground:#F0EFE9;--ground-2:#E6E4DC;--ground-3:#FAF9F5;--on-ground:#14171F;--on-ground-2:#555B6B;--line-ground:rgba(20,23,31,.16);
+  --sheet:#FFFFFF;--sheet-2:#F3F2EC;--on-sheet:#14171F;--on-sheet-2:#555B6B;--line-sheet:#D8D6CC;
+  --thread:#2C4FA3;--thread-2:#6D88CC;--thread-sheet:#2C4FA3;--link:#2C4FA3;--now:#14171F;
+  --a:#1F3B2E;--e:#2C4FA3;--w:#5A2D56;
+  --band:#14171F;--on-band:#F0EFE9;--on-band-2:#A8ADBA;--line-band:rgba(240,239,233,.18);--on-thread:#FFFFFF;
+  --shadow:0 0 0 1px rgba(20,23,31,.1),0 16px 32px -22px rgba(20,23,31,.35);
+  --hair:rgba(20,23,31,.55);
+}
+/* Paper: the palette the site has today (Warm paper, his three section colours), tuned and kept for comparison. */
+[data-pal=paper]{
+  --ground:#F6F4EF;--ground-2:#EFECE5;--ground-3:#FBF9F5;--on-ground:#1D1B18;--on-ground-2:#6A645A;--line-ground:#E0DACE;
+  --sheet:#FFFEFB;--sheet-2:#F4F1EA;--on-sheet:#1D1B18;--on-sheet-2:#6A645A;--line-sheet:#E5E0D6;
+  --thread:#395C9E;--thread-2:#8DA6D6;--thread-sheet:#2B4577;--link:#2B4577;--now:#236E44;
+  --a:#236E44;--e:#395C9E;--w:#6C4C8F;
+  --band:#FFFEFB;--on-band:#1D1B18;--on-band-2:#6A645A;--line-band:#E5E0D6;--on-thread:#FFFFFF;
+  --shadow:0 0 0 1px #E5E0D6,0 14px 30px -22px rgba(60,50,30,.35);
+  --hair:#CFC8BA;
+}
+/* ---- second edition: three palettes worked out from Alexander's colour chapters (Book 4 ch. 7, Book 3 ch. 18 and 19) ---- */
+/* Volume: Bound put right by the books. The cloth is a frame and the paper is where one reads; the sheet a little less of a lamp;
+   the hairline a solid gold whose value sits between paper and cloth; no printed-on weave. */
+[data-pal=volume]{
+  --ground:#263552;--ground-2:#2F4063;--ground-3:#1B2740;--on-ground:#EEE8D6;--on-ground-2:#A9B3C6;--line-ground:rgba(238,232,214,.17);
+  --sheet:#F3F0E7;--sheet-2:#EAE6DB;--on-sheet:#171F2E;--on-sheet-2:#535C73;--line-sheet:#D5CFBF;
+  --thread:#CBA553;--thread-2:#E4CC8D;--thread-sheet:#926E24;--link:#2A4680;--now:#AF3D34;
+  --a:#1C4031;--e:#263552;--w:#49293C;
+  --band:#1B2740;--on-band:#EEE8D6;--on-band-2:#A9B3C6;--line-band:rgba(238,232,214,.16);--on-thread:#1B2740;
+  --shadow:0 1px 0 rgba(255,255,255,.5) inset,0 20px 40px -22px rgba(6,12,26,.65),0 3px 8px rgba(6,12,26,.25);
+  --hair:#9E7A31;--glow:color-mix(in oklab,#263552 82%,#8FA6CF);
+  color-scheme:light;
+}
+/* Lapis and vellum: written blocks on a pale ground, one deep blue field, an ink near black, small red and green touches. */
+[data-pal=lapis]{
+  --ground:#E2D8C8;--ground-2:#D9CEBC;--ground-3:#ECE4D6;--on-ground:#2C1E17;--on-ground-2:#6A5A4C;--line-ground:rgba(44,30,23,.2);
+  --sheet:#EFE9DC;--sheet-2:#E6DECE;--on-sheet:#2C1E17;--on-sheet-2:#6A5A4C;--line-sheet:#D3C7B3;
+  --thread:#2F4693;--thread-2:#7F8FC4;--thread-sheet:#2F4693;--link:#4158A1;--now:#CF4232;
+  --a:#2F6E5E;--e:#2F4693;--w:#7A3550;
+  --band:#2F4693;--on-band:#F3EDE0;--on-band-2:#C3CBE6;--line-band:#B48B39;--on-thread:#F6F1E6;
+  --shadow:0 0 0 1px rgba(44,30,23,.1),0 16px 30px -22px rgba(44,30,23,.45);
+  --hair:#B48B39;--glow:color-mix(in oklab,#E2D8C8 70%,#FFF8E8);
+  color-scheme:light;
+}
+/* Oil and wool: undyed wool for the ground (neither cream nor black), olive for the band, brass, one thread of blue. */
+[data-pal=wool]{
+  --ground:#D1D2C5;--ground-2:#C6C7B9;--ground-3:#DCDDD1;--on-ground:#202015;--on-ground-2:#55563F;--line-ground:rgba(32,32,21,.2);
+  --sheet:#F1F1E9;--sheet-2:#E6E7DC;--on-sheet:#202015;--on-sheet-2:#5A5B48;--line-sheet:#CFD0C2;
+  --thread:#285994;--thread-2:#7FA0CB;--thread-sheet:#285994;--link:#285994;--now:#A8353E;
+  --a:#545931;--e:#285994;--w:#6E3B4E;
+  --band:#545931;--on-band:#F1F1E9;--on-band-2:#D3D5B8;--line-band:#B89B51;--on-thread:#F4F4EC;
+  --shadow:0 0 0 1px rgba(32,32,21,.1),0 16px 30px -22px rgba(32,32,21,.5);
+  --hair:#B89B51;--glow:color-mix(in oklab,#D1D2C5 72%,#F4F2E2);
+  color-scheme:light;
+}
+/* Martinez: Alexander's own colour (Book 3, pp.593 and 619): the red earth of the Martinez floor darkened to a mid-tone frame,
+   its pale primrose for the reading sheet, its straw for the margins, the house's blue wall as the band (the small strong partner),
+   a straw-gold thread, and a hairline of the palest green he used for white. Text is read only on the sheet. */
+[data-pal=martinez]{
+  --ground:#8D5941;--ground-2:#98674E;--ground-3:#7C4B38;--on-ground:#F8F3E8;--on-ground-2:#F3E6D2;--line-ground:rgba(248,243,232,.24);
+  --sheet:#F2EDD8;--sheet-2:#DAC4A3;--on-sheet:#182230;--on-sheet-2:#5E4B3C;--line-sheet:#CFBA9E;
+  --thread:#EDCA71;--thread-2:#F5E4B0;--thread-sheet:#824C11;--link:#17497B;--now:#C44132;
+  --a:#2E6148;--e:#103B6A;--w:#6D3A53;
+  --band:#103B6A;--on-band:#F8F3E8;--on-band-2:#C6D6E8;--line-band:rgba(248,243,232,.24);--on-thread:#0D2036;
+  --shadow:0 1px 0 rgba(255,255,255,.45) inset,0 20px 40px -22px rgba(40,16,8,.6),0 3px 8px rgba(40,16,8,.22);
+  --hair:#E7F2E4;--glow:color-mix(in oklab,#8D5941 80%,#F0C49A);
+}
+html[data-pal=bound] body,html:not([data-pal]) body,.cloth{
+  background-color:var(--ground);
+  background-image:radial-gradient(130% 95% at 22% -10%,color-mix(in oklab,var(--ground) 80%,#8FA6CF) 0%,transparent 58%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px);
+  background-attachment:fixed;
+}
+html[data-pal=tallit] body,html[data-pal=paper] body{background-image:none}
+html:is([data-pal=volume],[data-pal=lapis],[data-pal=wool],[data-pal=martinez]) body{background-image:radial-gradient(130% 95% at 22% -10%,var(--glow) 0%,transparent 58%);background-attachment:fixed}
+[data-pal]:not(html){background-color:var(--ground);color:var(--on-ground)}

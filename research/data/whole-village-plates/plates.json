@@ -1,0 +1,5675 @@
+{
+"inca": {
+"title": "Inca feather textile",
+"where": "Book 4, p. 174",
+"light": true,
+"said": [
+[
+"red",
+70
+],
+[
+"yellow",
+25
+],
+[
+"blue",
+5
+]
+],
+"colours": [
+{
+"share": 57.4,
+"hex": "#f93421",
+"L": 0.638,
+"C": 0.233,
+"H": 30,
+"name": "red"
+},
+{
+"share": 22.0,
+"hex": "#505479",
+"L": 0.458,
+"C": 0.06,
+"H": 279,
+"name": "blue"
+},
+{
+"share": 9.4,
+"hex": "#ba463c",
+"L": 0.55,
+"C": 0.151,
+"H": 28,
+"name": "red"
+},
+{
+"share": 4.5,
+"hex": "#79464d",
+"L": 0.456,
+"C": 0.071,
+"H": 12,
+"name": "brown"
+},
+{
+"share": 3.3,
+"hex": "#413440",
+"L": 0.344,
+"C": 0.026,
+"H": 328,
+"name": "dark grey violet"
+},
+{
+"share": 2.1,
+"hex": "#f48646",
+"L": 0.73,
+"C": 0.155,
+"H": 49,
+"name": "orange"
+},
+{
+"share": 1.3,
+"hex": "#fab462",
+"L": 0.819,
+"C": 0.128,
+"H": 69,
+"name": "orange"
+}
+],
+"stats": {
+"L5": 0.387,
+"L50": 0.628,
+"L95": 0.668,
+"Cmean": 0.172,
+"C50": 0.22,
+"C90": 0.243,
+"C99": 0.248,
+"strong": 69.5,
+"quiet": 11.9,
+"dark": 15.2,
+"light": 0.8
+},
+"overall": "#d34649"
+},
+"kimono": {
+"title": "Japanese kimono",
+"where": "Book 4, p. 175",
+"light": true,
+"said": [
+[
+"red",
+75
+],
+[
+"off-white",
+19
+],
+[
+"black",
+4
+],
+[
+"yellow and pink",
+1
+]
+],
+"colours": [
+{
+"share": 67.6,
+"hex": "#cb2725",
+"L": 0.546,
+"C": 0.2,
+"H": 27,
+"name": "red"
+},
+{
+"share": 16.4,
+"hex": "#e69d8f",
+"L": 0.765,
+"C": 0.09,
+"H": 32,
+"name": "red"
+},
+{
+"share": 6.0,
+"hex": "#962527",
+"L": 0.449,
+"C": 0.149,
+"H": 25,
+"name": "deep red"
+},
+{
+"share": 5.6,
+"hex": "#2a1919",
+"L": 0.237,
+"C": 0.027,
+"H": 20,
+"name": "dark brown"
+},
+{
+"share": 2.2,
+"hex": "#cd7164",
+"L": 0.649,
+"C": 0.118,
+"H": 29,
+"name": "red"
+},
+{
+"share": 1.5,
+"hex": "#571e1c",
+"L": 0.321,
+"C": 0.085,
+"H": 25,
+"name": "dark brown"
+},
+{
+"share": 0.8,
+"hex": "#96574f",
+"L": 0.528,
+"C": 0.085,
+"H": 28,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.271,
+"L50": 0.55,
+"L95": 0.784,
+"Cmean": 0.166,
+"C50": 0.192,
+"C90": 0.214,
+"C99": 0.223,
+"strong": 74.9,
+"quiet": 5.2,
+"dark": 9.5,
+"light": 2.5
+},
+"overall": "#c84e48"
+},
+"matisse-cafe": {
+"title": "Matisse, Arab Coffee House",
+"where": "Book 4, p. 176",
+"light": true,
+"said": [
+[
+"green",
+66
+],
+[
+"white",
+23
+],
+[
+"ochre",
+9
+],
+[
+"black",
+2
+]
+],
+"colours": [
+{
+"share": 81.6,
+"hex": "#9ac3af",
+"L": 0.781,
+"C": 0.051,
+"H": 165,
+"name": "grey green"
+},
+{
+"share": 13.5,
+"hex": "#d8a450",
+"L": 0.752,
+"C": 0.119,
+"H": 77,
+"name": "ochre"
+},
+{
+"share": 2.4,
+"hex": "#a87a49",
+"L": 0.615,
+"C": 0.087,
+"H": 66,
+"name": "orange"
+},
+{
+"share": 2.1,
+"hex": "#2f3531",
+"L": 0.323,
+"C": 0.011,
+"H": 153,
+"name": "dark grey"
+},
+{
+"share": 0.4,
+"hex": "#635d4b",
+"L": 0.478,
+"C": 0.029,
+"H": 94,
+"name": "buff"
+}
+],
+"stats": {
+"L5": 0.647,
+"L50": 0.771,
+"L95": 0.858,
+"Cmean": 0.067,
+"C50": 0.065,
+"C90": 0.112,
+"C99": 0.148,
+"strong": 7.7,
+"quiet": 26.2,
+"dark": 2.3,
+"light": 33.4
+},
+"overall": "#a6bca4"
+},
+"timur": {
+"title": "Persian miniature, Timur enters Samarkand, Shiraz 1434",
+"where": "Book 4, p. 177",
+"light": true,
+"said": [
+[
+"light yellow-brown",
+50
+],
+[
+"red",
+20
+],
+[
+"grey-green",
+10
+],
+[
+"bright blue",
+7
+],
+[
+"dark reds",
+5
+],
+[
+"violet black",
+4
+],
+[
+"yellow orange",
+3
+],
+[
+"green",
+1
+]
+],
+"colours": [
+{
+"share": 39.8,
+"hex": "#e7d8cf",
+"L": 0.891,
+"C": 0.021,
+"H": 55,
+"name": "pale grey"
+},
+{
+"share": 16.6,
+"hex": "#b9aba9",
+"L": 0.751,
+"C": 0.017,
+"H": 26,
+"name": "pale grey"
+},
+{
+"share": 13.9,
+"hex": "#f47544",
+"L": 0.703,
+"C": 0.168,
+"H": 41,
+"name": "red"
+},
+{
+"share": 6.9,
+"hex": "#5a3834",
+"L": 0.379,
+"C": 0.05,
+"H": 26,
+"name": "dark brown"
+},
+{
+"share": 5.4,
+"hex": "#f8a14c",
+"L": 0.781,
+"C": 0.143,
+"H": 62,
+"name": "orange"
+},
+{
+"share": 4.4,
+"hex": "#8d8e99",
+"L": 0.65,
+"C": 0.017,
+"H": 283,
+"name": "grey"
+},
+{
+"share": 4.4,
+"hex": "#8e7266",
+"L": 0.576,
+"C": 0.04,
+"H": 46,
+"name": "brown"
+},
+{
+"share": 3.2,
+"hex": "#4c85c7",
+"L": 0.606,
+"C": 0.118,
+"H": 254,
+"name": "blue"
+},
+{
+"share": 2.9,
+"hex": "#bb412e",
+"L": 0.543,
+"C": 0.161,
+"H": 31,
+"name": "red"
+},
+{
+"share": 2.7,
+"hex": "#615b64",
+"L": 0.48,
+"C": 0.016,
+"H": 313,
+"name": "grey"
+}
+],
+"stats": {
+"L5": 0.412,
+"L50": 0.769,
+"L95": 0.929,
+"Cmean": 0.064,
+"C50": 0.035,
+"C90": 0.166,
+"C99": 0.2,
+"strong": 22.9,
+"quiet": 61.5,
+"dark": 6.8,
+"light": 44.0
+},
+"overall": "#cfada5"
+},
+"stgall": {
+"title": "Medieval illumination, St. Gall Psalter",
+"where": "Book 4, p. 178",
+"light": true,
+"said": [
+[
+"red",
+75
+],
+[
+"pale violet",
+20
+],
+[
+"pale golden yellow",
+5
+]
+],
+"colours": [
+{
+"share": 32.5,
+"hex": "#a04c43",
+"L": 0.521,
+"C": 0.114,
+"H": 28,
+"name": "red"
+},
+{
+"share": 27.4,
+"hex": "#e6ddd9",
+"L": 0.903,
+"C": 0.011,
+"H": 46,
+"name": "white"
+},
+{
+"share": 22.4,
+"hex": "#c17d6f",
+"L": 0.656,
+"C": 0.088,
+"H": 32,
+"name": "red"
+},
+{
+"share": 16.0,
+"hex": "#daab9b",
+"L": 0.779,
+"C": 0.06,
+"H": 40,
+"name": "tan"
+},
+{
+"share": 1.8,
+"hex": "#57403d",
+"L": 0.397,
+"C": 0.033,
+"H": 29,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.444,
+"L50": 0.68,
+"L95": 0.929,
+"Cmean": 0.073,
+"C50": 0.076,
+"C90": 0.132,
+"C99": 0.147,
+"strong": 20.4,
+"quiet": 37.8,
+"dark": 5.6,
+"light": 32.5
+},
+"overall": "#c69d95"
+},
+"tent": {
+"title": "Turkish miniature, The Emperor's Tent, 16th century",
+"where": "Book 4, p. 189",
+"light": true,
+"said": [
+[
+"soft green",
+50
+],
+[
+"strong red",
+15
+],
+[
+"pale purple",
+15
+],
+[
+"white",
+10
+],
+[
+"light blue",
+4
+],
+[
+"brown",
+2
+]
+],
+"colours": [
+{
+"share": 22.1,
+"hex": "#efe4e7",
+"L": 0.927,
+"C": 0.013,
+"H": 358,
+"name": "white"
+},
+{
+"share": 15.7,
+"hex": "#b6725e",
+"L": 0.619,
+"C": 0.092,
+"H": 37,
+"name": "red"
+},
+{
+"share": 12.6,
+"hex": "#8c4648",
+"L": 0.481,
+"C": 0.095,
+"H": 19,
+"name": "brown"
+},
+{
+"share": 11.9,
+"hex": "#d2b4c0",
+"L": 0.8,
+"C": 0.038,
+"H": 352,
+"name": "grey rose"
+},
+{
+"share": 10.4,
+"hex": "#57242b",
+"L": 0.336,
+"C": 0.076,
+"H": 13,
+"name": "dark brown"
+},
+{
+"share": 9.5,
+"hex": "#a97f96",
+"L": 0.644,
+"C": 0.06,
+"H": 345,
+"name": "pink"
+},
+{
+"share": 8.4,
+"hex": "#d13931",
+"L": 0.574,
+"C": 0.19,
+"H": 28,
+"name": "red"
+},
+{
+"share": 6.4,
+"hex": "#d99c7f",
+"L": 0.745,
+"C": 0.083,
+"H": 47,
+"name": "orange"
+},
+{
+"share": 3.0,
+"hex": "#5a478d",
+"L": 0.452,
+"C": 0.112,
+"H": 294,
+"name": "purple"
+}
+],
+"stats": {
+"L5": 0.339,
+"L50": 0.649,
+"L95": 0.952,
+"Cmean": 0.076,
+"C50": 0.074,
+"C90": 0.14,
+"C99": 0.217,
+"strong": 15.1,
+"quiet": 32.7,
+"dark": 15.4,
+"light": 28.5
+},
+"overall": "#c0979a"
+},
+"tibet-wall": {
+"title": "Painted walls, Drepung Monastery, Tibet",
+"where": "Book 4, p. 161",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 37.8,
+"hex": "#3b2222",
+"L": 0.284,
+"C": 0.038,
+"H": 19,
+"name": "dark brown"
+},
+{
+"share": 19.7,
+"hex": "#f4be52",
+"L": 0.832,
+"C": 0.138,
+"H": 82,
+"name": "pale yellow"
+},
+{
+"share": 13.0,
+"hex": "#dd4f34",
+"L": 0.617,
+"C": 0.182,
+"H": 33,
+"name": "red"
+},
+{
+"share": 12.3,
+"hex": "#daa88e",
+"L": 0.771,
+"C": 0.069,
+"H": 48,
+"name": "orange"
+},
+{
+"share": 9.5,
+"hex": "#92342e",
+"L": 0.459,
+"C": 0.128,
+"H": 27,
+"name": "red"
+},
+{
+"share": 5.5,
+"hex": "#91655c",
+"L": 0.55,
+"C": 0.059,
+"H": 32,
+"name": "brown"
+},
+{
+"share": 2.3,
+"hex": "#eed8c1",
+"L": 0.895,
+"C": 0.04,
+"H": 68,
+"name": "cream"
+}
+],
+"stats": {
+"L5": 0.21,
+"L50": 0.549,
+"L95": 0.856,
+"Cmean": 0.092,
+"C50": 0.08,
+"C90": 0.171,
+"C99": 0.212,
+"strong": 36.6,
+"quiet": 32.2,
+"dark": 42.4,
+"light": 23.3
+},
+"overall": "#b17a52"
+},
+"derain-park": {
+"title": "Derain, Hyde Park",
+"where": "Book 4, p. 162",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 50.0,
+"hex": "#526751",
+"L": 0.49,
+"C": 0.044,
+"H": 144,
+"name": "grey green"
+},
+{
+"share": 17.8,
+"hex": "#e69255",
+"L": 0.736,
+"C": 0.128,
+"H": 55,
+"name": "orange"
+},
+{
+"share": 11.9,
+"hex": "#a78256",
+"L": 0.631,
+"C": 0.076,
+"H": 71,
+"name": "orange"
+},
+{
+"share": 6.0,
+"hex": "#8fa6bb",
+"L": 0.715,
+"C": 0.04,
+"H": 245,
+"name": "grey blue"
+},
+{
+"share": 4.4,
+"hex": "#3b3b33",
+"L": 0.349,
+"C": 0.013,
+"H": 103,
+"name": "dark grey"
+},
+{
+"share": 3.9,
+"hex": "#7b4833",
+"L": 0.456,
+"C": 0.078,
+"H": 42,
+"name": "brown"
+},
+{
+"share": 3.6,
+"hex": "#d4623c",
+"L": 0.63,
+"C": 0.153,
+"H": 39,
+"name": "red"
+},
+{
+"share": 2.4,
+"hex": "#e0d6ad",
+"L": 0.873,
+"C": 0.054,
+"H": 96,
+"name": "cream"
+}
+],
+"stats": {
+"L5": 0.383,
+"L50": 0.554,
+"L95": 0.774,
+"Cmean": 0.074,
+"C50": 0.063,
+"C90": 0.137,
+"C99": 0.182,
+"strong": 15.7,
+"quiet": 30.4,
+"dark": 22.7,
+"light": 3.0
+},
+"overall": "#967b61"
+},
+"interior-no": {
+"title": "Interior he says has NO inner light",
+"where": "Book 4, p. 162",
+"light": false,
+"said": null,
+"colours": [
+{
+"share": 25.7,
+"hex": "#d5cab3",
+"L": 0.843,
+"C": 0.034,
+"H": 86,
+"name": "pale buff"
+},
+{
+"share": 21.0,
+"hex": "#b2997f",
+"L": 0.699,
+"C": 0.047,
+"H": 68,
+"name": "brown"
+},
+{
+"share": 14.6,
+"hex": "#746354",
+"L": 0.513,
+"C": 0.032,
+"H": 65,
+"name": "brown"
+},
+{
+"share": 11.8,
+"hex": "#633a32",
+"L": 0.395,
+"C": 0.06,
+"H": 32,
+"name": "dark brown"
+},
+{
+"share": 8.6,
+"hex": "#729d79",
+"L": 0.654,
+"C": 0.071,
+"H": 149,
+"name": "green"
+},
+{
+"share": 6.8,
+"hex": "#f3f1e4",
+"L": 0.957,
+"C": 0.018,
+"H": 100,
+"name": "white"
+},
+{
+"share": 5.7,
+"hex": "#312522",
+"L": 0.278,
+"C": 0.018,
+"H": 34,
+"name": "black"
+},
+{
+"share": 2.9,
+"hex": "#ba4133",
+"L": 0.543,
+"C": 0.158,
+"H": 30,
+"name": "red"
+},
+{
+"share": 2.9,
+"hex": "#d1755b",
+"L": 0.659,
+"C": 0.122,
+"H": 37,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.309,
+"L50": 0.679,
+"L95": 0.938,
+"Cmean": 0.053,
+"C50": 0.046,
+"C90": 0.098,
+"C99": 0.179,
+"strong": 5.5,
+"quiet": 53.9,
+"dark": 18.2,
+"light": 27.8
+},
+"overall": "#ae9e8b"
+},
+"konya-tile": {
+"title": "Tilework, Sircali Medrese, Konya, 13th century",
+"where": "Book 4, p. 163",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 31.6,
+"hex": "#1d191a",
+"L": 0.218,
+"C": 0.007,
+"H": 6,
+"name": "black"
+},
+{
+"share": 21.5,
+"hex": "#313d97",
+"L": 0.407,
+"C": 0.147,
+"H": 273,
+"name": "deep blue"
+},
+{
+"share": 18.5,
+"hex": "#2f315e",
+"L": 0.335,
+"C": 0.078,
+"H": 280,
+"name": "deep purple"
+},
+{
+"share": 6.5,
+"hex": "#9ca4bf",
+"L": 0.721,
+"C": 0.04,
+"H": 273,
+"name": "grey blue"
+},
+{
+"share": 4.2,
+"hex": "#473a39",
+"L": 0.362,
+"C": 0.02,
+"H": 22,
+"name": "dark grey"
+},
+{
+"share": 3.9,
+"hex": "#695956",
+"L": 0.479,
+"C": 0.021,
+"H": 30,
+"name": "grey"
+},
+{
+"share": 3.6,
+"hex": "#8d7c6e",
+"L": 0.597,
+"C": 0.029,
+"H": 61,
+"name": "brown"
+},
+{
+"share": 3.4,
+"hex": "#d7d2ba",
+"L": 0.861,
+"C": 0.033,
+"H": 98,
+"name": "cream"
+},
+{
+"share": 3.3,
+"hex": "#b5a583",
+"L": 0.726,
+"C": 0.05,
+"H": 86,
+"name": "buff"
+},
+{
+"share": 3.3,
+"hex": "#666fa6",
+"L": 0.558,
+"C": 0.086,
+"H": 276,
+"name": "blue"
+}
+],
+"stats": {
+"L5": 0.193,
+"L50": 0.359,
+"L95": 0.781,
+"Cmean": 0.065,
+"C50": 0.047,
+"C90": 0.151,
+"C99": 0.191,
+"strong": 20.4,
+"quiet": 51.9,
+"dark": 73.1,
+"light": 4.1
+},
+"overall": "#5a5875"
+},
+"tile-no": {
+"title": "16th-century tile panel he says has NO inner light",
+"where": "Book 4, p. 163",
+"light": false,
+"said": null,
+"colours": [
+{
+"share": 26.9,
+"hex": "#5d596e",
+"L": 0.475,
+"C": 0.035,
+"H": 295,
+"name": "grey violet"
+},
+{
+"share": 21.9,
+"hex": "#edeef7",
+"L": 0.951,
+"C": 0.011,
+"H": 279,
+"name": "white"
+},
+{
+"share": 14.5,
+"hex": "#d2d0db",
+"L": 0.863,
+"C": 0.015,
+"H": 294,
+"name": "pale grey"
+},
+{
+"share": 12.6,
+"hex": "#a099a7",
+"L": 0.693,
+"C": 0.022,
+"H": 308,
+"name": "grey"
+},
+{
+"share": 12.4,
+"hex": "#827a8a",
+"L": 0.593,
+"C": 0.026,
+"H": 309,
+"name": "grey violet"
+},
+{
+"share": 5.9,
+"hex": "#b9b4c1",
+"L": 0.779,
+"C": 0.018,
+"H": 303,
+"name": "pale grey"
+},
+{
+"share": 4.6,
+"hex": "#483d46",
+"L": 0.375,
+"C": 0.021,
+"H": 333,
+"name": "dark grey"
+},
+{
+"share": 1.2,
+"hex": "#905663",
+"L": 0.522,
+"C": 0.078,
+"H": 5,
+"name": "pink"
+}
+],
+"stats": {
+"L5": 0.401,
+"L50": 0.681,
+"L95": 0.97,
+"Cmean": 0.027,
+"C50": 0.022,
+"C90": 0.054,
+"C99": 0.094,
+"strong": 0.2,
+"quiet": 87.6,
+"dark": 13.2,
+"light": 37.1
+},
+"overall": "#adaab6"
+},
+"matisse-studio": {
+"title": "Matisse, Corner of the Artist's Studio",
+"where": "Book 4, p. 164",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 33.5,
+"hex": "#c1c2da",
+"L": 0.821,
+"C": 0.034,
+"H": 283,
+"name": "pale grey violet"
+},
+{
+"share": 24.3,
+"hex": "#8082b0",
+"L": 0.622,
+"C": 0.069,
+"H": 283,
+"name": "purple"
+},
+{
+"share": 14.7,
+"hex": "#5c5069",
+"L": 0.452,
+"C": 0.042,
+"H": 306,
+"name": "grey violet"
+},
+{
+"share": 11.3,
+"hex": "#f3e6dd",
+"L": 0.932,
+"C": 0.019,
+"H": 57,
+"name": "white"
+},
+{
+"share": 10.6,
+"hex": "#dda994",
+"L": 0.778,
+"C": 0.069,
+"H": 43,
+"name": "red"
+},
+{
+"share": 4.1,
+"hex": "#372d3a",
+"L": 0.314,
+"C": 0.026,
+"H": 320,
+"name": "dark grey violet"
+},
+{
+"share": 1.6,
+"hex": "#d06956",
+"L": 0.638,
+"C": 0.134,
+"H": 32,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.369,
+"L50": 0.743,
+"L95": 0.934,
+"Cmean": 0.052,
+"C50": 0.046,
+"C90": 0.094,
+"C99": 0.145,
+"strong": 2.9,
+"quiet": 54.3,
+"dark": 11.0,
+"light": 37.1
+},
+"overall": "#b2a7b9"
+},
+"willibrord": {
+"title": "Gospels of St. Willibrord",
+"where": "Book 4, p. 165",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 83.0,
+"hex": "#efe189",
+"L": 0.901,
+"C": 0.11,
+"H": 101,
+"name": "pale yellow"
+},
+{
+"share": 8.9,
+"hex": "#e6933f",
+"L": 0.734,
+"C": 0.14,
+"H": 62,
+"name": "orange"
+},
+{
+"share": 4.8,
+"hex": "#d24823",
+"L": 0.59,
+"C": 0.181,
+"H": 35,
+"name": "red"
+},
+{
+"share": 1.4,
+"hex": "#882e13",
+"L": 0.43,
+"C": 0.129,
+"H": 36,
+"name": "deep red"
+},
+{
+"share": 1.0,
+"hex": "#995d23",
+"L": 0.534,
+"C": 0.106,
+"H": 61,
+"name": "orange"
+},
+{
+"share": 0.9,
+"hex": "#502009",
+"L": 0.311,
+"C": 0.08,
+"H": 43,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.578,
+"L50": 0.897,
+"L95": 0.947,
+"Cmean": 0.117,
+"C50": 0.116,
+"C90": 0.17,
+"C99": 0.199,
+"strong": 46.6,
+"quiet": 3.7,
+"dark": 1.8,
+"light": 82.4
+},
+"overall": "#ead482"
+},
+"greek-wall": {
+"title": "Painted wall and sea, a Greek island",
+"where": "Book 4, p. 166",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 48.0,
+"hex": "#29282a",
+"L": 0.277,
+"C": 0.004,
+"H": 306,
+"name": "black"
+},
+{
+"share": 24.5,
+"hex": "#30395c",
+"L": 0.355,
+"C": 0.063,
+"H": 272,
+"name": "deep blue"
+},
+{
+"share": 13.6,
+"hex": "#d2ba74",
+"L": 0.793,
+"C": 0.093,
+"H": 91,
+"name": "ochre"
+},
+{
+"share": 13.2,
+"hex": "#968640",
+"L": 0.619,
+"C": 0.093,
+"H": 96,
+"name": "olive"
+},
+{
+"share": 0.7,
+"hex": "#6f6031",
+"L": 0.493,
+"C": 0.068,
+"H": 91,
+"name": "olive"
+}
+],
+"stats": {
+"L5": 0.244,
+"L50": 0.328,
+"L95": 0.822,
+"Cmean": 0.054,
+"C50": 0.051,
+"C90": 0.097,
+"C99": 0.114,
+"strong": 0.3,
+"quiet": 49.4,
+"dark": 72.5,
+"light": 7.2
+},
+"overall": "#6c614b"
+},
+"prayer-carpet": {
+"title": "Turkish prayer carpet, 17th century",
+"where": "Book 4, p. 167",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 42.8,
+"hex": "#d42a1f",
+"L": 0.564,
+"C": 0.206,
+"H": 29,
+"name": "red"
+},
+{
+"share": 18.9,
+"hex": "#c66251",
+"L": 0.612,
+"C": 0.132,
+"H": 31,
+"name": "red"
+},
+{
+"share": 13.9,
+"hex": "#8d2a24",
+"L": 0.437,
+"C": 0.135,
+"H": 28,
+"name": "deep red"
+},
+{
+"share": 11.1,
+"hex": "#e99a7e",
+"L": 0.758,
+"C": 0.103,
+"H": 41,
+"name": "red"
+},
+{
+"share": 9.5,
+"hex": "#4f2525",
+"L": 0.322,
+"C": 0.064,
+"H": 21,
+"name": "dark brown"
+},
+{
+"share": 1.9,
+"hex": "#f7ccb4",
+"L": 0.875,
+"C": 0.059,
+"H": 51,
+"name": "cream"
+},
+{
+"share": 1.9,
+"hex": "#7c5961",
+"L": 0.504,
+"C": 0.047,
+"H": 4,
+"name": "grey rose"
+}
+],
+"stats": {
+"L5": 0.328,
+"L50": 0.572,
+"L95": 0.784,
+"Cmean": 0.153,
+"C50": 0.156,
+"C90": 0.225,
+"C99": 0.232,
+"strong": 70.2,
+"quiet": 4.4,
+"dark": 18.0,
+"light": 3.8
+},
+"overall": "#c45446"
+},
+"shahnama": {
+"title": "Persian miniature, Shah-nama, Herat 1440",
+"where": "Book 4, p. 168",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 62.3,
+"hex": "#eae1d7",
+"L": 0.914,
+"C": 0.016,
+"H": 70,
+"name": "white"
+},
+{
+"share": 21.1,
+"hex": "#b4c6de",
+"L": 0.82,
+"C": 0.04,
+"H": 257,
+"name": "pale grey blue"
+},
+{
+"share": 8.2,
+"hex": "#af9992",
+"L": 0.701,
+"C": 0.028,
+"H": 41,
+"name": "tan"
+},
+{
+"share": 4.0,
+"hex": "#876f6c",
+"L": 0.563,
+"C": 0.031,
+"H": 25,
+"name": "brown"
+},
+{
+"share": 2.4,
+"hex": "#675251",
+"L": 0.459,
+"C": 0.028,
+"H": 19,
+"name": "brown"
+},
+{
+"share": 1.9,
+"hex": "#453c40",
+"L": 0.365,
+"C": 0.015,
+"H": 345,
+"name": "dark grey"
+}
+],
+"stats": {
+"L5": 0.527,
+"L50": 0.896,
+"L95": 0.947,
+"Cmean": 0.028,
+"C50": 0.018,
+"C90": 0.068,
+"C99": 0.101,
+"strong": 0.4,
+"quiet": 82.2,
+"dark": 2.9,
+"light": 75.8
+},
+"overall": "#d4cfce"
+},
+"bonnard-terrace": {
+"title": "Bonnard, The Terrace at Vernon",
+"where": "Book 4, p. 169",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 24.9,
+"hex": "#424548",
+"L": 0.39,
+"C": 0.006,
+"H": 248,
+"name": "dark grey"
+},
+{
+"share": 23.6,
+"hex": "#605d5b",
+"L": 0.482,
+"C": 0.005,
+"H": 65,
+"name": "grey"
+},
+{
+"share": 21.4,
+"hex": "#292e32",
+"L": 0.297,
+"C": 0.01,
+"H": 249,
+"name": "black"
+},
+{
+"share": 8.3,
+"hex": "#938674",
+"L": 0.627,
+"C": 0.031,
+"H": 79,
+"name": "buff"
+},
+{
+"share": 6.8,
+"hex": "#4075bc",
+"L": 0.559,
+"C": 0.124,
+"H": 256,
+"name": "blue"
+},
+{
+"share": 6.2,
+"hex": "#8fa9cc",
+"L": 0.728,
+"C": 0.059,
+"H": 256,
+"name": "grey blue"
+},
+{
+"share": 5.5,
+"hex": "#6e798a",
+"L": 0.573,
+"C": 0.03,
+"H": 259,
+"name": "grey blue"
+},
+{
+"share": 1.8,
+"hex": "#d5aa58",
+"L": 0.761,
+"C": 0.112,
+"H": 82,
+"name": "ochre"
+},
+{
+"share": 1.4,
+"hex": "#dbd4c3",
+"L": 0.871,
+"C": 0.024,
+"H": 90,
+"name": "pale grey"
+}
+],
+"stats": {
+"L5": 0.272,
+"L50": 0.447,
+"L95": 0.748,
+"Cmean": 0.037,
+"C50": 0.025,
+"C90": 0.089,
+"C99": 0.158,
+"strong": 5.1,
+"quiet": 76.7,
+"dark": 50.8,
+"light": 2.5
+},
+"overall": "#636670"
+},
+"turkestan": {
+"title": "Carpet fragment from Turkestan",
+"where": "Book 4, p. 170",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 43.7,
+"hex": "#e7c075",
+"L": 0.826,
+"C": 0.104,
+"H": 83,
+"name": "pale yellow"
+},
+{
+"share": 20.4,
+"hex": "#cc8d55",
+"L": 0.695,
+"C": 0.106,
+"H": 61,
+"name": "orange"
+},
+{
+"share": 12.1,
+"hex": "#a56742",
+"L": 0.573,
+"C": 0.095,
+"H": 51,
+"name": "orange"
+},
+{
+"share": 12.1,
+"hex": "#6c3a29",
+"L": 0.406,
+"C": 0.076,
+"H": 39,
+"name": "brown"
+},
+{
+"share": 9.5,
+"hex": "#b03d23",
+"L": 0.519,
+"C": 0.154,
+"H": 34,
+"name": "red"
+},
+{
+"share": 2.2,
+"hex": "#f9f2e5",
+"L": 0.964,
+"C": 0.019,
+"H": 83,
+"name": "white"
+}
+],
+"stats": {
+"L5": 0.398,
+"L50": 0.729,
+"L95": 0.895,
+"Cmean": 0.105,
+"C50": 0.109,
+"C90": 0.146,
+"C99": 0.192,
+"strong": 36.7,
+"quiet": 7.6,
+"dark": 10.0,
+"light": 32.3
+},
+"overall": "#cc9c65"
+},
+"konya-tile2": {
+"title": "Tilework, Sircali Medrese, Konya (yellow and blue)",
+"where": "Book 4, p. 179",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 28.0,
+"hex": "#39455a",
+"L": 0.388,
+"C": 0.04,
+"H": 263,
+"name": "dark grey blue"
+},
+{
+"share": 24.3,
+"hex": "#aba9a7",
+"L": 0.735,
+"C": 0.003,
+"H": 61,
+"name": "pale grey"
+},
+{
+"share": 22.7,
+"hex": "#6b768d",
+"L": 0.566,
+"C": 0.039,
+"H": 264,
+"name": "grey blue"
+},
+{
+"share": 21.0,
+"hex": "#4177b7",
+"L": 0.561,
+"C": 0.115,
+"H": 254,
+"name": "blue"
+},
+{
+"share": 4.1,
+"hex": "#d3cec3",
+"L": 0.853,
+"C": 0.017,
+"H": 89,
+"name": "pale grey"
+}
+],
+"stats": {
+"L5": 0.351,
+"L50": 0.565,
+"L95": 0.813,
+"Cmean": 0.056,
+"C50": 0.045,
+"C90": 0.119,
+"C99": 0.152,
+"strong": 9.6,
+"quiet": 54.2,
+"dark": 25.8,
+"light": 6.6
+},
+"overall": "#778199"
+},
+"mme-matisse": {
+"title": "Matisse, Madame Matisse",
+"where": "Book 4, p. 180",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 35.7,
+"hex": "#223c4d",
+"L": 0.344,
+"C": 0.044,
+"H": 238,
+"name": "dark grey blue"
+},
+{
+"share": 28.5,
+"hex": "#3172a3",
+"L": 0.533,
+"C": 0.101,
+"H": 244,
+"name": "blue"
+},
+{
+"share": 9.4,
+"hex": "#526f73",
+"L": 0.52,
+"C": 0.034,
+"H": 208,
+"name": "grey teal"
+},
+{
+"share": 8.5,
+"hex": "#3bafc0",
+"L": 0.697,
+"C": 0.104,
+"H": 209,
+"name": "teal"
+},
+{
+"share": 7.5,
+"hex": "#619fde",
+"L": 0.687,
+"C": 0.113,
+"H": 250,
+"name": "blue"
+},
+{
+"share": 2.9,
+"hex": "#94a1a2",
+"L": 0.698,
+"C": 0.014,
+"H": 207,
+"name": "grey"
+},
+{
+"share": 2.5,
+"hex": "#c2ccca",
+"L": 0.837,
+"C": 0.012,
+"H": 183,
+"name": "pale grey"
+},
+{
+"share": 2.1,
+"hex": "#e88943",
+"L": 0.718,
+"C": 0.143,
+"H": 54,
+"name": "orange"
+},
+{
+"share": 1.7,
+"hex": "#eab967",
+"L": 0.814,
+"C": 0.116,
+"H": 79,
+"name": "yellow"
+},
+{
+"share": 1.2,
+"hex": "#bb573e",
+"L": 0.577,
+"C": 0.135,
+"H": 35,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.273,
+"L50": 0.508,
+"L95": 0.767,
+"Cmean": 0.075,
+"C50": 0.074,
+"C90": 0.123,
+"C99": 0.163,
+"strong": 12.5,
+"quiet": 31.5,
+"dark": 39.5,
+"light": 3.0
+},
+"overall": "#577791"
+},
+"keyhole": {
+"title": "Anatolian keyhole carpet, 17th century",
+"where": "Book 4, p. 181",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 45.0,
+"hex": "#ce413a",
+"L": 0.577,
+"C": 0.179,
+"H": 27,
+"name": "red"
+},
+{
+"share": 14.3,
+"hex": "#6d2d2f",
+"L": 0.386,
+"C": 0.092,
+"H": 20,
+"name": "brown"
+},
+{
+"share": 11.7,
+"hex": "#9a5857",
+"L": 0.535,
+"C": 0.088,
+"H": 21,
+"name": "red"
+},
+{
+"share": 11.3,
+"hex": "#c69591",
+"L": 0.714,
+"C": 0.06,
+"H": 23,
+"name": "red"
+},
+{
+"share": 5.5,
+"hex": "#8e8692",
+"L": 0.63,
+"C": 0.021,
+"H": 314,
+"name": "grey"
+},
+{
+"share": 5.2,
+"hex": "#756d79",
+"L": 0.547,
+"C": 0.021,
+"H": 314,
+"name": "grey"
+},
+{
+"share": 4.3,
+"hex": "#604e5a",
+"L": 0.447,
+"C": 0.03,
+"H": 340,
+"name": "grey rose"
+},
+{
+"share": 2.7,
+"hex": "#ebc9c3",
+"L": 0.863,
+"C": 0.04,
+"H": 30,
+"name": "cream"
+}
+],
+"stats": {
+"L5": 0.373,
+"L50": 0.571,
+"L95": 0.76,
+"Cmean": 0.12,
+"C50": 0.118,
+"C90": 0.214,
+"C99": 0.234,
+"strong": 49.0,
+"quiet": 18.4,
+"dark": 18.0,
+"light": 3.1
+},
+"overall": "#b55f60"
+},
+"town": {
+"title": "Turkish miniature of a town, 15th century",
+"where": "Book 4, p. 183",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 37.1,
+"hex": "#ebdde2",
+"L": 0.909,
+"C": 0.017,
+"H": 351,
+"name": "white"
+},
+{
+"share": 27.3,
+"hex": "#d4b3b0",
+"L": 0.795,
+"C": 0.038,
+"H": 25,
+"name": "tan"
+},
+{
+"share": 19.9,
+"hex": "#c07f84",
+"L": 0.664,
+"C": 0.081,
+"H": 14,
+"name": "red"
+},
+{
+"share": 7.9,
+"hex": "#754646",
+"L": 0.449,
+"C": 0.066,
+"H": 20,
+"name": "brown"
+},
+{
+"share": 5.4,
+"hex": "#c55344",
+"L": 0.586,
+"C": 0.149,
+"H": 30,
+"name": "red"
+},
+{
+"share": 2.5,
+"hex": "#422926",
+"L": 0.312,
+"C": 0.039,
+"H": 26,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.418,
+"L50": 0.803,
+"L95": 0.955,
+"Cmean": 0.053,
+"C50": 0.041,
+"C90": 0.114,
+"C99": 0.183,
+"strong": 8.1,
+"quiet": 58.3,
+"dark": 6.3,
+"light": 50.7
+},
+"overall": "#d2b2b5"
+},
+"mayan-wall": {
+"title": "Mayan painted wall, Mexico",
+"where": "Book 4, p. 184",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 71.7,
+"hex": "#81b36b",
+"L": 0.713,
+"C": 0.113,
+"H": 137,
+"name": "green"
+},
+{
+"share": 7.3,
+"hex": "#e23b0f",
+"L": 0.603,
+"C": 0.209,
+"H": 34,
+"name": "red"
+},
+{
+"share": 6.4,
+"hex": "#9a7180",
+"L": 0.594,
+"C": 0.055,
+"H": 355,
+"name": "grey rose"
+},
+{
+"share": 2.9,
+"hex": "#587136",
+"L": 0.514,
+"C": 0.09,
+"H": 128,
+"name": "green"
+},
+{
+"share": 2.5,
+"hex": "#d6b859",
+"L": 0.789,
+"C": 0.119,
+"H": 92,
+"name": "ochre"
+},
+{
+"share": 2.4,
+"hex": "#bd883b",
+"L": 0.665,
+"C": 0.114,
+"H": 74,
+"name": "ochre"
+},
+{
+"share": 2.3,
+"hex": "#8d3011",
+"L": 0.442,
+"C": 0.133,
+"H": 37,
+"name": "deep red"
+},
+{
+"share": 2.1,
+"hex": "#424b26",
+"L": 0.396,
+"C": 0.059,
+"H": 121,
+"name": "dark grey green"
+},
+{
+"share": 1.3,
+"hex": "#542a0d",
+"L": 0.337,
+"C": 0.074,
+"H": 52,
+"name": "dark brown"
+},
+{
+"share": 0.9,
+"hex": "#9da492",
+"L": 0.708,
+"C": 0.026,
+"H": 125,
+"name": "grey green"
+}
+],
+"stats": {
+"L5": 0.456,
+"L50": 0.699,
+"L95": 0.794,
+"Cmean": 0.115,
+"C50": 0.114,
+"C90": 0.133,
+"C99": 0.231,
+"strong": 32.7,
+"quiet": 2.2,
+"dark": 4.8,
+"light": 2.6
+},
+"overall": "#91a466"
+},
+"lion": {
+"title": "Lion eating bull, Persian, 15th century",
+"where": "Book 4, p. 186",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 37.5,
+"hex": "#ebe4e0",
+"L": 0.922,
+"C": 0.01,
+"H": 52,
+"name": "white"
+},
+{
+"share": 20.9,
+"hex": "#73a5db",
+"L": 0.707,
+"C": 0.096,
+"H": 251,
+"name": "blue"
+},
+{
+"share": 9.0,
+"hex": "#594239",
+"L": 0.403,
+"C": 0.035,
+"H": 43,
+"name": "dark brown"
+},
+{
+"share": 9.0,
+"hex": "#9a6750",
+"L": 0.562,
+"C": 0.074,
+"H": 45,
+"name": "red"
+},
+{
+"share": 8.7,
+"hex": "#c7c6d0",
+"L": 0.83,
+"C": 0.014,
+"H": 289,
+"name": "pale grey"
+},
+{
+"share": 6.3,
+"hex": "#406899",
+"L": 0.51,
+"C": 0.091,
+"H": 254,
+"name": "blue"
+},
+{
+"share": 5.4,
+"hex": "#1e201f",
+"L": 0.241,
+"C": 0.005,
+"H": 156,
+"name": "black"
+},
+{
+"share": 3.0,
+"hex": "#a09595",
+"L": 0.68,
+"C": 0.013,
+"H": 14,
+"name": "grey"
+}
+],
+"stats": {
+"L5": 0.283,
+"L50": 0.753,
+"L95": 0.95,
+"Cmean": 0.046,
+"C50": 0.029,
+"C90": 0.114,
+"C99": 0.143,
+"strong": 7.3,
+"quiet": 64.1,
+"dark": 13.4,
+"light": 45.1
+},
+"overall": "#b4b4c0"
+},
+"navajo": {
+"title": "Navajo blanket, c. 1880",
+"where": "Book 4, p. 187",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 48.4,
+"hex": "#632f30",
+"L": 0.375,
+"C": 0.075,
+"H": 20,
+"name": "dark brown"
+},
+{
+"share": 36.0,
+"hex": "#e4d5cb",
+"L": 0.883,
+"C": 0.022,
+"H": 54,
+"name": "pale grey"
+},
+{
+"share": 8.2,
+"hex": "#c13f3f",
+"L": 0.555,
+"C": 0.166,
+"H": 24,
+"name": "red"
+},
+{
+"share": 4.9,
+"hex": "#906870",
+"L": 0.562,
+"C": 0.052,
+"H": 6,
+"name": "brown"
+},
+{
+"share": 2.4,
+"hex": "#cea091",
+"L": 0.745,
+"C": 0.058,
+"H": 39,
+"name": "tan"
+}
+],
+"stats": {
+"L5": 0.331,
+"L50": 0.5,
+"L95": 0.92,
+"Cmean": 0.064,
+"C50": 0.062,
+"C90": 0.116,
+"C99": 0.204,
+"strong": 8.9,
+"quiet": 40.6,
+"dark": 45.1,
+"light": 35.0
+},
+"overall": "#ad8f8a"
+},
+"angelico-grain": {
+"title": "Fra Angelico, Shipment of Grain",
+"where": "Book 4, p. 188",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 22.7,
+"hex": "#61563b",
+"L": 0.457,
+"C": 0.044,
+"H": 90,
+"name": "buff"
+},
+{
+"share": 21.1,
+"hex": "#ccc296",
+"L": 0.81,
+"C": 0.06,
+"H": 96,
+"name": "pale buff"
+},
+{
+"share": 19.1,
+"hex": "#edefde",
+"L": 0.945,
+"C": 0.022,
+"H": 112,
+"name": "white"
+},
+{
+"share": 16.0,
+"hex": "#a18552",
+"L": 0.631,
+"C": 0.076,
+"H": 82,
+"name": "ochre"
+},
+{
+"share": 10.4,
+"hex": "#ebb450",
+"L": 0.802,
+"C": 0.132,
+"H": 80,
+"name": "yellow"
+},
+{
+"share": 4.8,
+"hex": "#fbe04b",
+"L": 0.904,
+"C": 0.163,
+"H": 99,
+"name": "pale yellow"
+},
+{
+"share": 3.5,
+"hex": "#332b25",
+"L": 0.296,
+"C": 0.016,
+"H": 63,
+"name": "black"
+},
+{
+"share": 2.5,
+"hex": "#ec4c25",
+"L": 0.637,
+"C": 0.203,
+"H": 35,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.362,
+"L50": 0.754,
+"L95": 0.967,
+"Cmean": 0.069,
+"C50": 0.059,
+"C90": 0.144,
+"C99": 0.218,
+"strong": 17.0,
+"quiet": 42.0,
+"dark": 13.2,
+"light": 42.0
+},
+"overall": "#c1ae88"
+},
+"ladik": {
+"title": "Ladik prayer rug, 18th century",
+"where": "Book 4, p. 190",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 52.2,
+"hex": "#d4573f",
+"L": 0.613,
+"C": 0.163,
+"H": 33,
+"name": "red"
+},
+{
+"share": 29.3,
+"hex": "#efb382",
+"L": 0.812,
+"C": 0.095,
+"H": 60,
+"name": "orange"
+},
+{
+"share": 11.9,
+"hex": "#8b2f27",
+"L": 0.44,
+"C": 0.127,
+"H": 28,
+"name": "deep red"
+},
+{
+"share": 4.6,
+"hex": "#5c1f24",
+"L": 0.334,
+"C": 0.089,
+"H": 19,
+"name": "dark brown"
+},
+{
+"share": 2.0,
+"hex": "#6e4b63",
+"L": 0.458,
+"C": 0.059,
+"H": 339,
+"name": "grey rose"
+}
+],
+"stats": {
+"L5": 0.372,
+"L50": 0.632,
+"L95": 0.872,
+"Cmean": 0.135,
+"C50": 0.13,
+"C90": 0.208,
+"C99": 0.229,
+"strong": 58.8,
+"quiet": 2.1,
+"dark": 12.2,
+"light": 16.7
+},
+"overall": "#d2795b"
+},
+"garden-carpet": {
+"title": "Persian garden carpet, 17th century",
+"where": "Book 4, p. 193",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 31.5,
+"hex": "#2e2b34",
+"L": 0.296,
+"C": 0.017,
+"H": 301,
+"name": "black"
+},
+{
+"share": 20.8,
+"hex": "#a38278",
+"L": 0.636,
+"C": 0.044,
+"H": 38,
+"name": "brown"
+},
+{
+"share": 19.0,
+"hex": "#584a4c",
+"L": 0.425,
+"C": 0.019,
+"H": 11,
+"name": "dark grey"
+},
+{
+"share": 6.7,
+"hex": "#6c696c",
+"L": 0.526,
+"C": 0.006,
+"H": 323,
+"name": "grey"
+},
+{
+"share": 5.2,
+"hex": "#cdb7ab",
+"L": 0.795,
+"C": 0.031,
+"H": 51,
+"name": "tan"
+},
+{
+"share": 4.8,
+"hex": "#deaa64",
+"L": 0.772,
+"C": 0.107,
+"H": 73,
+"name": "ochre"
+},
+{
+"share": 4.2,
+"hex": "#752b2f",
+"L": 0.398,
+"C": 0.104,
+"H": 20,
+"name": "brown"
+},
+{
+"share": 4.1,
+"hex": "#e5d9c8",
+"L": 0.89,
+"C": 0.027,
+"H": 76,
+"name": "cream"
+},
+{
+"share": 3.8,
+"hex": "#aa353c",
+"L": 0.503,
+"C": 0.152,
+"H": 21,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.255,
+"L50": 0.458,
+"L95": 0.828,
+"Cmean": 0.049,
+"C50": 0.039,
+"C90": 0.106,
+"C99": 0.17,
+"strong": 6.6,
+"quiet": 64.3,
+"dark": 48.6,
+"light": 7.3
+},
+"overall": "#866d66"
+},
+"kells": {
+"title": "The Book of Kells",
+"where": "Book 4, p. 194",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 58.0,
+"hex": "#c99168",
+"L": 0.702,
+"C": 0.088,
+"H": 57,
+"name": "orange"
+},
+{
+"share": 32.9,
+"hex": "#975342",
+"L": 0.518,
+"C": 0.095,
+"H": 35,
+"name": "red"
+},
+{
+"share": 9.1,
+"hex": "#552c28",
+"L": 0.347,
+"C": 0.061,
+"H": 26,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.356,
+"L50": 0.632,
+"L95": 0.794,
+"Cmean": 0.09,
+"C50": 0.091,
+"C90": 0.118,
+"C99": 0.133,
+"strong": 8.4,
+"quiet": 5.1,
+"dark": 14.2,
+"light": 4.1
+},
+"overall": "#b47c5b"
+},
+"bonnard-dining": {
+"title": "Bonnard, Dining Room on the Garden",
+"where": "Book 4, p. 195",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 19.2,
+"hex": "#d2512c",
+"L": 0.601,
+"C": 0.171,
+"H": 36,
+"name": "red"
+},
+{
+"share": 17.8,
+"hex": "#e09ea8",
+"L": 0.766,
+"C": 0.08,
+"H": 9,
+"name": "red"
+},
+{
+"share": 14.4,
+"hex": "#ea9349",
+"L": 0.739,
+"C": 0.137,
+"H": 59,
+"name": "orange"
+},
+{
+"share": 13.1,
+"hex": "#943c30",
+"L": 0.474,
+"C": 0.121,
+"H": 30,
+"name": "red"
+},
+{
+"share": 11.0,
+"hex": "#745d52",
+"L": 0.497,
+"C": 0.034,
+"H": 45,
+"name": "brown"
+},
+{
+"share": 5.9,
+"hex": "#b47a5d",
+"L": 0.632,
+"C": 0.083,
+"H": 47,
+"name": "orange"
+},
+{
+"share": 4.8,
+"hex": "#4e2e2f",
+"L": 0.34,
+"C": 0.047,
+"H": 17,
+"name": "dark brown"
+},
+{
+"share": 4.2,
+"hex": "#5266af",
+"L": 0.528,
+"C": 0.118,
+"H": 271,
+"name": "blue"
+},
+{
+"share": 4.0,
+"hex": "#eedaca",
+"L": 0.9,
+"C": 0.031,
+"H": 60,
+"name": "cream"
+},
+{
+"share": 3.4,
+"hex": "#787999",
+"L": 0.587,
+"C": 0.049,
+"H": 284,
+"name": "grey violet"
+},
+{
+"share": 2.2,
+"hex": "#a9a2c8",
+"L": 0.732,
+"C": 0.055,
+"H": 293,
+"name": "grey violet"
+}
+],
+"stats": {
+"L5": 0.383,
+"L50": 0.618,
+"L95": 0.839,
+"Cmean": 0.106,
+"C50": 0.102,
+"C90": 0.177,
+"C99": 0.213,
+"strong": 40.9,
+"quiet": 15.9,
+"dark": 11.8,
+"light": 10.8
+},
+"overall": "#bf7c74"
+},
+"lady": {
+"title": "Persian miniature, lady, 16th century",
+"where": "Book 4, p. 197",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 27.9,
+"hex": "#efb26c",
+"L": 0.806,
+"C": 0.113,
+"H": 69,
+"name": "orange"
+},
+{
+"share": 25.3,
+"hex": "#ebd6c1",
+"L": 0.888,
+"C": 0.037,
+"H": 67,
+"name": "cream"
+},
+{
+"share": 18.2,
+"hex": "#e48647",
+"L": 0.709,
+"C": 0.139,
+"H": 52,
+"name": "orange"
+},
+{
+"share": 10.6,
+"hex": "#4f2e29",
+"L": 0.341,
+"C": 0.051,
+"H": 28,
+"name": "dark brown"
+},
+{
+"share": 8.5,
+"hex": "#bc5d37",
+"L": 0.586,
+"C": 0.133,
+"H": 41,
+"name": "red"
+},
+{
+"share": 4.5,
+"hex": "#b48574",
+"L": 0.657,
+"C": 0.064,
+"H": 40,
+"name": "red"
+},
+{
+"share": 3.5,
+"hex": "#893c29",
+"L": 0.456,
+"C": 0.11,
+"H": 35,
+"name": "red"
+},
+{
+"share": 1.4,
+"hex": "#e54229",
+"L": 0.616,
+"C": 0.203,
+"H": 32,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.336,
+"L50": 0.761,
+"L95": 0.923,
+"Cmean": 0.095,
+"C50": 0.105,
+"C90": 0.148,
+"C99": 0.193,
+"strong": 37.8,
+"quiet": 24.4,
+"dark": 12.1,
+"light": 38.9
+},
+"overall": "#d8a37d"
+},
+"nasturtiums": {
+"title": "Matisse, Nasturtiums and the Dance",
+"where": "Book 4, p. 198",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 69.1,
+"hex": "#242038",
+"L": 0.26,
+"C": 0.045,
+"H": 290,
+"name": "dark grey violet"
+},
+{
+"share": 18.5,
+"hex": "#f34c2e",
+"L": 0.649,
+"C": 0.209,
+"H": 32,
+"name": "red"
+},
+{
+"share": 2.7,
+"hex": "#5f202c",
+"L": 0.344,
+"C": 0.091,
+"H": 12,
+"name": "dark brown"
+},
+{
+"share": 2.5,
+"hex": "#4c4356",
+"L": 0.399,
+"C": 0.034,
+"H": 306,
+"name": "dark grey violet"
+},
+{
+"share": 2.0,
+"hex": "#952f30",
+"L": 0.459,
+"C": 0.138,
+"H": 24,
+"name": "red"
+},
+{
+"share": 1.8,
+"hex": "#f9916d",
+"L": 0.758,
+"C": 0.135,
+"H": 40,
+"name": "red"
+},
+{
+"share": 1.5,
+"hex": "#6a656f",
+"L": 0.514,
+"C": 0.017,
+"H": 307,
+"name": "grey"
+},
+{
+"share": 1.2,
+"hex": "#ecdcd9",
+"L": 0.906,
+"C": 0.018,
+"H": 30,
+"name": "white"
+},
+{
+"share": 0.7,
+"hex": "#a2939a",
+"L": 0.679,
+"C": 0.019,
+"H": 347,
+"name": "grey"
+}
+],
+"stats": {
+"L5": 0.198,
+"L50": 0.288,
+"L95": 0.706,
+"Cmean": 0.083,
+"C50": 0.063,
+"C90": 0.21,
+"C99": 0.243,
+"strong": 22.5,
+"quiet": 40.8,
+"dark": 75.0,
+"light": 1.4
+},
+"overall": "#823c45"
+},
+"indian": {
+"title": "Indian miniature",
+"where": "Book 4, p. 200",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 26.2,
+"hex": "#b83d32",
+"L": 0.536,
+"C": 0.161,
+"H": 29,
+"name": "red"
+},
+{
+"share": 20.2,
+"hex": "#292e45",
+"L": 0.309,
+"C": 0.041,
+"H": 274,
+"name": "dark grey blue"
+},
+{
+"share": 18.5,
+"hex": "#505e8a",
+"L": 0.49,
+"C": 0.072,
+"H": 270,
+"name": "blue"
+},
+{
+"share": 11.0,
+"hex": "#dd7e6b",
+"L": 0.692,
+"C": 0.122,
+"H": 32,
+"name": "red"
+},
+{
+"share": 10.0,
+"hex": "#ddc5bb",
+"L": 0.841,
+"C": 0.031,
+"H": 43,
+"name": "pale tan"
+},
+{
+"share": 8.6,
+"hex": "#f0ece5",
+"L": 0.944,
+"C": 0.01,
+"H": 76,
+"name": "white"
+},
+{
+"share": 3.1,
+"hex": "#6d2f36",
+"L": 0.393,
+"C": 0.089,
+"H": 16,
+"name": "brown"
+},
+{
+"share": 2.4,
+"hex": "#9c939e",
+"L": 0.674,
+"C": 0.02,
+"H": 321,
+"name": "grey"
+}
+],
+"stats": {
+"L5": 0.288,
+"L50": 0.532,
+"L95": 0.94,
+"Cmean": 0.087,
+"C50": 0.075,
+"C90": 0.18,
+"C99": 0.214,
+"strong": 30.6,
+"quiet": 37.2,
+"dark": 27.7,
+"light": 16.3
+},
+"overall": "#a87b80"
+},
+"meshed-tile": {
+"title": "Tilework, Gawhar Shad Mosque, Meshed",
+"where": "Book 4, p. 201",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 30.9,
+"hex": "#2c2123",
+"L": 0.262,
+"C": 0.016,
+"H": 7,
+"name": "black"
+},
+{
+"share": 23.6,
+"hex": "#3f3157",
+"L": 0.346,
+"C": 0.067,
+"H": 300,
+"name": "deep purple"
+},
+{
+"share": 10.9,
+"hex": "#545faf",
+"L": 0.516,
+"C": 0.126,
+"H": 275,
+"name": "blue"
+},
+{
+"share": 10.3,
+"hex": "#eeaf56",
+"L": 0.796,
+"C": 0.128,
+"H": 73,
+"name": "yellow"
+},
+{
+"share": 10.2,
+"hex": "#e3d4c2",
+"L": 0.878,
+"C": 0.029,
+"H": 72,
+"name": "cream"
+},
+{
+"share": 3.1,
+"hex": "#dd6832",
+"L": 0.65,
+"C": 0.161,
+"H": 43,
+"name": "red"
+},
+{
+"share": 3.0,
+"hex": "#6a585f",
+"L": 0.481,
+"C": 0.025,
+"H": 354,
+"name": "grey"
+},
+{
+"share": 2.9,
+"hex": "#b1a4a0",
+"L": 0.729,
+"C": 0.016,
+"H": 40,
+"name": "pale grey"
+},
+{
+"share": 2.6,
+"hex": "#7588c5",
+"L": 0.638,
+"C": 0.094,
+"H": 270,
+"name": "blue"
+},
+{
+"share": 2.4,
+"hex": "#937a6d",
+"L": 0.599,
+"C": 0.037,
+"H": 48,
+"name": "brown"
+}
+],
+"stats": {
+"L5": 0.236,
+"L50": 0.374,
+"L95": 0.89,
+"Cmean": 0.066,
+"C50": 0.053,
+"C90": 0.142,
+"C99": 0.184,
+"strong": 19.4,
+"quiet": 47.8,
+"dark": 55.9,
+"light": 14.2
+},
+"overall": "#897275"
+},
+"odalisque": {
+"title": "Matisse, Odalisque in Red Trousers",
+"where": "Book 4, p. 202",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 33.0,
+"hex": "#f22918",
+"L": 0.618,
+"C": 0.234,
+"H": 30,
+"name": "red"
+},
+{
+"share": 13.3,
+"hex": "#e09f6d",
+"L": 0.755,
+"C": 0.102,
+"H": 58,
+"name": "orange"
+},
+{
+"share": 11.9,
+"hex": "#bf6949",
+"L": 0.612,
+"C": 0.119,
+"H": 41,
+"name": "red"
+},
+{
+"share": 10.4,
+"hex": "#a92e21",
+"L": 0.491,
+"C": 0.161,
+"H": 30,
+"name": "red"
+},
+{
+"share": 5.7,
+"hex": "#b6aca8",
+"L": 0.752,
+"C": 0.012,
+"H": 44,
+"name": "pale grey"
+},
+{
+"share": 5.6,
+"hex": "#5c2f2b",
+"L": 0.362,
+"C": 0.066,
+"H": 25,
+"name": "dark brown"
+},
+{
+"share": 5.0,
+"hex": "#e0d0bc",
+"L": 0.864,
+"C": 0.033,
+"H": 74,
+"name": "cream"
+},
+{
+"share": 4.3,
+"hex": "#998d8e",
+"L": 0.655,
+"C": 0.014,
+"H": 15,
+"name": "grey"
+},
+{
+"share": 4.3,
+"hex": "#2e2124",
+"L": 0.263,
+"C": 0.021,
+"H": 4,
+"name": "black"
+},
+{
+"share": 3.9,
+"hex": "#353a77",
+"L": 0.378,
+"C": 0.101,
+"H": 277,
+"name": "deep blue"
+},
+{
+"share": 2.5,
+"hex": "#696479",
+"L": 0.514,
+"C": 0.033,
+"H": 296,
+"name": "grey violet"
+}
+],
+"stats": {
+"L5": 0.315,
+"L50": 0.627,
+"L95": 0.834,
+"Cmean": 0.139,
+"C50": 0.128,
+"C90": 0.245,
+"C99": 0.248,
+"strong": 53.1,
+"quiet": 18.0,
+"dark": 15.9,
+"light": 8.7
+},
+"overall": "#ca6b5d"
+},
+"ushak": {
+"title": "Ushak white-field carpet, 16th century",
+"where": "Book 4, p. 203",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 35.1,
+"hex": "#b54030",
+"L": 0.532,
+"C": 0.155,
+"H": 30,
+"name": "red"
+},
+{
+"share": 32.3,
+"hex": "#f4bd86",
+"L": 0.835,
+"C": 0.095,
+"H": 65,
+"name": "pale orange"
+},
+{
+"share": 18.1,
+"hex": "#e1825a",
+"L": 0.702,
+"C": 0.13,
+"H": 43,
+"name": "red"
+},
+{
+"share": 14.5,
+"hex": "#542f31",
+"L": 0.353,
+"C": 0.055,
+"H": 16,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.333,
+"L50": 0.645,
+"L95": 0.878,
+"Cmean": 0.119,
+"C50": 0.117,
+"C90": 0.179,
+"C99": 0.21,
+"strong": 47.0,
+"quiet": 6.3,
+"dark": 17.5,
+"light": 24.7
+},
+"overall": "#cd845f"
+},
+"bonnard-fruit": {
+"title": "Bonnard, Nature Morte aux Fruits",
+"where": "Book 4, p. 206",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 19.0,
+"hex": "#ebeade",
+"L": 0.934,
+"C": 0.016,
+"H": 102,
+"name": "white"
+},
+{
+"share": 13.1,
+"hex": "#eecd5b",
+"L": 0.855,
+"C": 0.137,
+"H": 93,
+"name": "pale yellow"
+},
+{
+"share": 12.1,
+"hex": "#332224",
+"L": 0.273,
+"C": 0.027,
+"H": 9,
+"name": "dark brown"
+},
+{
+"share": 11.0,
+"hex": "#c99451",
+"L": 0.704,
+"C": 0.105,
+"H": 71,
+"name": "orange"
+},
+{
+"share": 9.5,
+"hex": "#765949",
+"L": 0.489,
+"C": 0.046,
+"H": 51,
+"name": "brown"
+},
+{
+"share": 9.4,
+"hex": "#bb322d",
+"L": 0.528,
+"C": 0.175,
+"H": 27,
+"name": "red"
+},
+{
+"share": 7.1,
+"hex": "#d9cbb3",
+"L": 0.848,
+"C": 0.036,
+"H": 82,
+"name": "pale buff"
+},
+{
+"share": 5.8,
+"hex": "#b7aa9b",
+"L": 0.745,
+"C": 0.026,
+"H": 72,
+"name": "buff"
+},
+{
+"share": 4.9,
+"hex": "#7b2326",
+"L": 0.397,
+"C": 0.121,
+"H": 23,
+"name": "deep red"
+},
+{
+"share": 4.1,
+"hex": "#8f8786",
+"L": 0.63,
+"C": 0.01,
+"H": 24,
+"name": "grey"
+},
+{
+"share": 3.9,
+"hex": "#dc7148",
+"L": 0.664,
+"C": 0.145,
+"H": 41,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.257,
+"L50": 0.709,
+"L95": 0.946,
+"Cmean": 0.076,
+"C50": 0.061,
+"C90": 0.161,
+"C99": 0.215,
+"strong": 30.3,
+"quiet": 45.8,
+"dark": 20.4,
+"light": 37.3
+},
+"overall": "#c1a386"
+},
+"durrow": {
+"title": "The Book of Durrow",
+"where": "Book 4, p. 207",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 56.5,
+"hex": "#daba89",
+"L": 0.805,
+"C": 0.074,
+"H": 78,
+"name": "yellow"
+},
+{
+"share": 11.6,
+"hex": "#4d332e",
+"L": 0.349,
+"C": 0.039,
+"H": 30,
+"name": "dark brown"
+},
+{
+"share": 9.9,
+"hex": "#b78f69",
+"L": 0.679,
+"C": 0.071,
+"H": 64,
+"name": "orange"
+},
+{
+"share": 8.3,
+"hex": "#e8dfcf",
+"L": 0.907,
+"C": 0.023,
+"H": 83,
+"name": "white"
+},
+{
+"share": 7.7,
+"hex": "#c34d37",
+"L": 0.574,
+"C": 0.156,
+"H": 33,
+"name": "red"
+},
+{
+"share": 6.0,
+"hex": "#88573e",
+"L": 0.504,
+"C": 0.075,
+"H": 48,
+"name": "orange"
+}
+],
+"stats": {
+"L5": 0.341,
+"L50": 0.773,
+"L95": 0.901,
+"Cmean": 0.074,
+"C50": 0.067,
+"C90": 0.13,
+"C99": 0.183,
+"strong": 14.7,
+"quiet": 31.8,
+"dark": 12.9,
+"light": 39.3
+},
+"overall": "#c8a783"
+},
+"giotto-egypt": {
+"title": "Giotto, Flight into Egypt (detail)",
+"where": "Book 4, p. 208",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 49.9,
+"hex": "#a39e88",
+"L": 0.698,
+"C": 0.032,
+"H": 98,
+"name": "buff"
+},
+{
+"share": 20.9,
+"hex": "#e0daac",
+"L": 0.883,
+"C": 0.061,
+"H": 102,
+"name": "pale yellow"
+},
+{
+"share": 19.6,
+"hex": "#796358",
+"L": 0.518,
+"C": 0.033,
+"H": 47,
+"name": "brown"
+},
+{
+"share": 8.1,
+"hex": "#6da2c7",
+"L": 0.689,
+"C": 0.078,
+"H": 239,
+"name": "blue"
+},
+{
+"share": 1.5,
+"hex": "#472e24",
+"L": 0.328,
+"C": 0.04,
+"H": 43,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.463,
+"L50": 0.691,
+"L95": 0.909,
+"Cmean": 0.048,
+"C50": 0.045,
+"C90": 0.093,
+"C99": 0.135,
+"strong": 2.1,
+"quiet": 54.8,
+"dark": 4.2,
+"light": 24.3
+},
+"overall": "#a9a591"
+},
+"tepotzotlan": {
+"title": "Church in Tepotzotlan",
+"where": "Book 4, p. 209",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 44.5,
+"hex": "#20191a",
+"L": 0.223,
+"C": 0.011,
+"H": 16,
+"name": "black"
+},
+{
+"share": 23.7,
+"hex": "#522222",
+"L": 0.322,
+"C": 0.072,
+"H": 23,
+"name": "dark brown"
+},
+{
+"share": 11.9,
+"hex": "#9e2a22",
+"L": 0.468,
+"C": 0.154,
+"H": 29,
+"name": "red"
+},
+{
+"share": 4.2,
+"hex": "#6c74ad",
+"L": 0.577,
+"C": 0.088,
+"H": 277,
+"name": "blue"
+},
+{
+"share": 3.6,
+"hex": "#e14125",
+"L": 0.607,
+"C": 0.2,
+"H": 32,
+"name": "red"
+},
+{
+"share": 2.9,
+"hex": "#634b4a",
+"L": 0.437,
+"C": 0.033,
+"H": 22,
+"name": "brown"
+},
+{
+"share": 2.8,
+"hex": "#d6814a",
+"L": 0.684,
+"C": 0.127,
+"H": 52,
+"name": "orange"
+},
+{
+"share": 2.5,
+"hex": "#966750",
+"L": 0.558,
+"C": 0.07,
+"H": 47,
+"name": "orange"
+},
+{
+"share": 1.6,
+"hex": "#e1b865",
+"L": 0.802,
+"C": 0.112,
+"H": 84,
+"name": "yellow"
+},
+{
+"share": 1.6,
+"hex": "#4e4080",
+"L": 0.419,
+"C": 0.103,
+"H": 291,
+"name": "deep purple"
+},
+{
+"share": 0.8,
+"hex": "#f4f1c1",
+"L": 0.949,
+"C": 0.063,
+"H": 105,
+"name": "pale yellow"
+}
+],
+"stats": {
+"L5": 0.197,
+"L50": 0.291,
+"L95": 0.662,
+"Cmean": 0.067,
+"C50": 0.049,
+"C90": 0.156,
+"C99": 0.225,
+"strong": 21.2,
+"quiet": 50.4,
+"dark": 75.9,
+"light": 1.6
+},
+"overall": "#6e3e3d"
+},
+"giotto-francis": {
+"title": "Giotto, Confirmation of the Rule",
+"where": "Book 4, p. 211",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 32.0,
+"hex": "#c08173",
+"L": 0.663,
+"C": 0.081,
+"H": 32,
+"name": "red"
+},
+{
+"share": 25.1,
+"hex": "#92504d",
+"L": 0.51,
+"C": 0.088,
+"H": 24,
+"name": "red"
+},
+{
+"share": 19.1,
+"hex": "#5b3436",
+"L": 0.375,
+"C": 0.056,
+"H": 17,
+"name": "dark brown"
+},
+{
+"share": 18.9,
+"hex": "#d9b9af",
+"L": 0.812,
+"C": 0.04,
+"H": 38,
+"name": "pale tan"
+},
+{
+"share": 4.9,
+"hex": "#ecdbd1",
+"L": 0.903,
+"C": 0.023,
+"H": 52,
+"name": "white"
+}
+],
+"stats": {
+"L5": 0.345,
+"L50": 0.609,
+"L95": 0.875,
+"Cmean": 0.07,
+"C50": 0.069,
+"C90": 0.119,
+"C99": 0.143,
+"strong": 9.3,
+"quiet": 32.4,
+"dark": 20.4,
+"light": 16.1
+},
+"overall": "#b1837c"
+},
+"vuillard": {
+"title": "Vuillard, Mother and Child",
+"where": "Book 4, p. 212",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 38.8,
+"hex": "#8e4d39",
+"L": 0.494,
+"C": 0.093,
+"H": 38,
+"name": "brown"
+},
+{
+"share": 29.6,
+"hex": "#bc815a",
+"L": 0.653,
+"C": 0.091,
+"H": 54,
+"name": "orange"
+},
+{
+"share": 11.3,
+"hex": "#7f7998",
+"L": 0.593,
+"C": 0.046,
+"H": 293,
+"name": "grey violet"
+},
+{
+"share": 9.5,
+"hex": "#dfaf74",
+"L": 0.786,
+"C": 0.095,
+"H": 72,
+"name": "orange"
+},
+{
+"share": 4.9,
+"hex": "#503831",
+"L": 0.367,
+"C": 0.037,
+"H": 37,
+"name": "dark brown"
+},
+{
+"share": 3.3,
+"hex": "#eed8c0",
+"L": 0.895,
+"C": 0.04,
+"H": 69,
+"name": "cream"
+},
+{
+"share": 2.6,
+"hex": "#f9cc46",
+"L": 0.862,
+"C": 0.153,
+"H": 90,
+"name": "pale yellow"
+}
+],
+"stats": {
+"L5": 0.398,
+"L50": 0.587,
+"L95": 0.848,
+"Cmean": 0.087,
+"C50": 0.087,
+"C90": 0.132,
+"C99": 0.166,
+"strong": 16.5,
+"quiet": 16.6,
+"dark": 13.1,
+"light": 9.2
+},
+"overall": "#ab7b62"
+},
+"bronze": {
+"title": "Chinese bronze",
+"where": "Book 4, p. 214",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 34.1,
+"hex": "#2b2221",
+"L": 0.262,
+"C": 0.013,
+"H": 27,
+"name": "black"
+},
+{
+"share": 31.8,
+"hex": "#583e34",
+"L": 0.39,
+"C": 0.04,
+"H": 41,
+"name": "dark brown"
+},
+{
+"share": 17.6,
+"hex": "#e1cfa4",
+"L": 0.858,
+"C": 0.06,
+"H": 88,
+"name": "cream"
+},
+{
+"share": 16.5,
+"hex": "#ad8f6a",
+"L": 0.668,
+"C": 0.062,
+"H": 72,
+"name": "orange"
+}
+],
+"stats": {
+"L5": 0.227,
+"L50": 0.375,
+"L95": 0.893,
+"Cmean": 0.04,
+"C50": 0.037,
+"C90": 0.077,
+"C99": 0.103,
+"strong": 0.0,
+"quiet": 65.7,
+"dark": 59.4,
+"light": 15.0
+},
+"overall": "#88765d"
+},
+"shaker": {
+"title": "Shaker boxes",
+"where": "Book 4, p. 215",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 34.9,
+"hex": "#1d1d1b",
+"L": 0.23,
+"C": 0.003,
+"H": 95,
+"name": "black"
+},
+{
+"share": 33.9,
+"hex": "#244447",
+"L": 0.365,
+"C": 0.038,
+"H": 203,
+"name": "dark grey teal"
+},
+{
+"share": 10.0,
+"hex": "#e6702e",
+"L": 0.675,
+"C": 0.165,
+"H": 46,
+"name": "orange"
+},
+{
+"share": 7.2,
+"hex": "#a44623",
+"L": 0.512,
+"C": 0.133,
+"H": 40,
+"name": "red"
+},
+{
+"share": 5.9,
+"hex": "#fcd14a",
+"L": 0.875,
+"C": 0.154,
+"H": 91,
+"name": "pale yellow"
+},
+{
+"share": 2.6,
+"hex": "#f99e38",
+"L": 0.775,
+"C": 0.154,
+"H": 64,
+"name": "orange"
+},
+{
+"share": 1.9,
+"hex": "#542d1b",
+"L": 0.342,
+"C": 0.064,
+"H": 44,
+"name": "dark brown"
+},
+{
+"share": 1.6,
+"hex": "#54a0d4",
+"L": 0.68,
+"C": 0.108,
+"H": 240,
+"name": "blue"
+},
+{
+"share": 1.3,
+"hex": "#4c7385",
+"L": 0.534,
+"C": 0.052,
+"H": 228,
+"name": "grey blue"
+},
+{
+"share": 0.6,
+"hex": "#fcd8b1",
+"L": 0.904,
+"C": 0.065,
+"H": 69,
+"name": "pale orange"
+}
+],
+"stats": {
+"L5": 0.214,
+"L50": 0.36,
+"L95": 0.847,
+"Cmean": 0.061,
+"C50": 0.037,
+"C90": 0.166,
+"C99": 0.19,
+"strong": 23.5,
+"quiet": 67.0,
+"dark": 71.4,
+"light": 7.0
+},
+"overall": "#7f5b41"
+},
+"gauguin": {
+"title": "Gauguin, Anna the Javanese",
+"where": "Book 4, p. 216",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 21.4,
+"hex": "#e8c2b5",
+"L": 0.844,
+"C": 0.047,
+"H": 42,
+"name": "pale tan"
+},
+{
+"share": 18.5,
+"hex": "#4c3e46",
+"L": 0.382,
+"C": 0.023,
+"H": 342,
+"name": "dark grey"
+},
+{
+"share": 15.9,
+"hex": "#a24d48",
+"L": 0.525,
+"C": 0.114,
+"H": 25,
+"name": "red"
+},
+{
+"share": 11.3,
+"hex": "#292024",
+"L": 0.257,
+"C": 0.015,
+"H": 352,
+"name": "black"
+},
+{
+"share": 6.7,
+"hex": "#5c6174",
+"L": 0.496,
+"C": 0.03,
+"H": 272,
+"name": "grey blue"
+},
+{
+"share": 6.6,
+"hex": "#4079c6",
+"L": 0.574,
+"C": 0.134,
+"H": 257,
+"name": "blue"
+},
+{
+"share": 6.4,
+"hex": "#e75a35",
+"L": 0.645,
+"C": 0.183,
+"H": 35,
+"name": "red"
+},
+{
+"share": 4.4,
+"hex": "#e09487",
+"L": 0.74,
+"C": 0.094,
+"H": 31,
+"name": "red"
+},
+{
+"share": 3.1,
+"hex": "#8fa3c6",
+"L": 0.712,
+"C": 0.057,
+"H": 263,
+"name": "grey blue"
+},
+{
+"share": 3.1,
+"hex": "#767990",
+"L": 0.583,
+"C": 0.035,
+"H": 279,
+"name": "grey blue"
+},
+{
+"share": 2.7,
+"hex": "#f9ec76",
+"L": 0.931,
+"C": 0.141,
+"H": 103,
+"name": "pale yellow"
+}
+],
+"stats": {
+"L5": 0.253,
+"L50": 0.548,
+"L95": 0.886,
+"Cmean": 0.071,
+"C50": 0.054,
+"C90": 0.154,
+"C99": 0.206,
+"strong": 22.1,
+"quiet": 46.8,
+"dark": 29.8,
+"light": 22.2
+},
+"overall": "#a68181"
+},
+"angelico-innocents": {
+"title": "Fra Angelico, Massacre of the Innocents (detail)",
+"where": "Book 4, p. 219",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 22.3,
+"hex": "#49352e",
+"L": 0.349,
+"C": 0.031,
+"H": 41,
+"name": "dark brown"
+},
+{
+"share": 21.2,
+"hex": "#e4481b",
+"L": 0.619,
+"C": 0.2,
+"H": 35,
+"name": "red"
+},
+{
+"share": 20.0,
+"hex": "#e9c469",
+"L": 0.834,
+"C": 0.118,
+"H": 88,
+"name": "pale yellow"
+},
+{
+"share": 13.3,
+"hex": "#d39441",
+"L": 0.713,
+"C": 0.124,
+"H": 70,
+"name": "orange"
+},
+{
+"share": 6.5,
+"hex": "#231b18",
+"L": 0.231,
+"C": 0.013,
+"H": 43,
+"name": "black"
+},
+{
+"share": 5.3,
+"hex": "#824425",
+"L": 0.457,
+"C": 0.096,
+"H": 46,
+"name": "brown"
+},
+{
+"share": 5.1,
+"hex": "#ab642f",
+"L": 0.575,
+"C": 0.114,
+"H": 55,
+"name": "orange"
+},
+{
+"share": 3.7,
+"hex": "#6b6154",
+"L": 0.499,
+"C": 0.025,
+"H": 76,
+"name": "grey"
+},
+{
+"share": 2.1,
+"hex": "#8e8b83",
+"L": 0.636,
+"C": 0.012,
+"H": 86,
+"name": "grey"
+},
+{
+"share": 0.4,
+"hex": "#f7efdb",
+"L": 0.953,
+"C": 0.028,
+"H": 88,
+"name": "cream"
+}
+],
+"stats": {
+"L5": 0.253,
+"L50": 0.606,
+"L95": 0.862,
+"Cmean": 0.106,
+"C50": 0.109,
+"C90": 0.21,
+"C99": 0.23,
+"strong": 43.9,
+"quiet": 26.5,
+"dark": 31.2,
+"light": 16.7
+},
+"overall": "#b87b46"
+},
+"lorsch": {
+"title": "Fresco, Abbey Gateway, Lorsch, 8th century",
+"where": "Book 4, p. 220",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 39.4,
+"hex": "#eeded9",
+"L": 0.912,
+"C": 0.02,
+"H": 38,
+"name": "white"
+},
+{
+"share": 23.1,
+"hex": "#d0aca0",
+"L": 0.773,
+"C": 0.046,
+"H": 38,
+"name": "tan"
+},
+{
+"share": 20.9,
+"hex": "#a0796a",
+"L": 0.611,
+"C": 0.054,
+"H": 42,
+"name": "brown"
+},
+{
+"share": 13.6,
+"hex": "#5f4b40",
+"L": 0.43,
+"C": 0.033,
+"H": 49,
+"name": "brown"
+},
+{
+"share": 3.0,
+"hex": "#272826",
+"L": 0.275,
+"C": 0.003,
+"H": 131,
+"name": "black"
+}
+],
+"stats": {
+"L5": 0.367,
+"L50": 0.777,
+"L95": 0.947,
+"Cmean": 0.036,
+"C50": 0.033,
+"C90": 0.067,
+"C99": 0.098,
+"strong": 0.0,
+"quiet": 75.9,
+"dark": 11.0,
+"light": 45.8
+},
+"overall": "#c8b1a9"
+},
+"mountains": {
+"title": "Persian miniature, Mountains and Streams, Bihbahan 1398",
+"where": "Book 4, p. 221",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 49.4,
+"hex": "#ecdfcd",
+"L": 0.91,
+"C": 0.029,
+"H": 78,
+"name": "cream"
+},
+{
+"share": 11.6,
+"hex": "#8a4d33",
+"L": 0.488,
+"C": 0.091,
+"H": 43,
+"name": "brown"
+},
+{
+"share": 9.8,
+"hex": "#45352d",
+"L": 0.343,
+"C": 0.026,
+"H": 45,
+"name": "dark brown"
+},
+{
+"share": 8.9,
+"hex": "#cc7e47",
+"L": 0.665,
+"C": 0.119,
+"H": 54,
+"name": "orange"
+},
+{
+"share": 5.9,
+"hex": "#345795",
+"L": 0.462,
+"C": 0.109,
+"H": 261,
+"name": "blue"
+},
+{
+"share": 4.2,
+"hex": "#cab3a4",
+"L": 0.783,
+"C": 0.034,
+"H": 56,
+"name": "tan"
+},
+{
+"share": 3.5,
+"hex": "#ab938c",
+"L": 0.683,
+"C": 0.031,
+"H": 36,
+"name": "brown"
+},
+{
+"share": 3.4,
+"hex": "#8e726d",
+"L": 0.578,
+"C": 0.037,
+"H": 31,
+"name": "brown"
+},
+{
+"share": 3.2,
+"hex": "#645b66",
+"L": 0.483,
+"C": 0.021,
+"H": 320,
+"name": "grey"
+}
+],
+"stats": {
+"L5": 0.348,
+"L50": 0.807,
+"L95": 0.948,
+"Cmean": 0.054,
+"C50": 0.049,
+"C90": 0.116,
+"C99": 0.166,
+"strong": 8.8,
+"quiet": 51.2,
+"dark": 15.8,
+"light": 50.5
+},
+"overall": "#c5b1a5"
+},
+"piero-sheba": {
+"title": "Piero della Francesca, Solomon and the Queen of Sheba",
+"where": "Book 4, p. 222",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 29.4,
+"hex": "#dfb270",
+"L": 0.789,
+"C": 0.098,
+"H": 76,
+"name": "ochre"
+},
+{
+"share": 15.2,
+"hex": "#9e3e2e",
+"L": 0.492,
+"C": 0.131,
+"H": 32,
+"name": "red"
+},
+{
+"share": 13.8,
+"hex": "#c77243",
+"L": 0.638,
+"C": 0.123,
+"H": 49,
+"name": "orange"
+},
+{
+"share": 12.2,
+"hex": "#353332",
+"L": 0.323,
+"C": 0.004,
+"H": 37,
+"name": "dark grey"
+},
+{
+"share": 11.0,
+"hex": "#662d2a",
+"L": 0.375,
+"C": 0.084,
+"H": 25,
+"name": "dark brown"
+},
+{
+"share": 8.7,
+"hex": "#62634b",
+"L": 0.493,
+"C": 0.037,
+"H": 109,
+"name": "buff"
+},
+{
+"share": 6.0,
+"hex": "#f3e0aa",
+"L": 0.91,
+"C": 0.074,
+"H": 91,
+"name": "pale yellow"
+},
+{
+"share": 3.7,
+"hex": "#9d9665",
+"L": 0.666,
+"C": 0.067,
+"H": 101,
+"name": "ochre"
+}
+],
+"stats": {
+"L5": 0.301,
+"L50": 0.599,
+"L95": 0.887,
+"Cmean": 0.089,
+"C50": 0.095,
+"C90": 0.143,
+"C99": 0.178,
+"strong": 24.6,
+"quiet": 21.0,
+"dark": 27.9,
+"light": 18.8
+},
+"overall": "#b2865b"
+},
+"isfahan-tile": {
+"title": "Mosaic tile panel, Darb-i-Kushk, Isfahan",
+"where": "Book 4, p. 223",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 39.2,
+"hex": "#2a2223",
+"L": 0.263,
+"C": 0.013,
+"H": 8,
+"name": "black"
+},
+{
+"share": 21.7,
+"hex": "#ed773c",
+"L": 0.695,
+"C": 0.162,
+"H": 45,
+"name": "red"
+},
+{
+"share": 13.7,
+"hex": "#f5a849",
+"L": 0.79,
+"C": 0.141,
+"H": 69,
+"name": "orange"
+},
+{
+"share": 13.0,
+"hex": "#3f594f",
+"L": 0.44,
+"C": 0.036,
+"H": 169,
+"name": "grey green"
+},
+{
+"share": 4.3,
+"hex": "#9f8967",
+"L": 0.642,
+"C": 0.055,
+"H": 79,
+"name": "buff"
+},
+{
+"share": 3.2,
+"hex": "#61352b",
+"L": 0.381,
+"C": 0.065,
+"H": 34,
+"name": "brown"
+},
+{
+"share": 3.0,
+"hex": "#8e4e3c",
+"L": 0.496,
+"C": 0.091,
+"H": 37,
+"name": "brown"
+},
+{
+"share": 1.3,
+"hex": "#40a2c6",
+"L": 0.67,
+"C": 0.104,
+"H": 226,
+"name": "blue"
+},
+{
+"share": 0.6,
+"hex": "#fcf6e8",
+"L": 0.975,
+"C": 0.02,
+"H": 87,
+"name": "white"
+}
+],
+"stats": {
+"L5": 0.238,
+"L50": 0.453,
+"L95": 0.802,
+"Cmean": 0.078,
+"C50": 0.054,
+"C90": 0.168,
+"C99": 0.195,
+"strong": 34.6,
+"quiet": 48.0,
+"dark": 49.7,
+"light": 5.2
+},
+"overall": "#a26844"
+},
+"palumbo": {
+"title": "Hotel Palumbo, Ravello",
+"where": "Book 4, p. 224",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 35.5,
+"hex": "#e5d8af",
+"L": 0.883,
+"C": 0.056,
+"H": 93,
+"name": "cream"
+},
+{
+"share": 29.6,
+"hex": "#201b19",
+"L": 0.227,
+"C": 0.008,
+"H": 36,
+"name": "black"
+},
+{
+"share": 14.1,
+"hex": "#45302a",
+"L": 0.332,
+"C": 0.033,
+"H": 38,
+"name": "dark brown"
+},
+{
+"share": 10.1,
+"hex": "#af8c6e",
+"L": 0.666,
+"C": 0.06,
+"H": 63,
+"name": "orange"
+},
+{
+"share": 6.5,
+"hex": "#755e4b",
+"L": 0.5,
+"C": 0.041,
+"H": 62,
+"name": "brown"
+},
+{
+"share": 2.4,
+"hex": "#7e362d",
+"L": 0.429,
+"C": 0.103,
+"H": 29,
+"name": "brown"
+},
+{
+"share": 1.9,
+"hex": "#af5140",
+"L": 0.55,
+"C": 0.126,
+"H": 32,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.208,
+"L50": 0.509,
+"L95": 0.941,
+"Cmean": 0.045,
+"C50": 0.044,
+"C90": 0.084,
+"C99": 0.139,
+"strong": 2.7,
+"quiet": 57.6,
+"dark": 46.5,
+"light": 30.9
+},
+"overall": "#a29377"
+},
+"bonnard-martha": {
+"title": "Bonnard, Martha in a Red Blouse",
+"where": "Book 4, p. 225",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 49.7,
+"hex": "#c79259",
+"L": 0.698,
+"C": 0.097,
+"H": 67,
+"name": "orange"
+},
+{
+"share": 17.8,
+"hex": "#4e4043",
+"L": 0.388,
+"C": 0.02,
+"H": 5,
+"name": "dark grey"
+},
+{
+"share": 14.5,
+"hex": "#d82e21",
+"L": 0.574,
+"C": 0.207,
+"H": 30,
+"name": "red"
+},
+{
+"share": 10.1,
+"hex": "#756653",
+"L": 0.52,
+"C": 0.034,
+"H": 74,
+"name": "buff"
+},
+{
+"share": 5.2,
+"hex": "#292933",
+"L": 0.286,
+"C": 0.019,
+"H": 286,
+"name": "black"
+},
+{
+"share": 2.6,
+"hex": "#e0d5b3",
+"L": 0.874,
+"C": 0.048,
+"H": 93,
+"name": "cream"
+}
+],
+"stats": {
+"L5": 0.316,
+"L50": 0.609,
+"L95": 0.797,
+"Cmean": 0.094,
+"C50": 0.086,
+"C90": 0.2,
+"C99": 0.232,
+"strong": 33.1,
+"quiet": 30.2,
+"dark": 22.3,
+"light": 4.7
+},
+"overall": "#b17955"
+},
+"bonnard-gate": {
+"title": "Bonnard, Garden Gate of the Villa Bosquet",
+"where": "Book 4, p. 226",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 38.0,
+"hex": "#c1ab79",
+"L": 0.747,
+"C": 0.071,
+"H": 87,
+"name": "ochre"
+},
+{
+"share": 22.5,
+"hex": "#7e7b60",
+"L": 0.578,
+"C": 0.04,
+"H": 102,
+"name": "buff"
+},
+{
+"share": 16.5,
+"hex": "#505049",
+"L": 0.429,
+"C": 0.011,
+"H": 103,
+"name": "dark grey"
+},
+{
+"share": 10.7,
+"hex": "#c67d45",
+"L": 0.655,
+"C": 0.116,
+"H": 57,
+"name": "orange"
+},
+{
+"share": 6.7,
+"hex": "#ded3be",
+"L": 0.871,
+"C": 0.031,
+"H": 83,
+"name": "cream"
+},
+{
+"share": 3.9,
+"hex": "#8f553a",
+"L": 0.509,
+"C": 0.087,
+"H": 45,
+"name": "red"
+},
+{
+"share": 1.7,
+"hex": "#dc552f",
+"L": 0.622,
+"C": 0.177,
+"H": 36,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.403,
+"L50": 0.65,
+"L95": 0.855,
+"Cmean": 0.067,
+"C50": 0.06,
+"C90": 0.122,
+"C99": 0.17,
+"strong": 11.2,
+"quiet": 40.6,
+"dark": 10.3,
+"light": 14.5
+},
+"overall": "#aa926f"
+},
+"sower": {
+"title": "Van Gogh, The Sower",
+"where": "Book 4, p. 227",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 32.8,
+"hex": "#d4aa49",
+"L": 0.759,
+"C": 0.124,
+"H": 85,
+"name": "yellow"
+},
+{
+"share": 28.9,
+"hex": "#282528",
+"L": 0.268,
+"C": 0.006,
+"H": 324,
+"name": "black"
+},
+{
+"share": 18.0,
+"hex": "#4c4043",
+"L": 0.386,
+"C": 0.017,
+"H": 1,
+"name": "dark grey"
+},
+{
+"share": 11.6,
+"hex": "#776466",
+"L": 0.522,
+"C": 0.024,
+"H": 11,
+"name": "grey"
+},
+{
+"share": 3.6,
+"hex": "#6c7aac",
+"L": 0.589,
+"C": 0.079,
+"H": 271,
+"name": "blue"
+},
+{
+"share": 2.8,
+"hex": "#a17a47",
+"L": 0.606,
+"C": 0.083,
+"H": 72,
+"name": "olive"
+},
+{
+"share": 2.4,
+"hex": "#9c8e9b",
+"L": 0.662,
+"C": 0.025,
+"H": 328,
+"name": "grey violet"
+}
+],
+"stats": {
+"L5": 0.239,
+"L50": 0.488,
+"L95": 0.802,
+"Cmean": 0.062,
+"C50": 0.04,
+"C90": 0.142,
+"C99": 0.157,
+"strong": 22.2,
+"quiet": 54.5,
+"dark": 46.0,
+"light": 5.4
+},
+"overall": "#917651"
+},
+"yuruk": {
+"title": "Anatolian Yuruk carpet",
+"where": "Book 4, p. 228",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 45.6,
+"hex": "#d19d83",
+"L": 0.737,
+"C": 0.072,
+"H": 47,
+"name": "orange"
+},
+{
+"share": 18.4,
+"hex": "#a36155",
+"L": 0.565,
+"C": 0.089,
+"H": 32,
+"name": "red"
+},
+{
+"share": 18.3,
+"hex": "#d85e4b",
+"L": 0.632,
+"C": 0.158,
+"H": 31,
+"name": "red"
+},
+{
+"share": 10.3,
+"hex": "#eed7c4",
+"L": 0.893,
+"C": 0.035,
+"H": 62,
+"name": "cream"
+},
+{
+"share": 3.0,
+"hex": "#8a8a97",
+"L": 0.637,
+"C": 0.021,
+"H": 288,
+"name": "grey"
+},
+{
+"share": 2.7,
+"hex": "#786e7d",
+"L": 0.553,
+"C": 0.025,
+"H": 316,
+"name": "grey violet"
+},
+{
+"share": 1.8,
+"hex": "#615464",
+"L": 0.463,
+"C": 0.031,
+"H": 319,
+"name": "grey violet"
+}
+],
+"stats": {
+"L5": 0.516,
+"L50": 0.682,
+"L95": 0.895,
+"Cmean": 0.086,
+"C50": 0.08,
+"C90": 0.157,
+"C99": 0.202,
+"strong": 17.4,
+"quiet": 19.5,
+"dark": 0.7,
+"light": 15.0
+},
+"overall": "#ca917f"
+},
+"dish": {
+"title": "Turkish dish, 16th century",
+"where": "Book 4, p. 228",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 28.6,
+"hex": "#cab1a5",
+"L": 0.778,
+"C": 0.034,
+"H": 45,
+"name": "tan"
+},
+{
+"share": 20.2,
+"hex": "#eee7ea",
+"L": 0.935,
+"C": 0.007,
+"H": 355,
+"name": "white"
+},
+{
+"share": 13.9,
+"hex": "#8f6e65",
+"L": 0.567,
+"C": 0.044,
+"H": 34,
+"name": "brown"
+},
+{
+"share": 12.4,
+"hex": "#5f4340",
+"L": 0.412,
+"C": 0.039,
+"H": 26,
+"name": "dark brown"
+},
+{
+"share": 10.5,
+"hex": "#5695db",
+"L": 0.659,
+"C": 0.124,
+"H": 252,
+"name": "blue"
+},
+{
+"share": 7.3,
+"hex": "#929cbb",
+"L": 0.696,
+"C": 0.047,
+"H": 271,
+"name": "grey blue"
+},
+{
+"share": 7.0,
+"hex": "#5e6a8f",
+"L": 0.528,
+"C": 0.061,
+"H": 271,
+"name": "blue"
+}
+],
+"stats": {
+"L5": 0.401,
+"L50": 0.698,
+"L95": 0.972,
+"Cmean": 0.049,
+"C50": 0.042,
+"C90": 0.099,
+"C99": 0.152,
+"strong": 6.4,
+"quiet": 61.1,
+"dark": 10.1,
+"light": 32.8
+},
+"overall": "#b0a7b1"
+},
+"beijing": {
+"title": "Red and gilded arch, Imperial City, Beijing",
+"where": "Book 4, p. 229",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 30.4,
+"hex": "#f24421",
+"L": 0.639,
+"C": 0.216,
+"H": 33,
+"name": "red"
+},
+{
+"share": 29.6,
+"hex": "#562520",
+"L": 0.333,
+"C": 0.073,
+"H": 27,
+"name": "dark brown"
+},
+{
+"share": 12.9,
+"hex": "#9b2d22",
+"L": 0.464,
+"C": 0.147,
+"H": 30,
+"name": "red"
+},
+{
+"share": 8.5,
+"hex": "#b8724a",
+"L": 0.62,
+"C": 0.104,
+"H": 50,
+"name": "orange"
+},
+{
+"share": 7.5,
+"hex": "#ead5b1",
+"L": 0.882,
+"C": 0.054,
+"H": 81,
+"name": "cream"
+},
+{
+"share": 3.9,
+"hex": "#dda971",
+"L": 0.77,
+"C": 0.095,
+"H": 68,
+"name": "orange"
+},
+{
+"share": 3.6,
+"hex": "#f68640",
+"L": 0.732,
+"C": 0.16,
+"H": 50,
+"name": "orange"
+},
+{
+"share": 3.5,
+"hex": "#85523b",
+"L": 0.492,
+"C": 0.077,
+"H": 45,
+"name": "brown"
+}
+],
+"stats": {
+"L5": 0.279,
+"L50": 0.562,
+"L95": 0.858,
+"Cmean": 0.133,
+"C50": 0.122,
+"C90": 0.231,
+"C99": 0.243,
+"strong": 50.8,
+"quiet": 10.6,
+"dark": 34.8,
+"light": 8.1
+},
+"overall": "#bf6146"
+},
+"bistami": {
+"title": "Blue tile and brown brick, Sanctuary of Bayazid Bistami",
+"where": "Book 4, p. 235",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 18.7,
+"hex": "#4a332e",
+"L": 0.347,
+"C": 0.035,
+"H": 32,
+"name": "dark brown"
+},
+{
+"share": 16.9,
+"hex": "#c0a496",
+"L": 0.739,
+"C": 0.039,
+"H": 47,
+"name": "tan"
+},
+{
+"share": 16.5,
+"hex": "#9b786d",
+"L": 0.605,
+"C": 0.047,
+"H": 38,
+"name": "brown"
+},
+{
+"share": 13.7,
+"hex": "#794838",
+"L": 0.456,
+"C": 0.073,
+"H": 38,
+"name": "brown"
+},
+{
+"share": 11.8,
+"hex": "#d6cfd0",
+"L": 0.859,
+"C": 0.008,
+"H": 6,
+"name": "pale grey"
+},
+{
+"share": 6.8,
+"hex": "#4469a8",
+"L": 0.523,
+"C": 0.108,
+"H": 261,
+"name": "blue"
+},
+{
+"share": 5.9,
+"hex": "#44465b",
+"L": 0.401,
+"C": 0.036,
+"H": 282,
+"name": "dark grey violet"
+},
+{
+"share": 5.3,
+"hex": "#66606b",
+"L": 0.498,
+"C": 0.019,
+"H": 312,
+"name": "grey"
+},
+{
+"share": 4.4,
+"hex": "#99a5c1",
+"L": 0.723,
+"C": 0.043,
+"H": 267,
+"name": "grey blue"
+}
+],
+"stats": {
+"L5": 0.328,
+"L50": 0.552,
+"L95": 0.859,
+"Cmean": 0.051,
+"C50": 0.045,
+"C90": 0.095,
+"C99": 0.145,
+"strong": 3.5,
+"quiet": 56.4,
+"dark": 32.0,
+"light": 12.1
+},
+"overall": "#948184"
+},
+"b3-martinez": {
+"title": "The Martinez house, Alexander 1984",
+"where": "Book 3, p. 619",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 42.3,
+"hex": "#205381",
+"L": 0.432,
+"C": 0.094,
+"H": 249,
+"name": "deep blue"
+},
+{
+"share": 13.5,
+"hex": "#5d4843",
+"L": 0.422,
+"C": 0.031,
+"H": 33,
+"name": "brown"
+},
+{
+"share": 11.3,
+"hex": "#5c8cb7",
+"L": 0.622,
+"C": 0.085,
+"H": 247,
+"name": "blue"
+},
+{
+"share": 11.2,
+"hex": "#29252c",
+"L": 0.271,
+"C": 0.014,
+"H": 311,
+"name": "black"
+},
+{
+"share": 9.5,
+"hex": "#957863",
+"L": 0.594,
+"C": 0.048,
+"H": 56,
+"name": "brown"
+},
+{
+"share": 5.8,
+"hex": "#f8f9f9",
+"L": 0.982,
+"C": 0.002,
+"H": 161,
+"name": "white"
+},
+{
+"share": 3.7,
+"hex": "#c3a78d",
+"L": 0.746,
+"C": 0.048,
+"H": 64,
+"name": "tan"
+},
+{
+"share": 2.8,
+"hex": "#cececc",
+"L": 0.85,
+"C": 0.002,
+"H": 112,
+"name": "pale grey"
+}
+],
+"stats": {
+"L5": 0.272,
+"L50": 0.464,
+"L95": 0.953,
+"Cmean": 0.066,
+"C50": 0.064,
+"C90": 0.124,
+"C99": 0.139,
+"strong": 11.9,
+"quiet": 35.8,
+"dark": 46.1,
+"light": 8.5
+},
+"overall": "#6f778c"
+},
+"b3-linz": {
+"title": "Hand-painted interior of the Linz Cafe, Alexander 1981",
+"where": "Book 3, p. 621",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 37.6,
+"hex": "#6c4c42",
+"L": 0.449,
+"C": 0.046,
+"H": 39,
+"name": "brown"
+},
+{
+"share": 15.3,
+"hex": "#e5eac6",
+"L": 0.923,
+"C": 0.048,
+"H": 113,
+"name": "pale grey green"
+},
+{
+"share": 14.1,
+"hex": "#26211d",
+"L": 0.253,
+"C": 0.012,
+"H": 63,
+"name": "black"
+},
+{
+"share": 12.1,
+"hex": "#7da979",
+"L": 0.69,
+"C": 0.084,
+"H": 143,
+"name": "green"
+},
+{
+"share": 8.8,
+"hex": "#f1c07f",
+"L": 0.838,
+"C": 0.099,
+"H": 74,
+"name": "pale yellow"
+},
+{
+"share": 5.9,
+"hex": "#6b7f5c",
+"L": 0.571,
+"C": 0.057,
+"H": 132,
+"name": "grey green"
+},
+{
+"share": 3.6,
+"hex": "#cd7b56",
+"L": 0.662,
+"C": 0.114,
+"H": 45,
+"name": "red"
+},
+{
+"share": 2.5,
+"hex": "#ca3f34",
+"L": 0.567,
+"C": 0.177,
+"H": 28,
+"name": "red"
+}
+],
+"stats": {
+"L5": 0.23,
+"L50": 0.532,
+"L95": 0.948,
+"Cmean": 0.061,
+"C50": 0.059,
+"C90": 0.107,
+"C99": 0.187,
+"strong": 6.5,
+"quiet": 39.2,
+"dark": 33.3,
+"light": 21.9
+},
+"overall": "#9c8f71"
+},
+"b3-kitchen-fire": {
+"title": "Fireplace in the hand-painted kitchen, Alexander 1986",
+"where": "Book 3, p. 623",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 37.2,
+"hex": "#ecce8a",
+"L": 0.863,
+"C": 0.093,
+"H": 87,
+"name": "pale yellow"
+},
+{
+"share": 19.7,
+"hex": "#ca845b",
+"L": 0.677,
+"C": 0.103,
+"H": 51,
+"name": "orange"
+},
+{
+"share": 13.6,
+"hex": "#5a4435",
+"L": 0.407,
+"C": 0.039,
+"H": 56,
+"name": "dark brown"
+},
+{
+"share": 13.4,
+"hex": "#29261d",
+"L": 0.268,
+"C": 0.017,
+"H": 89,
+"name": "black"
+},
+{
+"share": 10.6,
+"hex": "#89704e",
+"L": 0.562,
+"C": 0.057,
+"H": 75,
+"name": "buff"
+},
+{
+"share": 3.6,
+"hex": "#d1472f",
+"L": 0.588,
+"C": 0.178,
+"H": 32,
+"name": "red"
+},
+{
+"share": 1.9,
+"hex": "#fdfcf4",
+"L": 0.991,
+"C": 0.011,
+"H": 102,
+"name": "white"
+}
+],
+"stats": {
+"L5": 0.256,
+"L50": 0.675,
+"L95": 0.921,
+"Cmean": 0.08,
+"C50": 0.076,
+"C90": 0.141,
+"C99": 0.191,
+"strong": 19.0,
+"quiet": 26.4,
+"dark": 24.2,
+"light": 34.2
+},
+"overall": "#be9b6e"
+},
+"b3-kitchen-mock": {
+"title": "Paper mock-up of the kitchen",
+"where": "Book 3, p. 624",
+"light": true,
+"said": [
+[
+"greenish yellow",
+50
+],
+[
+"green",
+30
+],
+[
+"red",
+10
+],
+[
+"turquoise-blue",
+2
+]
+],
+"colours": [
+{
+"share": 47.8,
+"hex": "#a9854e",
+"L": 0.64,
+"C": 0.085,
+"H": 77,
+"name": "ochre"
+},
+{
+"share": 22.6,
+"hex": "#a83933",
+"L": 0.504,
+"C": 0.147,
+"H": 27,
+"name": "red"
+},
+{
+"share": 17.4,
+"hex": "#72583c",
+"L": 0.48,
+"C": 0.054,
+"H": 68,
+"name": "brown"
+},
+{
+"share": 9.0,
+"hex": "#d7b288",
+"L": 0.787,
+"C": 0.071,
+"H": 70,
+"name": "orange"
+},
+{
+"share": 2.0,
+"hex": "#6a2627",
+"L": 0.37,
+"C": 0.097,
+"H": 22,
+"name": "dark brown"
+},
+{
+"share": 1.2,
+"hex": "#361c18",
+"L": 0.261,
+"C": 0.043,
+"H": 30,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.407,
+"L50": 0.573,
+"L95": 0.775,
+"Cmean": 0.094,
+"C50": 0.088,
+"C90": 0.151,
+"C99": 0.162,
+"strong": 22.9,
+"quiet": 10.9,
+"dark": 9.3,
+"light": 2.5
+},
+"overall": "#a6774e"
+},
+"b3-kitchen-2": {
+"title": "The painted kitchen, bench and wall",
+"where": "Book 3, p. 625",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 42.0,
+"hex": "#b08652",
+"L": 0.648,
+"C": 0.086,
+"H": 71,
+"name": "orange"
+},
+{
+"share": 16.7,
+"hex": "#b64c3c",
+"L": 0.552,
+"C": 0.141,
+"H": 30,
+"name": "red"
+},
+{
+"share": 14.8,
+"hex": "#ebb56b",
+"L": 0.808,
+"C": 0.111,
+"H": 74,
+"name": "yellow"
+},
+{
+"share": 12.7,
+"hex": "#fceec6",
+"L": 0.951,
+"C": 0.054,
+"H": 91,
+"name": "cream"
+},
+{
+"share": 5.3,
+"hex": "#856141",
+"L": 0.521,
+"C": 0.066,
+"H": 62,
+"name": "orange"
+},
+{
+"share": 4.8,
+"hex": "#7f372b",
+"L": 0.432,
+"C": 0.103,
+"H": 31,
+"name": "brown"
+},
+{
+"share": 2.7,
+"hex": "#f4874f",
+"L": 0.733,
+"C": 0.15,
+"H": 47,
+"name": "orange"
+},
+{
+"share": 1.0,
+"hex": "#4e271c",
+"L": 0.322,
+"C": 0.063,
+"H": 36,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.456,
+"L50": 0.659,
+"L95": 0.971,
+"Cmean": 0.098,
+"C50": 0.096,
+"C90": 0.144,
+"C99": 0.183,
+"strong": 23.7,
+"quiet": 7.7,
+"dark": 4.5,
+"light": 20.7
+},
+"overall": "#c5976b"
+},
+"b3-kitchen-done": {
+"title": "The finished hand-painted kitchen",
+"where": "Book 3, p. 626",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 44.6,
+"hex": "#74463a",
+"L": 0.446,
+"C": 0.067,
+"H": 36,
+"name": "brown"
+},
+{
+"share": 17.1,
+"hex": "#a27850",
+"L": 0.604,
+"C": 0.076,
+"H": 64,
+"name": "orange"
+},
+{
+"share": 15.1,
+"hex": "#e5dbc5",
+"L": 0.893,
+"C": 0.032,
+"H": 85,
+"name": "cream"
+},
+{
+"share": 14.9,
+"hex": "#c7a270",
+"L": 0.734,
+"C": 0.08,
+"H": 75,
+"name": "ochre"
+},
+{
+"share": 5.6,
+"hex": "#3a2226",
+"L": 0.285,
+"C": 0.037,
+"H": 10,
+"name": "dark brown"
+},
+{
+"share": 2.7,
+"hex": "#1a1314",
+"L": 0.197,
+"C": 0.012,
+"H": 10,
+"name": "black"
+}
+],
+"stats": {
+"L5": 0.281,
+"L50": 0.528,
+"L95": 0.917,
+"Cmean": 0.065,
+"C50": 0.065,
+"C90": 0.11,
+"C99": 0.138,
+"strong": 6.0,
+"quiet": 36.5,
+"dark": 31.6,
+"light": 16.5
+},
+"overall": "#a0826b"
+},
+"b3-sala": {
+"title": "Hand-painted children's bed alcoves, Sala house",
+"where": "Book 3, p. 630",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 30.6,
+"hex": "#1a110f",
+"L": 0.188,
+"C": 0.015,
+"H": 35,
+"name": "black"
+},
+{
+"share": 20.3,
+"hex": "#410c0e",
+"L": 0.252,
+"C": 0.081,
+"H": 24,
+"name": "dark brown"
+},
+{
+"share": 16.3,
+"hex": "#810f1c",
+"L": 0.39,
+"C": 0.146,
+"H": 23,
+"name": "deep red"
+},
+{
+"share": 13.2,
+"hex": "#c31e2f",
+"L": 0.527,
+"C": 0.196,
+"H": 23,
+"name": "red"
+},
+{
+"share": 3.8,
+"hex": "#31a4ba",
+"L": 0.666,
+"C": 0.104,
+"H": 214,
+"name": "teal"
+},
+{
+"share": 3.0,
+"hex": "#2a4485",
+"L": 0.403,
+"C": 0.113,
+"H": 265,
+"name": "deep blue"
+},
+{
+"share": 2.8,
+"hex": "#147cb0",
+"L": 0.558,
+"C": 0.118,
+"H": 238,
+"name": "blue"
+},
+{
+"share": 2.6,
+"hex": "#2b2347",
+"L": 0.284,
+"C": 0.066,
+"H": 292,
+"name": "deep purple"
+},
+{
+"share": 2.2,
+"hex": "#b0d9df",
+"L": 0.859,
+"C": 0.044,
+"H": 207,
+"name": "pale grey teal"
+},
+{
+"share": 2.1,
+"hex": "#cb6c45",
+"L": 0.634,
+"C": 0.132,
+"H": 43,
+"name": "red"
+},
+{
+"share": 1.7,
+"hex": "#eda95b",
+"L": 0.785,
+"C": 0.124,
+"H": 68,
+"name": "orange"
+},
+{
+"share": 1.5,
+"hex": "#6f583e",
+"L": 0.477,
+"C": 0.049,
+"H": 72,
+"name": "brown"
+}
+],
+"stats": {
+"L5": 0.165,
+"L50": 0.303,
+"L95": 0.695,
+"Cmean": 0.092,
+"C50": 0.088,
+"C90": 0.185,
+"C99": 0.225,
+"strong": 36.8,
+"quiet": 33.0,
+"dark": 71.9,
+"light": 2.5
+},
+"overall": "#72424a"
+},
+"b3-kaiser": {
+"title": "The blue of the Kaiser house",
+"where": "Book 3, p. 631",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 40.7,
+"hex": "#181811",
+"L": 0.206,
+"C": 0.012,
+"H": 102,
+"name": "black"
+},
+{
+"share": 18.3,
+"hex": "#f9f4eb",
+"L": 0.968,
+"C": 0.013,
+"H": 80,
+"name": "white"
+},
+{
+"share": 12.6,
+"hex": "#4b4332",
+"L": 0.386,
+"C": 0.03,
+"H": 88,
+"name": "dark buff"
+},
+{
+"share": 6.4,
+"hex": "#be9b62",
+"L": 0.708,
+"C": 0.085,
+"H": 78,
+"name": "ochre"
+},
+{
+"share": 4.8,
+"hex": "#b4aca7",
+"L": 0.751,
+"C": 0.012,
+"H": 55,
+"name": "pale grey"
+},
+{
+"share": 4.8,
+"hex": "#d7c7b5",
+"L": 0.839,
+"C": 0.031,
+"H": 72,
+"name": "pale tan"
+},
+{
+"share": 4.1,
+"hex": "#876e40",
+"L": 0.551,
+"C": 0.07,
+"H": 81,
+"name": "olive"
+},
+{
+"share": 3.2,
+"hex": "#8b8a8b",
+"L": 0.635,
+"C": 0.001,
+"H": 338,
+"name": "grey"
+},
+{
+"share": 2.5,
+"hex": "#2b2546",
+"L": 0.288,
+"C": 0.06,
+"H": 290,
+"name": "dark grey violet"
+},
+{
+"share": 2.5,
+"hex": "#66676a",
+"L": 0.515,
+"C": 0.005,
+"H": 261,
+"name": "grey"
+}
+],
+"stats": {
+"L5": 0.167,
+"L50": 0.389,
+"L95": 1.0,
+"Cmean": 0.035,
+"C50": 0.026,
+"C90": 0.079,
+"C99": 0.123,
+"strong": 1.2,
+"quiet": 74.4,
+"dark": 54.0,
+"light": 23.5
+},
+"overall": "#958d83"
+},
+"b3-hall": {
+"title": "Painted mock-up for the Eishin Great Hall",
+"where": "Book 3, p. 635",
+"light": true,
+"said": null,
+"colours": [
+{
+"share": 35.6,
+"hex": "#795447",
+"L": 0.482,
+"C": 0.054,
+"H": 40,
+"name": "brown"
+},
+{
+"share": 22.9,
+"hex": "#c49573",
+"L": 0.706,
+"C": 0.074,
+"H": 57,
+"name": "orange"
+},
+{
+"share": 20.2,
+"hex": "#fbf5e8",
+"L": 0.972,
+"C": 0.019,
+"H": 89,
+"name": "white"
+},
+{
+"share": 19.5,
+"hex": "#ebd7bf",
+"L": 0.89,
+"C": 0.039,
+"H": 72,
+"name": "cream"
+},
+{
+"share": 1.8,
+"hex": "#442e2b",
+"L": 0.326,
+"C": 0.033,
+"H": 29,
+"name": "dark brown"
+}
+],
+"stats": {
+"L5": 0.398,
+"L50": 0.716,
+"L95": 0.981,
+"Cmean": 0.049,
+"C50": 0.047,
+"C90": 0.085,
+"C99": 0.115,
+"strong": 0.5,
+"quiet": 54.1,
+"dark": 14.1,
+"light": 41.0
+},
+"overall": "#c5ae9c"
+}
+}

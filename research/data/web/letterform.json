@@ -1,0 +1,1470 @@
+{
+ "name": "Letterform Archive",
+ "slug": "letterform",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://letterformarchive.org/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Duplicate Ionic\", abacaxi-devanagari, \"Kohinoor Devanagari\", serif",
+     "size": "18px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Skip to main menu\nSkip to main content\nS"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Duplicate Sans XCond\", sans-serif",
+     "size": "77.76px",
+     "weight": "300",
+     "lh": "76.2048px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 628,
+     "text": "New Exhibitions"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "16px",
+     "weight": "900",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 259,
+     "text": ""
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Duplicate Ionic\", serif",
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 593,
+     "text": "Letterform Archive is now home to Sims\u2019s"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "36px",
+     "weight": "900",
+     "lh": "38px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 370,
+     "text": "Rare Book Sale 2026"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "19.8px",
+     "weight": "900",
+     "lh": "23.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 308,
+     "text": "Subscription to Mischief: Graffiti Zines"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "\"Duplicate Sans\"",
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px",
+     "ls": "0.4px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 593,
+     "text": "Letterform Archive is now home to Sims\u2019s",
+     "parentW": 593,
+     "chars": 260
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", abacaxi-devanagari",
+     "size": "20px",
+     "weight": "700",
+     "lh": "normal",
+     "ls": "0.4px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 132,
+     "text": "Plan your visit"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, abacaxi-devanagari, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "19.5556px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 148,
+     "text": "You\u00a0can\u00a0get\u00a0us\u00a0there."
+    },
+    "button": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, sans-serif",
+     "size": "14px",
+     "weight": "700",
+     "lh": "17px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 25, 25)",
+     "w": 139,
+     "text": "Become a Member"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 5662
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--wp-block-synced-color": "#7a00df",
+     "--wp-block-synced-color--rgb": "122,0,223",
+     "--wp-bound-block-color": "var(--wp-block-synced-color)",
+     "--wp-editor-canvas-background": "#ddd",
+     "--wp-admin-theme-color": "#007cba",
+     "--wp-admin-theme-color--rgb": "0,124,186",
+     "--wp-admin-theme-color-darker-10": "#006ba1",
+     "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+     "--wp-admin-theme-color-darker-20": "#005a87",
+     "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+     "--wp-admin-border-width-focus": "1.5px",
+     "--wp--preset--font-size--normal": "16px",
+     "--wp--preset--font-size--huge": "42px",
+     "--wp-admin--admin-bar--position-offset": "0px",
+     "--wp--preset--aspect-ratio--square": "1",
+     "--wp--preset--aspect-ratio--4-3": "4/3",
+     "--wp--preset--aspect-ratio--3-4": "3/4",
+     "--wp--preset--aspect-ratio--3-2": "3/2",
+     "--wp--preset--aspect-ratio--2-3": "2/3",
+     "--wp--preset--aspect-ratio--16-9": "16/9",
+     "--wp--preset--aspect-ratio--9-16": "9/16",
+     "--wp--preset--color--black": "#000000",
+     "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+     "--wp--preset--color--white": "#ffffff",
+     "--wp--preset--color--pale-pink": "#f78da7",
+     "--wp--preset--color--vivid-red": "#cf2e2e",
+     "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+     "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+     "--wp--preset--color--light-green-cyan": "#7bdcb5",
+     "--wp--preset--color--vivid-green-cyan": "#00d084",
+     "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+     "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+     "--wp--preset--color--vivid-purple": "#9b51e0",
+     "--wp--preset--color--red": "#FF1919",
+     "--wp--preset--color--dark-red": "#CB1111",
+     "--wp--preset--color--black-gray": "#383838",
+     "--wp--preset--color--dark-gray": "#808080",
+     "--wp--preset--color--medium-gray": "#D5D5D5",
+     "--wp--preset--color--light-gray": "#F5F5F5",
+     "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+     "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+     "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+     "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+     "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+     "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+     "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+     "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+     "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+     "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+     "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+     "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+     "--wp--preset--font-size--small": "14px",
+     "--wp--preset--font-size--medium": "18px",
+     "--wp--preset--font-size--large": "20px",
+     "--wp--preset--font-size--x-large": "42px",
+     "--wp--preset--spacing--20": "0.44rem",
+     "--wp--preset--spacing--30": "0.67rem",
+     "--wp--preset--spacing--40": "1rem",
+     "--wp--preset--spacing--50": "1.5rem",
+     "--wp--preset--spacing--60": "2.25rem",
+     "--wp--preset--spacing--70": "3.38rem",
+     "--wp--preset--spacing--80": "5.06rem",
+     "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+     "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+     "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)"
+    },
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/build/global.css?ver=1790694534",
+     "https://use.typekit.net/dcw2frb.css",
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/block-hero-eoy.css?ver=6.8.12",
+     "https://form-assets.mailchimp.com/snippet/fonts/50141082"
+    ],
+    "elements": 1350,
+    "computedTransitions": {
+     "0.2s | ease-in-out": 226,
+     "0.2s, 0.2s, 0.2s, 0.1s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 1,
+     "0.2s, 0.2s, 0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 12,
+     "0.2s, 0.2s | ease-in-out, ease-in-out": 60,
+     "0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out": 9,
+     "0.4s, 0.4s | ease-in-out, ease-in-out": 2,
+     "0.3s | ease": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://load.sumo.com/",
+     "https://js.hs-analytics.net/analytics/1796917500000/39617486.js",
+     "https://js.hubspot.com/web-interactives-embed.js",
+     "https://js.hs-banner.com/v2/39617486/banner.js",
+     "https://js.hscollectedforms.net/collectedforms.js",
+     "https://www.googletagmanager.com/gtag/js?id=AW-652724211&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-9VNCG4J7XV&cx=c&gtm=4e6c81",
+     "https://connect.facebook.net/signals/config/914564906205555?v=2.9.445&r=stable&domain=letterformarchive.org&hme=cbe7cb90d14413a5ea42d5ead2d4",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.google-analytics.com/analytics.js",
+     "https://chimpstatic.com/mcjs-connected/js/users/b62be5a8d92f13ffb2c8ac6c8/21b0ff64ab9a420e9ecaabcb5.js",
+     "https://cdn.segment.com/analytics.js/v1/platform/analytics.min.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TT4S2PL",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://kit.fontawesome.com/331708f28c.js?ver=6.0.0",
+     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.min.js",
+     "https://plausible.io/js/script.pageview-props.revenue.tagged-events.js",
+     "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/652724211/?random=1796917591729&cv=11&fst=1796917591729&bg=ffffff&guid=ON&a",
+     "https://form-assets.mailchimp.com/snippet/account/50141082?site=21b0ff64ab9a420e9ecaabcb5",
+     "https://js.hs-scripts.com/39617486.js?integration=WordPress&ver=11.3.82",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/manifest.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/vendor.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/scripts.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/js/build/global.js?ver=1794482296"
+    ],
+    "globals": [
+     "Swiper"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Duplicate Ionic",
+     "Duplicate Sans",
+     "abacaxi-devanagari",
+     "Duplicate Sans XCond"
+    ]
+   },
+   "inlineLen": 53176,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    },
+    {
+     "at": "hover nav a, header a",
+     "anims": [
+      {
+       "type": "CSSTransition",
+       "name": "outline-width",
+       "dur": 200,
+       "easing": "ease-in-out",
+       "delay": 0
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     39.2
+    ],
+    [
+     "#000000",
+     11.6
+    ],
+    [
+     "#fcfaf6",
+     10.9
+    ],
+    [
+     "#bbae8e",
+     9.5
+    ],
+    [
+     "#f0e8cf",
+     8.0
+    ],
+    [
+     "#ce0c67",
+     5.4
+    ],
+    [
+     "#7b9d9d",
+     4.3
+    ],
+    [
+     "#9f5849",
+     4.2
+    ],
+    [
+     "#e3ab6e",
+     3.9
+    ],
+    [
+     "#052138",
+     1.3
+    ],
+    [
+     "#fafefd",
+     1.0
+    ],
+    [
+     "#fdfafd",
+     0.8
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "about",
+   "url": "https://letterformarchive.org/about/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-about-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-about-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Duplicate Ionic\", abacaxi-devanagari, \"Kohinoor Devanagari\", serif",
+     "size": "18px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Skip to main menu\nSkip to main content\nS"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "48px",
+     "weight": "900",
+     "lh": "50px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 578,
+     "text": "About Us"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "16px",
+     "weight": "900",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 259,
+     "text": ""
+    },
+    "h3": null,
+    "h4": {
+     "tag": "h4",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "26px",
+     "weight": "700",
+     "lh": "28px",
+     "ls": "normal",
+     "color": "rgb(255, 25, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1002,
+     "text": "Board of Directors"
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Duplicate Ionic\", abacaxi-devanagari, \"Kohinoor Devanagari\", serif",
+     "size": "18px",
+     "weight": "400",
+     "lh": "24.3px",
+     "ls": "0.36px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 744,
+     "text": "Stephen\u00a0\u201cStewf\u201d\u00a0Coles, Associate Curator",
+     "parentW": 797,
+     "chars": 771
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "20px",
+     "weight": "700",
+     "lh": "26px",
+     "ls": "normal",
+     "color": "rgb(255, 25, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 86,
+     "text": "Our Story"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, abacaxi-devanagari, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "19.5556px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 148,
+     "text": "You\u00a0can\u00a0get\u00a0us\u00a0there."
+    },
+    "button": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, sans-serif",
+     "size": "14px",
+     "weight": "700",
+     "lh": "17px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 25, 25)",
+     "w": 139,
+     "text": "Become a Member"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 16725
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--wp-block-synced-color": "#7a00df",
+     "--wp-block-synced-color--rgb": "122,0,223",
+     "--wp-bound-block-color": "var(--wp-block-synced-color)",
+     "--wp-editor-canvas-background": "#ddd",
+     "--wp-admin-theme-color": "#007cba",
+     "--wp-admin-theme-color--rgb": "0,124,186",
+     "--wp-admin-theme-color-darker-10": "#006ba1",
+     "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+     "--wp-admin-theme-color-darker-20": "#005a87",
+     "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+     "--wp-admin-border-width-focus": "1.5px",
+     "--wp--preset--font-size--normal": "16px",
+     "--wp--preset--font-size--huge": "42px",
+     "--wp-admin--admin-bar--position-offset": "0px",
+     "--wp--preset--aspect-ratio--square": "1",
+     "--wp--preset--aspect-ratio--4-3": "4/3",
+     "--wp--preset--aspect-ratio--3-4": "3/4",
+     "--wp--preset--aspect-ratio--3-2": "3/2",
+     "--wp--preset--aspect-ratio--2-3": "2/3",
+     "--wp--preset--aspect-ratio--16-9": "16/9",
+     "--wp--preset--aspect-ratio--9-16": "9/16",
+     "--wp--preset--color--black": "#000000",
+     "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+     "--wp--preset--color--white": "#ffffff",
+     "--wp--preset--color--pale-pink": "#f78da7",
+     "--wp--preset--color--vivid-red": "#cf2e2e",
+     "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+     "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+     "--wp--preset--color--light-green-cyan": "#7bdcb5",
+     "--wp--preset--color--vivid-green-cyan": "#00d084",
+     "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+     "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+     "--wp--preset--color--vivid-purple": "#9b51e0",
+     "--wp--preset--color--red": "#FF1919",
+     "--wp--preset--color--dark-red": "#CB1111",
+     "--wp--preset--color--black-gray": "#383838",
+     "--wp--preset--color--dark-gray": "#808080",
+     "--wp--preset--color--medium-gray": "#D5D5D5",
+     "--wp--preset--color--light-gray": "#F5F5F5",
+     "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+     "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+     "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+     "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+     "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+     "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+     "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+     "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+     "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+     "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+     "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+     "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+     "--wp--preset--font-size--small": "14px",
+     "--wp--preset--font-size--medium": "18px",
+     "--wp--preset--font-size--large": "20px",
+     "--wp--preset--font-size--x-large": "42px",
+     "--wp--preset--spacing--20": "0.44rem",
+     "--wp--preset--spacing--30": "0.67rem",
+     "--wp--preset--spacing--40": "1rem",
+     "--wp--preset--spacing--50": "1.5rem",
+     "--wp--preset--spacing--60": "2.25rem",
+     "--wp--preset--spacing--70": "3.38rem",
+     "--wp--preset--spacing--80": "5.06rem",
+     "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+     "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+     "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)"
+    },
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/build/global.css?ver=1790694534",
+     "https://use.typekit.net/dcw2frb.css",
+     "https://form-assets.mailchimp.com/snippet/fonts/50141082"
+    ],
+    "elements": 1321,
+    "computedTransitions": {
+     "0.2s | ease-in-out": 247,
+     "0.2s, 0.2s, 0.2s, 0.1s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 1,
+     "0.2s, 0.2s, 0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 11,
+     "0.2s, 0.2s | ease-in-out, ease-in-out": 25,
+     "0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out": 1,
+     "0.4s, 0.4s | ease-in-out, ease-in-out": 2
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://js.hs-analytics.net/analytics/1796917500000/39617486.js",
+     "https://js.hubspot.com/web-interactives-embed.js",
+     "https://js.hs-banner.com/v2/39617486/banner.js",
+     "https://js.hscollectedforms.net/collectedforms.js",
+     "https://load.sumo.com/",
+     "https://www.googletagmanager.com/gtag/js?id=AW-652724211&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-9VNCG4J7XV&cx=c&gtm=4e6c81",
+     "https://connect.facebook.net/signals/config/914564906205555?v=2.9.445&r=stable&domain=letterformarchive.org&hme=cbe7cb90d14413a5ea42d5ead2d4",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.google-analytics.com/analytics.js",
+     "https://chimpstatic.com/mcjs-connected/js/users/b62be5a8d92f13ffb2c8ac6c8/21b0ff64ab9a420e9ecaabcb5.js",
+     "https://cdn.segment.com/analytics.js/v1/platform/analytics.min.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TT4S2PL",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://kit.fontawesome.com/331708f28c.js?ver=6.0.0",
+     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.min.js",
+     "https://plausible.io/js/script.pageview-props.revenue.tagged-events.js",
+     "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/652724211/?random=1796917614745&cv=11&fst=1796917614745&bg=ffffff&guid=ON&a",
+     "https://js.hs-scripts.com/39617486.js?integration=WordPress&ver=11.3.82",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/manifest.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/vendor.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/scripts.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/js/build/global.js?ver=1794482296",
+     "https://form-assets.mailchimp.com/snippet/account/50141082?site=21b0ff64ab9a420e9ecaabcb5"
+    ],
+    "globals": [
+     "Swiper"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Duplicate Ionic",
+     "Duplicate Sans",
+     "DuplicateSans-normal-700",
+     "DuplicateSans-normal-400",
+     "DuplicateSans-normal-900"
+    ]
+   },
+   "inlineLen": 62668,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#000000",
+     48.6
+    ],
+    [
+     "#ffffff",
+     18.7
+    ],
+    [
+     "#cda58a",
+     7.3
+    ],
+    [
+     "#c6c7bf",
+     6.3
+    ],
+    [
+     "#ce513a",
+     5.8
+    ],
+    [
+     "#5e9a92",
+     5.4
+    ],
+    [
+     "#524f47",
+     4.5
+    ],
+    [
+     "#380d0e",
+     1.6
+    ],
+    [
+     "#ede4dc",
+     0.9
+    ],
+    [
+     "#fee5dd",
+     0.5
+    ],
+    [
+     "#021113",
+     0.2
+    ],
+    [
+     "#030304",
+     0.2
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://letterformarchive.org/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Duplicate Ionic\", abacaxi-devanagari, \"Kohinoor Devanagari\", serif",
+     "size": "18px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Skip to main menu\nSkip to main content\nS"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Duplicate Sans XCond\", sans-serif",
+     "size": "53px",
+     "weight": "300",
+     "lh": "51.94px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 352,
+     "text": "New Exhibitions"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "16px",
+     "weight": "900",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 259,
+     "text": ""
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Duplicate Ionic\", serif",
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 320,
+     "text": "Our next pop-up exhibition is on view in"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "32px",
+     "weight": "900",
+     "lh": "34px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 320,
+     "text": "Rare Book Sale 2026"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "19.8px",
+     "weight": "900",
+     "lh": "23.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 182,
+     "text": "Subscription to Mischief: Graffiti Zines"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "\"Duplicate Sans\"",
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px",
+     "ls": "0.4px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 320,
+     "text": "Letterform Archive is now home to Sims\u2019s",
+     "parentW": 320,
+     "chars": 260
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", abacaxi-devanagari",
+     "size": "20px",
+     "weight": "700",
+     "lh": "normal",
+     "ls": "0.4px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 132,
+     "text": "Plan your visit"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, abacaxi-devanagari, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "19.5556px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 148,
+     "text": "You\u00a0can\u00a0get\u00a0us\u00a0there."
+    },
+    "button": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, sans-serif",
+     "size": "14px",
+     "weight": "700",
+     "lh": "17px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 25, 25)",
+     "w": 0,
+     "text": "Become a Member"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 7339
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--wp-block-synced-color": "#7a00df",
+     "--wp-block-synced-color--rgb": "122,0,223",
+     "--wp-bound-block-color": "var(--wp-block-synced-color)",
+     "--wp-editor-canvas-background": "#ddd",
+     "--wp-admin-theme-color": "#007cba",
+     "--wp-admin-theme-color--rgb": "0,124,186",
+     "--wp-admin-theme-color-darker-10": "#006ba1",
+     "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+     "--wp-admin-theme-color-darker-20": "#005a87",
+     "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+     "--wp-admin-border-width-focus": "1.5px",
+     "--wp--preset--font-size--normal": "16px",
+     "--wp--preset--font-size--huge": "42px",
+     "--wp-admin--admin-bar--position-offset": "0px",
+     "--wp--preset--aspect-ratio--square": "1",
+     "--wp--preset--aspect-ratio--4-3": "4/3",
+     "--wp--preset--aspect-ratio--3-4": "3/4",
+     "--wp--preset--aspect-ratio--3-2": "3/2",
+     "--wp--preset--aspect-ratio--2-3": "2/3",
+     "--wp--preset--aspect-ratio--16-9": "16/9",
+     "--wp--preset--aspect-ratio--9-16": "9/16",
+     "--wp--preset--color--black": "#000000",
+     "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+     "--wp--preset--color--white": "#ffffff",
+     "--wp--preset--color--pale-pink": "#f78da7",
+     "--wp--preset--color--vivid-red": "#cf2e2e",
+     "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+     "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+     "--wp--preset--color--light-green-cyan": "#7bdcb5",
+     "--wp--preset--color--vivid-green-cyan": "#00d084",
+     "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+     "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+     "--wp--preset--color--vivid-purple": "#9b51e0",
+     "--wp--preset--color--red": "#FF1919",
+     "--wp--preset--color--dark-red": "#CB1111",
+     "--wp--preset--color--black-gray": "#383838",
+     "--wp--preset--color--dark-gray": "#808080",
+     "--wp--preset--color--medium-gray": "#D5D5D5",
+     "--wp--preset--color--light-gray": "#F5F5F5",
+     "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+     "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+     "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+     "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+     "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+     "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+     "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+     "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+     "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+     "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+     "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+     "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+     "--wp--preset--font-size--small": "14px",
+     "--wp--preset--font-size--medium": "18px",
+     "--wp--preset--font-size--large": "20px",
+     "--wp--preset--font-size--x-large": "42px",
+     "--wp--preset--spacing--20": "0.44rem",
+     "--wp--preset--spacing--30": "0.67rem",
+     "--wp--preset--spacing--40": "1rem",
+     "--wp--preset--spacing--50": "1.5rem",
+     "--wp--preset--spacing--60": "2.25rem",
+     "--wp--preset--spacing--70": "3.38rem",
+     "--wp--preset--spacing--80": "5.06rem",
+     "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+     "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+     "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)"
+    },
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/build/global.css?ver=1790694534",
+     "https://use.typekit.net/dcw2frb.css",
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/block-hero-eoy.css?ver=6.8.12",
+     "https://form-assets.mailchimp.com/snippet/fonts/50141082"
+    ],
+    "elements": 1088,
+    "computedTransitions": {
+     "0.2s | ease-in-out": 219,
+     "0.2s, 0.2s, 0.2s, 0.1s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 1,
+     "0.2s, 0.2s, 0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 12,
+     "0.2s, 0.2s | ease-in-out, ease-in-out": 26,
+     "0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out": 9,
+     "0.4s, 0.4s | ease-in-out, ease-in-out": 2,
+     "0.3s | ease": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://load.sumo.com/",
+     "https://www.googletagmanager.com/gtag/js?id=AW-652724211&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-9VNCG4J7XV&cx=c&gtm=4e6c81",
+     "https://js.hscollectedforms.net/collectedforms.js",
+     "https://js.hs-banner.com/v2/39617486/banner.js",
+     "https://js.hs-analytics.net/analytics/1796917500000/39617486.js",
+     "https://js.hubspot.com/web-interactives-embed.js",
+     "https://connect.facebook.net/signals/config/914564906205555?v=2.9.445&r=stable&domain=letterformarchive.org&hme=cbe7cb90d14413a5ea42d5ead2d4",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.google-analytics.com/analytics.js",
+     "https://chimpstatic.com/mcjs-connected/js/users/b62be5a8d92f13ffb2c8ac6c8/21b0ff64ab9a420e9ecaabcb5.js",
+     "https://cdn.segment.com/analytics.js/v1/platform/analytics.min.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TT4S2PL",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://kit.fontawesome.com/331708f28c.js?ver=6.0.0",
+     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.min.js",
+     "https://plausible.io/js/script.pageview-props.revenue.tagged-events.js",
+     "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/652724211/?random=1796917639903&cv=11&fst=1796917639903&bg=ffffff&guid=ON&a",
+     "https://js.hs-scripts.com/39617486.js?integration=WordPress&ver=11.3.82",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/manifest.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/vendor.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/scripts.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/js/build/global.js?ver=1794482296",
+     "https://form-assets.mailchimp.com/snippet/account/50141082?site=21b0ff64ab9a420e9ecaabcb5"
+    ],
+    "globals": [
+     "Swiper"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Duplicate Ionic",
+     "Duplicate Sans",
+     "abacaxi-devanagari",
+     "Duplicate Sans XCond"
+    ]
+   },
+   "inlineLen": 53176,
+   "palette12": [
+    [
+     "#ffffff",
+     46.7
+    ],
+    [
+     "#000000",
+     16.2
+    ],
+    [
+     "#d1115f",
+     7.4
+    ],
+    [
+     "#f8f7f5",
+     6.8
+    ],
+    [
+     "#b86057",
+     6.1
+    ],
+    [
+     "#a9a287",
+     5.0
+    ],
+    [
+     "#eedfcb",
+     4.3
+    ],
+    [
+     "#fffcf7",
+     3.0
+    ],
+    [
+     "#fdfdfd",
+     2.4
+    ],
+    [
+     "#00142a",
+     1.2
+    ],
+    [
+     "#fffffe",
+     0.6
+    ],
+    [
+     "#000001",
+     0.2
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "about",
+   "url": "https://letterformarchive.org/about/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-about-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/letterform-about-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Duplicate Ionic\", abacaxi-devanagari, \"Kohinoor Devanagari\", serif",
+     "size": "18px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Skip to main menu\nSkip to main content\nS"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "38px",
+     "weight": "900",
+     "lh": "40px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 350,
+     "text": "About Us"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "16px",
+     "weight": "900",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 259,
+     "text": ""
+    },
+    "h3": null,
+    "h4": {
+     "tag": "h4",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "24px",
+     "weight": "700",
+     "lh": "26px",
+     "ls": "normal",
+     "color": "rgb(255, 25, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 350,
+     "text": "Board of Directors"
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Duplicate Ionic\", abacaxi-devanagari, \"Kohinoor Devanagari\", serif",
+     "size": "18px",
+     "weight": "400",
+     "lh": "24.3px",
+     "ls": "0.36px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 350,
+     "text": "Stephen\u00a0\u201cStewf\u201d\u00a0Coles, Associate Curator",
+     "parentW": 350,
+     "chars": 771
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "19px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 308,
+     "text": ""
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, abacaxi-devanagari, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "19.5556px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 148,
+     "text": "You\u00a0can\u00a0get\u00a0us\u00a0there."
+    },
+    "button": {
+     "tag": "a",
+     "font": "\"Duplicate Sans\", Arial, Verdana, sans-serif",
+     "size": "14px",
+     "weight": "700",
+     "lh": "17px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 25, 25)",
+     "w": 0,
+     "text": "Become a Member"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 29019
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--wp-block-synced-color": "#7a00df",
+     "--wp-block-synced-color--rgb": "122,0,223",
+     "--wp-bound-block-color": "var(--wp-block-synced-color)",
+     "--wp-editor-canvas-background": "#ddd",
+     "--wp-admin-theme-color": "#007cba",
+     "--wp-admin-theme-color--rgb": "0,124,186",
+     "--wp-admin-theme-color-darker-10": "#006ba1",
+     "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+     "--wp-admin-theme-color-darker-20": "#005a87",
+     "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+     "--wp-admin-border-width-focus": "1.5px",
+     "--wp--preset--font-size--normal": "16px",
+     "--wp--preset--font-size--huge": "42px",
+     "--wp-admin--admin-bar--position-offset": "0px",
+     "--wp--preset--aspect-ratio--square": "1",
+     "--wp--preset--aspect-ratio--4-3": "4/3",
+     "--wp--preset--aspect-ratio--3-4": "3/4",
+     "--wp--preset--aspect-ratio--3-2": "3/2",
+     "--wp--preset--aspect-ratio--2-3": "2/3",
+     "--wp--preset--aspect-ratio--16-9": "16/9",
+     "--wp--preset--aspect-ratio--9-16": "9/16",
+     "--wp--preset--color--black": "#000000",
+     "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+     "--wp--preset--color--white": "#ffffff",
+     "--wp--preset--color--pale-pink": "#f78da7",
+     "--wp--preset--color--vivid-red": "#cf2e2e",
+     "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+     "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+     "--wp--preset--color--light-green-cyan": "#7bdcb5",
+     "--wp--preset--color--vivid-green-cyan": "#00d084",
+     "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+     "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+     "--wp--preset--color--vivid-purple": "#9b51e0",
+     "--wp--preset--color--red": "#FF1919",
+     "--wp--preset--color--dark-red": "#CB1111",
+     "--wp--preset--color--black-gray": "#383838",
+     "--wp--preset--color--dark-gray": "#808080",
+     "--wp--preset--color--medium-gray": "#D5D5D5",
+     "--wp--preset--color--light-gray": "#F5F5F5",
+     "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+     "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+     "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+     "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+     "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+     "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+     "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+     "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+     "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+     "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+     "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+     "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+     "--wp--preset--font-size--small": "14px",
+     "--wp--preset--font-size--medium": "18px",
+     "--wp--preset--font-size--large": "20px",
+     "--wp--preset--font-size--x-large": "42px",
+     "--wp--preset--spacing--20": "0.44rem",
+     "--wp--preset--spacing--30": "0.67rem",
+     "--wp--preset--spacing--40": "1rem",
+     "--wp--preset--spacing--50": "1.5rem",
+     "--wp--preset--spacing--60": "2.25rem",
+     "--wp--preset--spacing--70": "3.38rem",
+     "--wp--preset--spacing--80": "5.06rem",
+     "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+     "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+     "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+     "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)"
+    },
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/build/global.css?ver=1790694534",
+     "https://use.typekit.net/dcw2frb.css",
+     "https://form-assets.mailchimp.com/snippet/fonts/50141082"
+    ],
+    "elements": 1321,
+    "computedTransitions": {
+     "0.2s | ease-in-out": 269,
+     "0.2s, 0.2s, 0.2s, 0.1s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 1,
+     "0.2s, 0.2s, 0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out, ease-in-out, ease-in-out": 11,
+     "0.2s, 0.2s | ease-in-out, ease-in-out": 6,
+     "0.2s, 0.2s, 0.2s | ease-in-out, ease-in-out, ease-in-out": 1,
+     "0.4s, 0.4s | ease-in-out, ease-in-out": 2
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://js.hscollectedforms.net/collectedforms.js",
+     "https://js.hs-banner.com/v2/39617486/banner.js",
+     "https://js.hs-analytics.net/analytics/1796917500000/39617486.js",
+     "https://js.hubspot.com/web-interactives-embed.js",
+     "https://load.sumo.com/",
+     "https://www.googletagmanager.com/gtag/js?id=AW-652724211&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-9VNCG4J7XV&cx=c&gtm=4e6c81",
+     "https://connect.facebook.net/signals/config/914564906205555?v=2.9.445&r=stable&domain=letterformarchive.org&hme=cbe7cb90d14413a5ea42d5ead2d4",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.google-analytics.com/analytics.js",
+     "https://chimpstatic.com/mcjs-connected/js/users/b62be5a8d92f13ffb2c8ac6c8/21b0ff64ab9a420e9ecaabcb5.js",
+     "https://cdn.segment.com/analytics.js/v1/platform/analytics.min.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TT4S2PL",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://letterformarchive.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://kit.fontawesome.com/331708f28c.js?ver=6.0.0",
+     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.min.js",
+     "https://plausible.io/js/script.pageview-props.revenue.tagged-events.js",
+     "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/652724211/?random=1796917652820&cv=11&fst=1796917652820&bg=ffffff&guid=ON&a",
+     "https://js.hs-scripts.com/39617486.js?integration=WordPress&ver=11.3.82",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/manifest.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/vendor.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/plugins/bigcommerce/assets/js/dist/scripts.min.js?ver=5.1.3-4.39.09.12.2024",
+     "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/js/build/global.js?ver=1794482296",
+     "https://form-assets.mailchimp.com/snippet/account/50141082?site=21b0ff64ab9a420e9ecaabcb5"
+    ],
+    "globals": [
+     "Swiper"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Duplicate Ionic",
+     "Duplicate Sans",
+     "DuplicateSans-normal-700",
+     "DuplicateSans-normal-400",
+     "DuplicateSans-normal-900"
+    ]
+   },
+   "inlineLen": 62668,
+   "palette12": [
+    [
+     "#000000",
+     33.1
+    ],
+    [
+     "#ffffff",
+     14.4
+    ],
+    [
+     "#f6f5f5",
+     8.6
+    ],
+    [
+     "#dac9bb",
+     7.4
+    ],
+    [
+     "#be7551",
+     7.2
+    ],
+    [
+     "#d3ad90",
+     6.6
+    ],
+    [
+     "#593b33",
+     5.1
+    ],
+    [
+     "#baa99d",
+     5.0
+    ],
+    [
+     "#499e98",
+     5.0
+    ],
+    [
+     "#5f746c",
+     4.8
+    ],
+    [
+     "#f3dece",
+     2.5
+    ],
+    [
+     "#6c000c",
+     0.3
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 575763,
+  "cubicBezier": [
+   [
+    "cubic-bezier(.4,0,.6,1)",
+    8
+   ],
+   [
+    "cubic-bezier(.28,.84,.42,1)",
+    4
+   ],
+   [
+    "cubic-bezier(0.47, 0, 0.74, 0.71)",
+    2
+   ],
+   [
+    "cubic-bezier(0.22, 0.61, 0.36, 1)",
+    2
+   ],
+   [
+    "cubic-bezier(0.5, 0, 0.14, 1)",
+    2
+   ],
+   [
+    "cubic-bezier(0, 0, 0.25, 1)",
+    2
+   ],
+   [
+    "cubic-bezier(0.19, 1, 0.22, 1)",
+    2
+   ],
+   [
+    "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    2
+   ]
+  ],
+  "linearFn": 8,
+  "transitionDur": [
+   [
+    ".2s",
+    235
+   ],
+   [
+    "0.2s",
+    20
+   ],
+   [
+    "200ms",
+    12
+   ],
+   [
+    ".25s",
+    8
+   ],
+   [
+    "0s",
+    8
+   ],
+   [
+    "1s",
+    8
+   ],
+   [
+    "70ms",
+    6
+   ],
+   [
+    "0.75s",
+    4
+   ],
+   [
+    "0.3s",
+    4
+   ],
+   [
+    "300ms",
+    2
+   ],
+   [
+    ".3s",
+    2
+   ],
+   [
+    ".4s",
+    2
+   ],
+   [
+    "400ms",
+    2
+   ]
+  ],
+  "animationDur": [
+   [
+    "1s",
+    32
+   ],
+   [
+    ".4s",
+    10
+   ],
+   [
+    "2s",
+    4
+   ],
+   [
+    "1ms",
+    4
+   ],
+   [
+    ".25s",
+    4
+   ],
+   [
+    ".35s",
+    4
+   ],
+   [
+    ".75s",
+    2
+   ]
+  ],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 10,
+  "clampFont": [
+   [
+    "clamp(53px, 5.4vw, 96px)",
+    1
+   ],
+   [
+    "clamp(20px, 1.15vw, 20px)",
+    1
+   ]
+  ],
+  "maxWidths": [
+   [
+    "1024px",
+    22
+   ],
+   [
+    "36rem",
+    21
+   ],
+   [
+    "374px",
+    19
+   ],
+   [
+    "724px",
+    16
+   ],
+   [
+    "400px",
+    12
+   ],
+   [
+    "550px",
+    11
+   ],
+   [
+    "350px",
+    8
+   ],
+   [
+    "768px",
+    8
+   ],
+   [
+    "700px",
+    7
+   ],
+   [
+    "600px",
+    7
+   ],
+   [
+    "24rem",
+    5
+   ],
+   [
+    "1350px",
+    4
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/build/global.css?ver=1790694534",
+  "https://use.typekit.net/dcw2frb.css",
+  "https://letterformarchive.org/wp-content/themes/letterform-archive/assets/css/block-hero-eoy.css?ver=6.8.12",
+  "https://form-assets.mailchimp.com/snippet/fonts/50141082",
+  "inline:home:desk",
+  "inline:about:desk",
+  "inline:home:phone",
+  "inline:about:phone"
+ ]
+}

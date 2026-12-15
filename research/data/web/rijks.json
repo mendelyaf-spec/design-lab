@@ -1,0 +1,1425 @@
+{
+ "name": "Rijksmuseum Collection Online",
+ "slug": "rijks",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://www.rijksmuseum.nl/en/collection",
+   "status": 200,
+   "cookie": "refused",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "25.3979px",
+     "ls": "normal",
+     "color": "rgb(44, 41, 38)",
+     "bg": "rgb(239, 234, 231)",
+     "w": 1440,
+     "text": "Home\nDiscover\nArt Explorer\nLanguage\nLogi"
+    },
+    "bodyBgChain": {
+     "body": "rgb(239, 234, 231)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "137.65px",
+     "weight": "700",
+     "lh": "123.885px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1361,
+     "text": "COLLECTION"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "61.416px",
+     "weight": "700",
+     "lh": "57.1783px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 255,
+     "text": "DISCOVER"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "700",
+     "lh": "23.8324px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Go to"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "23.2992px",
+     "weight": "700",
+     "lh": "29.6599px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 848,
+     "text": "10 WOMEN DONORS TO THE RIJKSMUSEUM"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "700",
+     "lh": "23.8324px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 327,
+     "text": "CREATE YOUR OWN GALLERY OF HONOUR"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "25.3979px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 414,
+     "text": "1:20 min. - The milk seems to be streami",
+     "parentW": 414,
+     "chars": 85
+    },
+    "link": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "61.416px",
+     "weight": "700",
+     "lh": "57.1783px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 255,
+     "text": "DISCOVER"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "25.3979px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Nederlands (Dutch)"
+    },
+    "button": {
+     "tag": "button",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 50,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 9420
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--micrio-color": "#fff",
+     "--micrio-color-hover": "#45a4e4",
+     "--micrio-border-radius": "4px",
+     "--micrio-background": "#292929bf",
+     "--micrio-background-filter": "blur(8px)",
+     "--micrio-popover-background": "#292929bf",
+     "--micrio-scrubber-background": "#ffffff40",
+     "--micrio-icon-size": "18px",
+     "--micrio-text-align": "left",
+     "--micrio-line-height": "1.5em",
+     "--micrio-border-margin": "5px",
+     "--micrio-button-size": "48px",
+     "--micrio-button-shadow": "0 4px 8px #00000054",
+     "--micrio-marker-size": "16px",
+     "--micrio-marker-text-color": "#fff",
+     "--micrio-marker-text-shadow": "0px 2px 4px #0009",
+     "--micrio-marker-highlight": "#00d4ee",
+     "--micrio-marker-color": "#fff",
+     "--micrio-marker-border-radius": "100%",
+     "--micrio-marker-border-color": "#fff3",
+     "--micrio-marker-border-size": "8px",
+     "--micrio-marker-icon": "none",
+     "--micrio-marker-transition": "background-color .25s ease, opacity .15s ease, border-width .15s ease, width .15",
+     "--micrio-popup-shadow": "0 8px 16px #00000054",
+     "--micrio-popup-padding": "16px",
+     "--micrio-progress-bar-background": "#ffffff40",
+     "--micrio-progress-bar-height": "4px",
+     "--micrio-waypoint-size": "120px",
+     "--navigation-height": "90px"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.rijksmuseum.nl/_collection/entry.DsEZM3kk.css",
+     "https://www.rijksmuseum.nl/_collection/Typography.BNJj74Jx.css",
+     "https://www.rijksmuseum.nl/_collection/FadeFast.DaXawpOr.css",
+     "https://www.rijksmuseum.nl/_collection/RijksLink.KXRHzh1d.css",
+     "https://www.rijksmuseum.nl/_collection/default.Cgm3XOaL.css",
+     "https://www.rijksmuseum.nl/_collection/Close.C5DS8ZmX.css",
+     "https://www.rijksmuseum.nl/_collection/HtmlRenderer.7xXrxqnl.css",
+     "https://www.rijksmuseum.nl/_collection/useEventTarget.ByHKAaJT.css",
+     "https://www.rijksmuseum.nl/_collection/Default.hSbdsd38.css",
+     "https://www.rijksmuseum.nl/_collection/Compare.CW-Eqaxa.css",
+     "https://www.rijksmuseum.nl/_collection/Toolbar.BrISE4Sr.css",
+     "https://www.rijksmuseum.nl/_collection/TemplatePicker.X4C_VDHP.css",
+     "https://www.rijksmuseum.nl/_collection/Modal.CbDiS076.css",
+     "https://www.rijksmuseum.nl/_collection/Set.D4zizKXj.css",
+     "https://www.rijksmuseum.nl/_collection/Default.9KZTAsPN.css",
+     "https://www.rijksmuseum.nl/_collection/Check.B6Fz6AFS.css",
+     "https://www.rijksmuseum.nl/_collection/Dialog.Duf6mYn_.css",
+     "https://www.rijksmuseum.nl/_collection/ArtObjectSelector.-8PGUkUN.css",
+     "https://www.rijksmuseum.nl/_collection/ItemContent.Bktd5OPA.css",
+     "https://www.rijksmuseum.nl/_collection/Responsive.CnG-0D99.css",
+     "https://www.rijksmuseum.nl/_collection/Content.ClZsmOn4.css",
+     "https://www.rijksmuseum.nl/_collection/Badge.BO-abn5D.css",
+     "https://www.rijksmuseum.nl/_collection/BackButton.DHusKh14.css",
+     "https://www.rijksmuseum.nl/_collection/Link.CPGVfqST.css",
+     "https://www.rijksmuseum.nl/_collection/Base.DpgjsaIm.css",
+     "https://www.rijksmuseum.nl/_collection/useObjectActionsMenu.CHvILEEV.css",
+     "https://www.rijksmuseum.nl/_collection/Fade.BnvNTEK0.css",
+     "https://www.rijksmuseum.nl/_collection/collection.DwiWXJ_9.css",
+     "https://www.rijksmuseum.nl/_collection/useSearchBar.D-ywn_w3.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronDown.gHJORnnz.css",
+     "https://www.rijksmuseum.nl/_collection/Header.Bv-2HeqI.css",
+     "https://www.rijksmuseum.nl/_collection/PlayButton.ByJbbH6g.css",
+     "https://www.rijksmuseum.nl/_collection/accessibility-utils.-n8RxL_a.css",
+     "https://www.rijksmuseum.nl/_collection/video-js.D-C82SDx.css",
+     "https://www.rijksmuseum.nl/_collection/LinkRow.BpqLeJMM.css",
+     "https://www.rijksmuseum.nl/_collection/useStoryScrollRestoration.CwLQa2fg.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronRight.DGjdhq2f.css",
+     "https://www.rijksmuseum.nl/_collection/SpecialHighlightsCarousel.DMWRNc98.css",
+     "https://www.rijksmuseum.nl/_collection/useObjectActionsTouchVisibility.ClBwS0ij.css",
+     "https://www.rijksmuseum.nl/_collection/HighlightedCreations.nnHvlpJv.css",
+     "https://www.rijksmuseum.nl/_collection/CreationsGrid.5DpwpCg6.css",
+     "https://www.rijksmuseum.nl/_collection/Preview.BLXyn39N.css",
+     "https://www.rijksmuseum.nl/_collection/Preview.B9Ck2qeh.css",
+     "https://www.rijksmuseum.nl/_collection/CallToAction.BWG96yaw.css",
+     "https://www.rijksmuseum.nl/_collection/story-icon.BPktwms9.css",
+     "https://www.rijksmuseum.nl/_collection/PageInPageTeaser.CB4URW5S.css"
+    ],
+    "elements": 1608,
+    "computedTransitions": {
+     "0.5s, 0.5s | ease, ease": 1,
+     "0.25s | ease": 2,
+     "0.2s | linear": 79,
+     "0.8s, 0.4s | ease, ease": 48,
+     "0.5s, 0.5s, 0.5s | ease, ease, ease": 13,
+     "0.4s | ease": 33,
+     "0.2s, 0.2s | linear, ease": 10,
+     "1.5s | ease": 3,
+     "0.4s, 0.4s, 0.4s, 0.25s, 0.4s | ease, ease, ease, linear, ease": 1,
+     "0.1s | ease-in-out": 3,
+     "0.5s | ease": 13
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://www.googletagmanager.com/gtag/destination?id=DC-14853655&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-794194365&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-976087125&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-970895607&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-990532474&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/js?id=G-CS3DSQ64VQ&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/js?id=G-12345&cx=c&gtm=4e6c81h1",
+     "https://www.rijksmuseum.nl/_collection/TBDMLQkJ.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TDHW9DQ"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "RijksText"
+    ]
+   },
+   "inlineLen": 42199,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#b7b8aa",
+     11.5
+    ],
+    [
+     "#14130e",
+     10.3
+    ],
+    [
+     "#40454b",
+     10.1
+    ],
+    [
+     "#7c7a6f",
+     9.5
+    ],
+    [
+     "#363026",
+     9.5
+    ],
+    [
+     "#5e5b50",
+     9.0
+    ],
+    [
+     "#9e9e91",
+     8.2
+    ],
+    [
+     "#26271d",
+     7.8
+    ],
+    [
+     "#1f1d15",
+     7.8
+    ],
+    [
+     "#88582e",
+     6.1
+    ],
+    [
+     "#553e2a",
+     5.9
+    ],
+    [
+     "#d8d8cd",
+     4.2
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "object",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-object-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-object-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "25.3979px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(64, 71, 79)",
+     "w": 1440,
+     "text": "Search\nDiscover\nArt Explorer\nLanguage\nLo"
+    },
+    "bodyBgChain": {
+     "body": "rgb(64, 71, 79)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "23.2992px",
+     "weight": "700",
+     "lh": "29.6599px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 873,
+     "text": "The Night Watch Militia Company of Distr"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "700",
+     "lh": "23.8324px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 209,
+     "text": "DISCOVER MORE"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "700",
+     "lh": "23.8324px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Go to"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "23.2992px",
+     "weight": "700",
+     "lh": "29.6599px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 848,
+     "text": "THE NIGHT WATCH IN ULTRA HIGH RESOLUTION"
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "23.2992px",
+     "weight": "400",
+     "lh": "29.6599px",
+     "ls": "normal",
+     "color": "rgb(194, 204, 206)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 873,
+     "text": "Rembrandt\u2019s largest, most famous canvas ",
+     "parentW": 953,
+     "chars": 544
+    },
+    "link": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "14.8176px",
+     "weight": "700",
+     "lh": "21.1744px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 43,
+     "text": "ABOUT"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "25.3979px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Nederlands (Dutch)"
+    },
+    "button": {
+     "tag": "button",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "18.4176px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 50,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 5230
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--micrio-color": "#fff",
+     "--micrio-color-hover": "#45a4e4",
+     "--micrio-border-radius": "4px",
+     "--micrio-background": "#292929bf",
+     "--micrio-background-filter": "blur(8px)",
+     "--micrio-popover-background": "#292929bf",
+     "--micrio-scrubber-background": "#ffffff40",
+     "--micrio-icon-size": "18px",
+     "--micrio-text-align": "left",
+     "--micrio-line-height": "1.5em",
+     "--micrio-border-margin": "5px",
+     "--micrio-button-size": "48px",
+     "--micrio-button-shadow": "0 4px 8px #00000054",
+     "--micrio-marker-size": "16px",
+     "--micrio-marker-text-color": "#fff",
+     "--micrio-marker-text-shadow": "0px 2px 4px #0009",
+     "--micrio-marker-highlight": "#00d4ee",
+     "--micrio-marker-color": "#fff",
+     "--micrio-marker-border-radius": "100%",
+     "--micrio-marker-border-color": "#fff3",
+     "--micrio-marker-border-size": "8px",
+     "--micrio-marker-icon": "none",
+     "--micrio-marker-transition": "background-color .25s ease, opacity .15s ease, border-width .15s ease, width .15",
+     "--micrio-popup-shadow": "0 8px 16px #00000054",
+     "--micrio-popup-padding": "16px",
+     "--micrio-progress-bar-background": "#ffffff40",
+     "--micrio-progress-bar-height": "4px",
+     "--micrio-waypoint-size": "120px",
+     "--navigation-height": "90px"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.rijksmuseum.nl/_collection/entry.DsEZM3kk.css",
+     "https://www.rijksmuseum.nl/_collection/Typography.BNJj74Jx.css",
+     "https://www.rijksmuseum.nl/_collection/FadeFast.DaXawpOr.css",
+     "https://www.rijksmuseum.nl/_collection/RijksLink.KXRHzh1d.css",
+     "https://www.rijksmuseum.nl/_collection/default.Cgm3XOaL.css",
+     "https://www.rijksmuseum.nl/_collection/Close.C5DS8ZmX.css",
+     "https://www.rijksmuseum.nl/_collection/HtmlRenderer.7xXrxqnl.css",
+     "https://www.rijksmuseum.nl/_collection/useEventTarget.ByHKAaJT.css",
+     "https://www.rijksmuseum.nl/_collection/Default.hSbdsd38.css",
+     "https://www.rijksmuseum.nl/_collection/Compare.CW-Eqaxa.css",
+     "https://www.rijksmuseum.nl/_collection/Toolbar.BrISE4Sr.css",
+     "https://www.rijksmuseum.nl/_collection/TemplatePicker.X4C_VDHP.css",
+     "https://www.rijksmuseum.nl/_collection/Modal.CbDiS076.css",
+     "https://www.rijksmuseum.nl/_collection/Set.D4zizKXj.css",
+     "https://www.rijksmuseum.nl/_collection/Default.9KZTAsPN.css",
+     "https://www.rijksmuseum.nl/_collection/Check.B6Fz6AFS.css",
+     "https://www.rijksmuseum.nl/_collection/Dialog.Duf6mYn_.css",
+     "https://www.rijksmuseum.nl/_collection/ArtObjectSelector.-8PGUkUN.css",
+     "https://www.rijksmuseum.nl/_collection/ItemContent.Bktd5OPA.css",
+     "https://www.rijksmuseum.nl/_collection/Responsive.CnG-0D99.css",
+     "https://www.rijksmuseum.nl/_collection/Content.ClZsmOn4.css",
+     "https://www.rijksmuseum.nl/_collection/Badge.BO-abn5D.css",
+     "https://www.rijksmuseum.nl/_collection/BackButton.DHusKh14.css",
+     "https://www.rijksmuseum.nl/_collection/Link.CPGVfqST.css",
+     "https://www.rijksmuseum.nl/_collection/Base.DpgjsaIm.css",
+     "https://www.rijksmuseum.nl/_collection/useObjectActionsMenu.CHvILEEV.css",
+     "https://www.rijksmuseum.nl/_collection/Fade.BnvNTEK0.css",
+     "https://www.rijksmuseum.nl/_collection/_value_--_id_.CUXua-Ii.css",
+     "https://www.rijksmuseum.nl/_collection/story-icon.BPktwms9.css",
+     "https://www.rijksmuseum.nl/_collection/PlayButton.ByJbbH6g.css",
+     "https://www.rijksmuseum.nl/_collection/useSearchBar.D-ywn_w3.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronDown.gHJORnnz.css",
+     "https://www.rijksmuseum.nl/_collection/Divider.CEeGxWn_.css",
+     "https://www.rijksmuseum.nl/_collection/useStickyTitleBlocks.Dya5J5dv.css",
+     "https://www.rijksmuseum.nl/_collection/useDisappearingElementsOnHeader.Cm2EoDRu.css",
+     "https://www.rijksmuseum.nl/_collection/useAddFacet.BXQ21kGi.css",
+     "https://www.rijksmuseum.nl/_collection/useStoryScrollRestoration.CwLQa2fg.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronRight.DGjdhq2f.css",
+     "https://www.rijksmuseum.nl/_collection/StoriesGridWithTabs.zGwSz2zF.css",
+     "https://www.rijksmuseum.nl/_collection/CropModal.AzLYP3sz.css",
+     "https://www.rijksmuseum.nl/_collection/InfoButton.C2lkPyKt.css",
+     "https://www.rijksmuseum.nl/_collection/PageInPageTeaser.CB4URW5S.css"
+    ],
+    "elements": 1892,
+    "computedTransitions": {
+     "0.5s, 0.5s | ease, ease": 2,
+     "0.25s | ease": 2,
+     "0.2s | linear": 69,
+     "0.8s, 0.4s | ease, ease": 70,
+     "0.5s, 0.5s, 0.5s | ease, ease, ease": 15,
+     "0.4s, 0.4s, 0.4s, 0.25s, 0.4s | ease, ease, ease, linear, ease": 1,
+     "0.4s | ease": 2,
+     "0.2s, 0.2s | linear, ease": 24,
+     "0.1s | linear": 2,
+     "0.25s, 0.25s | ease-in-out, ease-in-out": 53,
+     "0.25s | ease-in-out": 53,
+     "0.2s | ease-in-out": 1,
+     "0.5s | ease": 13
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://www.googletagmanager.com/gtag/js?id=G-CS3DSQ64VQ&cx=c&gtm=4e6c81h1&is_td=1&mde=AW-794194365;0_1~AW-970895607;0_1~AW-976087125;0_1~AW",
+     "https://www.googletagmanager.com/gtag/destination?id=DC-14853655&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-794194365&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-976087125&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-970895607&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-990532474&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/js?id=G-CS3DSQ64VQ&cx=c&gtm=4e6c81h1",
+     "https://www.googletagmanager.com/gtag/js?id=G-12345&cx=c&gtm=4e6c81h1",
+     "https://www.rijksmuseum.nl/_collection/TBDMLQkJ.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TDHW9DQ"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "RijksText"
+    ]
+   },
+   "inlineLen": 42040,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#17100d",
+     11.0
+    ],
+    [
+     "#1f1510",
+     10.9
+    ],
+    [
+     "#2e2013",
+     10.2
+    ],
+    [
+     "#1b130f",
+     10.0
+    ],
+    [
+     "#271d13",
+     8.5
+    ],
+    [
+     "#26170f",
+     8.4
+    ],
+    [
+     "#4d3118",
+     7.5
+    ],
+    [
+     "#654723",
+     7.4
+    ],
+    [
+     "#150c0a",
+     7.1
+    ],
+    [
+     "#3b2c19",
+     6.7
+    ],
+    [
+     "#392314",
+     6.7
+    ],
+    [
+     "#a4824c",
+     5.6
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://www.rijksmuseum.nl/en/collection",
+   "status": 200,
+   "cookie": "refused",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(44, 41, 38)",
+     "bg": "rgb(239, 234, 231)",
+     "w": 412,
+     "text": "Home\nRijksmuseum tickets\nCOLLECTION\nDISC"
+    },
+    "bodyBgChain": {
+     "body": "rgb(239, 234, 231)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "72.1px",
+     "weight": "700",
+     "lh": "66.9809px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 389,
+     "text": "COLLECTION"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "36.05px",
+     "weight": "700",
+     "lh": "36.05px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 150,
+     "text": "DISCOVER"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "20px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Go to"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "20px",
+     "weight": "700",
+     "lh": "21.06px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 367,
+     "text": "10 WOMEN DONORS TO THE RIJKSMUSEUM"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "20px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 285,
+     "text": "CREATE YOUR OWN GALLERY OF HONOUR"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 367,
+     "text": "1:20 min. - The milk seems to be streami",
+     "parentW": 367,
+     "chars": 85
+    },
+    "link": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "36.05px",
+     "weight": "700",
+     "lh": "36.05px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 150,
+     "text": "DISCOVER"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Nederlands (Dutch)"
+    },
+    "button": {
+     "tag": "button",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 50,
+     "text": ""
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 12841
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--micrio-color": "#fff",
+     "--micrio-color-hover": "#45a4e4",
+     "--micrio-border-radius": "4px",
+     "--micrio-background": "#292929bf",
+     "--micrio-background-filter": "blur(8px)",
+     "--micrio-popover-background": "#292929bf",
+     "--micrio-scrubber-background": "#ffffff40",
+     "--micrio-icon-size": "18px",
+     "--micrio-text-align": "left",
+     "--micrio-line-height": "1.5em",
+     "--micrio-border-margin": "5px",
+     "--micrio-button-size": "48px",
+     "--micrio-button-shadow": "0 4px 8px #00000054",
+     "--micrio-marker-size": "16px",
+     "--micrio-marker-text-color": "#fff",
+     "--micrio-marker-text-shadow": "0px 2px 4px #0009",
+     "--micrio-marker-highlight": "#00d4ee",
+     "--micrio-marker-color": "#fff",
+     "--micrio-marker-border-radius": "100%",
+     "--micrio-marker-border-color": "#fff3",
+     "--micrio-marker-border-size": "8px",
+     "--micrio-marker-icon": "none",
+     "--micrio-marker-transition": "background-color .25s ease, opacity .15s ease, border-width .15s ease, width .15",
+     "--micrio-popup-shadow": "0 8px 16px #00000054",
+     "--micrio-popup-padding": "16px",
+     "--micrio-progress-bar-background": "#ffffff40",
+     "--micrio-progress-bar-height": "4px",
+     "--micrio-waypoint-size": "120px",
+     "--navigation-height": "90px"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.rijksmuseum.nl/_collection/entry.DsEZM3kk.css",
+     "https://www.rijksmuseum.nl/_collection/Typography.BNJj74Jx.css",
+     "https://www.rijksmuseum.nl/_collection/FadeFast.DaXawpOr.css",
+     "https://www.rijksmuseum.nl/_collection/RijksLink.KXRHzh1d.css",
+     "https://www.rijksmuseum.nl/_collection/default.Cgm3XOaL.css",
+     "https://www.rijksmuseum.nl/_collection/Close.C5DS8ZmX.css",
+     "https://www.rijksmuseum.nl/_collection/HtmlRenderer.7xXrxqnl.css",
+     "https://www.rijksmuseum.nl/_collection/useEventTarget.ByHKAaJT.css",
+     "https://www.rijksmuseum.nl/_collection/Default.hSbdsd38.css",
+     "https://www.rijksmuseum.nl/_collection/Compare.CW-Eqaxa.css",
+     "https://www.rijksmuseum.nl/_collection/Toolbar.BrISE4Sr.css",
+     "https://www.rijksmuseum.nl/_collection/TemplatePicker.X4C_VDHP.css",
+     "https://www.rijksmuseum.nl/_collection/Modal.CbDiS076.css",
+     "https://www.rijksmuseum.nl/_collection/Set.D4zizKXj.css",
+     "https://www.rijksmuseum.nl/_collection/Default.9KZTAsPN.css",
+     "https://www.rijksmuseum.nl/_collection/Check.B6Fz6AFS.css",
+     "https://www.rijksmuseum.nl/_collection/Dialog.Duf6mYn_.css",
+     "https://www.rijksmuseum.nl/_collection/ArtObjectSelector.-8PGUkUN.css",
+     "https://www.rijksmuseum.nl/_collection/ItemContent.Bktd5OPA.css",
+     "https://www.rijksmuseum.nl/_collection/Responsive.CnG-0D99.css",
+     "https://www.rijksmuseum.nl/_collection/Content.ClZsmOn4.css",
+     "https://www.rijksmuseum.nl/_collection/Badge.BO-abn5D.css",
+     "https://www.rijksmuseum.nl/_collection/BackButton.DHusKh14.css",
+     "https://www.rijksmuseum.nl/_collection/Link.CPGVfqST.css",
+     "https://www.rijksmuseum.nl/_collection/Base.DpgjsaIm.css",
+     "https://www.rijksmuseum.nl/_collection/useObjectActionsMenu.CHvILEEV.css",
+     "https://www.rijksmuseum.nl/_collection/Fade.BnvNTEK0.css",
+     "https://www.rijksmuseum.nl/_collection/collection.DwiWXJ_9.css",
+     "https://www.rijksmuseum.nl/_collection/useSearchBar.D-ywn_w3.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronDown.gHJORnnz.css",
+     "https://www.rijksmuseum.nl/_collection/Header.Bv-2HeqI.css",
+     "https://www.rijksmuseum.nl/_collection/PlayButton.ByJbbH6g.css",
+     "https://www.rijksmuseum.nl/_collection/accessibility-utils.-n8RxL_a.css",
+     "https://www.rijksmuseum.nl/_collection/video-js.D-C82SDx.css",
+     "https://www.rijksmuseum.nl/_collection/LinkRow.BpqLeJMM.css",
+     "https://www.rijksmuseum.nl/_collection/useStoryScrollRestoration.CwLQa2fg.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronRight.DGjdhq2f.css",
+     "https://www.rijksmuseum.nl/_collection/SpecialHighlightsCarousel.DMWRNc98.css",
+     "https://www.rijksmuseum.nl/_collection/useObjectActionsTouchVisibility.ClBwS0ij.css",
+     "https://www.rijksmuseum.nl/_collection/HighlightedCreations.nnHvlpJv.css",
+     "https://www.rijksmuseum.nl/_collection/CreationsGrid.5DpwpCg6.css",
+     "https://www.rijksmuseum.nl/_collection/Preview.BLXyn39N.css",
+     "https://www.rijksmuseum.nl/_collection/Preview.B9Ck2qeh.css",
+     "https://www.rijksmuseum.nl/_collection/CallToAction.BWG96yaw.css",
+     "https://www.rijksmuseum.nl/_collection/story-icon.BPktwms9.css",
+     "https://www.rijksmuseum.nl/_collection/PageInPageTeaser.CB4URW5S.css"
+    ],
+    "elements": 1883,
+    "computedTransitions": {
+     "0.5s, 0.5s | ease, ease": 1,
+     "0.25s | ease": 4,
+     "0.2s | linear": 79,
+     "0.8s, 0.4s | ease, ease": 48,
+     "0.5s, 0.5s, 0.5s | ease, ease, ease": 73,
+     "0.4s | ease": 33,
+     "0.2s, 0.2s | linear, ease": 10,
+     "1.5s | ease": 3,
+     "0.4s, 0.4s, 0.4s, 0.25s, 0.4s | ease, ease, ease, linear, ease": 1,
+     "0.1s | ease-in-out": 3,
+     "0.5s | ease": 13
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://www.googletagmanager.com/gtag/destination?id=DC-14853655&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-794194365&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-976087125&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-970895607&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-990532474&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-CS3DSQ64VQ&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-12345&cx=c&gtm=4e6c81",
+     "https://www.rijksmuseum.nl/_collection/TBDMLQkJ.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TDHW9DQ"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "RijksText"
+    ]
+   },
+   "inlineLen": 42199,
+   "palette12": [
+    [
+     "#b7b8aa",
+     12.8
+    ],
+    [
+     "#a7a596",
+     11.7
+    ],
+    [
+     "#c1c3b5",
+     11.4
+    ],
+    [
+     "#837f72",
+     10.2
+    ],
+    [
+     "#5a574c",
+     10.2
+    ],
+    [
+     "#242520",
+     8.6
+    ],
+    [
+     "#40454b",
+     7.9
+    ],
+    [
+     "#1c1a13",
+     7.0
+    ],
+    [
+     "#32342b",
+     6.8
+    ],
+    [
+     "#543f30",
+     5.6
+    ],
+    [
+     "#8d5740",
+     4.4
+    ],
+    [
+     "#d9dbcf",
+     3.2
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "object",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-object-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/rijks-object-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(64, 71, 79)",
+     "w": 412,
+     "text": "Search\nRijksmuseum tickets\nDownload imag"
+    },
+    "bodyBgChain": {
+     "body": "rgb(64, 71, 79)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "20px",
+     "weight": "700",
+     "lh": "21.06px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 367,
+     "text": "The Night Watch Militia Company of Distr"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "20px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 136,
+     "text": "DISCOVER MORE"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lh": "20px",
+     "ls": "0.24px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Go to"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "20px",
+     "weight": "700",
+     "lh": "21.06px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 367,
+     "text": "THE NIGHT WATCH IN ULTRA HIGH RESOLUTION"
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "20px",
+     "weight": "400",
+     "lh": "26.32px",
+     "ls": "normal",
+     "color": "rgb(194, 204, 206)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 367,
+     "text": "Rembrandt\u2019s largest, most famous canvas ",
+     "parentW": 389,
+     "chars": 544
+    },
+    "link": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "14px",
+     "weight": "700",
+     "lh": "20.006px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 40,
+     "text": "ABOUT"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "22px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Nederlands (Dutch)"
+    },
+    "button": {
+     "tag": "button",
+     "font": "RijksText, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 50,
+     "text": ""
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 9416
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--micrio-color": "#fff",
+     "--micrio-color-hover": "#45a4e4",
+     "--micrio-border-radius": "4px",
+     "--micrio-background": "#292929bf",
+     "--micrio-background-filter": "blur(8px)",
+     "--micrio-popover-background": "#292929bf",
+     "--micrio-scrubber-background": "#ffffff40",
+     "--micrio-icon-size": "18px",
+     "--micrio-text-align": "left",
+     "--micrio-line-height": "1.5em",
+     "--micrio-border-margin": "5px",
+     "--micrio-button-size": "48px",
+     "--micrio-button-shadow": "0 4px 8px #00000054",
+     "--micrio-marker-size": "16px",
+     "--micrio-marker-text-color": "#fff",
+     "--micrio-marker-text-shadow": "0px 2px 4px #0009",
+     "--micrio-marker-highlight": "#00d4ee",
+     "--micrio-marker-color": "#fff",
+     "--micrio-marker-border-radius": "100%",
+     "--micrio-marker-border-color": "#fff3",
+     "--micrio-marker-border-size": "8px",
+     "--micrio-marker-icon": "none",
+     "--micrio-marker-transition": "background-color .25s ease, opacity .15s ease, border-width .15s ease, width .15",
+     "--micrio-popup-shadow": "0 8px 16px #00000054",
+     "--micrio-popup-padding": "16px",
+     "--micrio-progress-bar-background": "#ffffff40",
+     "--micrio-progress-bar-height": "4px",
+     "--micrio-waypoint-size": "120px",
+     "--navigation-height": "90px"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.rijksmuseum.nl/_collection/entry.DsEZM3kk.css",
+     "https://www.rijksmuseum.nl/_collection/Typography.BNJj74Jx.css",
+     "https://www.rijksmuseum.nl/_collection/FadeFast.DaXawpOr.css",
+     "https://www.rijksmuseum.nl/_collection/RijksLink.KXRHzh1d.css",
+     "https://www.rijksmuseum.nl/_collection/default.Cgm3XOaL.css",
+     "https://www.rijksmuseum.nl/_collection/Close.C5DS8ZmX.css",
+     "https://www.rijksmuseum.nl/_collection/HtmlRenderer.7xXrxqnl.css",
+     "https://www.rijksmuseum.nl/_collection/useEventTarget.ByHKAaJT.css",
+     "https://www.rijksmuseum.nl/_collection/Default.hSbdsd38.css",
+     "https://www.rijksmuseum.nl/_collection/Compare.CW-Eqaxa.css",
+     "https://www.rijksmuseum.nl/_collection/Toolbar.BrISE4Sr.css",
+     "https://www.rijksmuseum.nl/_collection/TemplatePicker.X4C_VDHP.css",
+     "https://www.rijksmuseum.nl/_collection/Modal.CbDiS076.css",
+     "https://www.rijksmuseum.nl/_collection/Set.D4zizKXj.css",
+     "https://www.rijksmuseum.nl/_collection/Default.9KZTAsPN.css",
+     "https://www.rijksmuseum.nl/_collection/Check.B6Fz6AFS.css",
+     "https://www.rijksmuseum.nl/_collection/Dialog.Duf6mYn_.css",
+     "https://www.rijksmuseum.nl/_collection/ArtObjectSelector.-8PGUkUN.css",
+     "https://www.rijksmuseum.nl/_collection/ItemContent.Bktd5OPA.css",
+     "https://www.rijksmuseum.nl/_collection/Responsive.CnG-0D99.css",
+     "https://www.rijksmuseum.nl/_collection/Content.ClZsmOn4.css",
+     "https://www.rijksmuseum.nl/_collection/Badge.BO-abn5D.css",
+     "https://www.rijksmuseum.nl/_collection/BackButton.DHusKh14.css",
+     "https://www.rijksmuseum.nl/_collection/Link.CPGVfqST.css",
+     "https://www.rijksmuseum.nl/_collection/Base.DpgjsaIm.css",
+     "https://www.rijksmuseum.nl/_collection/useObjectActionsMenu.CHvILEEV.css",
+     "https://www.rijksmuseum.nl/_collection/Fade.BnvNTEK0.css",
+     "https://www.rijksmuseum.nl/_collection/_value_--_id_.CUXua-Ii.css",
+     "https://www.rijksmuseum.nl/_collection/story-icon.BPktwms9.css",
+     "https://www.rijksmuseum.nl/_collection/PlayButton.ByJbbH6g.css",
+     "https://www.rijksmuseum.nl/_collection/useSearchBar.D-ywn_w3.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronDown.gHJORnnz.css",
+     "https://www.rijksmuseum.nl/_collection/Divider.CEeGxWn_.css",
+     "https://www.rijksmuseum.nl/_collection/useStickyTitleBlocks.Dya5J5dv.css",
+     "https://www.rijksmuseum.nl/_collection/useDisappearingElementsOnHeader.Cm2EoDRu.css",
+     "https://www.rijksmuseum.nl/_collection/useAddFacet.BXQ21kGi.css",
+     "https://www.rijksmuseum.nl/_collection/useStoryScrollRestoration.CwLQa2fg.css",
+     "https://www.rijksmuseum.nl/_collection/ChevronRight.DGjdhq2f.css",
+     "https://www.rijksmuseum.nl/_collection/StoriesGridWithTabs.zGwSz2zF.css",
+     "https://www.rijksmuseum.nl/_collection/CropModal.AzLYP3sz.css",
+     "https://www.rijksmuseum.nl/_collection/InfoButton.C2lkPyKt.css",
+     "https://www.rijksmuseum.nl/_collection/PageInPageTeaser.CB4URW5S.css"
+    ],
+    "elements": 1856,
+    "computedTransitions": {
+     "0.5s, 0.5s | ease, ease": 2,
+     "0.25s | ease": 4,
+     "0.2s | linear": 69,
+     "0.8s, 0.4s | ease, ease": 68,
+     "0.5s, 0.5s, 0.5s | ease, ease, ease": 15,
+     "0.4s, 0.4s, 0.4s, 0.25s, 0.4s | ease, ease, ease, linear, ease": 1,
+     "0.4s | ease": 2,
+     "0.2s, 0.2s | linear, ease": 24,
+     "0.1s | linear": 2,
+     "0.25s, 0.25s | ease-in-out, ease-in-out": 49,
+     "0.25s | ease-in-out": 49,
+     "0.2s | ease-in-out": 1,
+     "0.5s | ease": 13
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://www.googletagmanager.com/gtag/destination?id=DC-14853655&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-794194365&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-976087125&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-970895607&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/destination?id=AW-990532474&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-CS3DSQ64VQ&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-12345&cx=c&gtm=4e6c81",
+     "https://www.rijksmuseum.nl/_collection/TBDMLQkJ.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-TDHW9DQ"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "RijksText"
+    ]
+   },
+   "inlineLen": 42040,
+   "palette12": [
+    [
+     "#462f1a",
+     10.5
+    ],
+    [
+     "#221910",
+     10.3
+    ],
+    [
+     "#2a1d12",
+     9.6
+    ],
+    [
+     "#1f130c",
+     9.1
+    ],
+    [
+     "#160e0b",
+     9.1
+    ],
+    [
+     "#352112",
+     8.5
+    ],
+    [
+     "#130b08",
+     8.5
+    ],
+    [
+     "#6f522c",
+     7.6
+    ],
+    [
+     "#130e0a",
+     7.3
+    ],
+    [
+     "#18100c",
+     7.1
+    ],
+    [
+     "#1a110d",
+     6.8
+    ],
+    [
+     "#b39259",
+     5.5
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 590476,
+  "cubicBezier": [],
+  "linearFn": 0,
+  "transitionDur": [
+   [
+    "1ms",
+    138
+   ],
+   [
+    ".25s",
+    91
+   ],
+   [
+    ".2s",
+    86
+   ],
+   [
+    ".5s",
+    76
+   ],
+   [
+    ".15s",
+    20
+   ],
+   [
+    ".1s",
+    8
+   ],
+   [
+    ".3s",
+    5
+   ],
+   [
+    ".8s",
+    2
+   ],
+   [
+    ".4s",
+    1
+   ]
+  ],
+  "animationDur": [
+   [
+    "1ms",
+    138
+   ],
+   [
+    ".5s",
+    13
+   ],
+   [
+    ".2s",
+    8
+   ],
+   [
+    "1s",
+    4
+   ],
+   [
+    ".75s",
+    4
+   ],
+   [
+    ".25s",
+    4
+   ],
+   [
+    ".84s",
+    2
+   ],
+   [
+    "3.36s",
+    1
+   ]
+  ],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 138,
+  "clampFont": [
+   [
+    "clamp(1rem,calc(2.667vw*var(--user-font-ratio, 1)),1.063rem)",
+    62
+   ],
+   [
+    "clamp(1.063rem,calc(1.661vw*var(--user-font-ratio, 1)),1.087rem)",
+    62
+   ],
+   [
+    "clamp(1.087rem,calc(1.279vw*var(--user-font-ratio, 1)),1.25rem)",
+    62
+   ],
+   [
+    "clamp(1.188rem,calc(5.94vw*var(--user-font-ratio, 1)),1.25rem)",
+    4
+   ],
+   [
+    "clamp(1.25rem,calc(3.333vw*var(--user-font-ratio, 1)),1.313rem)",
+    4
+   ],
+   [
+    "clamp(1.313rem,calc(2.052vw*var(--user-font-ratio, 1)),1.375rem)",
+    4
+   ],
+   [
+    "clamp(1.375rem,calc(1.618vw*var(--user-font-ratio, 1)),1.5rem)",
+    4
+   ],
+   [
+    "clamp(.688rem,calc(.809vw*var(--user-font-ratio, 1)),.875rem)",
+    3
+   ],
+   [
+    "clamp(.875rem,calc(1.029vw*var(--user-font-ratio, 1)),1rem)",
+    3
+   ],
+   [
+    "clamp(3.5rem,calc(17.5vw*var(--user-font-ratio, 1)),4.875rem)",
+    1
+   ]
+  ],
+  "maxWidths": [
+   [
+    "410px",
+    8
+   ],
+   [
+    "680px",
+    4
+   ],
+   [
+    "170px",
+    4
+   ],
+   [
+    "320px",
+    4
+   ],
+   [
+    "812px",
+    1
+   ],
+   [
+    "180px",
+    1
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "256px",
+    1
+   ],
+   [
+    "600px",
+    1
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://www.rijksmuseum.nl/_collection/entry.DsEZM3kk.css",
+  "https://www.rijksmuseum.nl/_collection/Typography.BNJj74Jx.css",
+  "https://www.rijksmuseum.nl/_collection/FadeFast.DaXawpOr.css",
+  "https://www.rijksmuseum.nl/_collection/RijksLink.KXRHzh1d.css",
+  "https://www.rijksmuseum.nl/_collection/default.Cgm3XOaL.css",
+  "https://www.rijksmuseum.nl/_collection/Close.C5DS8ZmX.css",
+  "https://www.rijksmuseum.nl/_collection/HtmlRenderer.7xXrxqnl.css",
+  "https://www.rijksmuseum.nl/_collection/useEventTarget.ByHKAaJT.css",
+  "https://www.rijksmuseum.nl/_collection/Default.hSbdsd38.css",
+  "https://www.rijksmuseum.nl/_collection/Compare.CW-Eqaxa.css",
+  "https://www.rijksmuseum.nl/_collection/Toolbar.BrISE4Sr.css",
+  "https://www.rijksmuseum.nl/_collection/TemplatePicker.X4C_VDHP.css",
+  "https://www.rijksmuseum.nl/_collection/Modal.CbDiS076.css",
+  "https://www.rijksmuseum.nl/_collection/Set.D4zizKXj.css",
+  "https://www.rijksmuseum.nl/_collection/Default.9KZTAsPN.css",
+  "https://www.rijksmuseum.nl/_collection/Check.B6Fz6AFS.css",
+  "https://www.rijksmuseum.nl/_collection/Dialog.Duf6mYn_.css",
+  "https://www.rijksmuseum.nl/_collection/ArtObjectSelector.-8PGUkUN.css",
+  "https://www.rijksmuseum.nl/_collection/ItemContent.Bktd5OPA.css",
+  "https://www.rijksmuseum.nl/_collection/Responsive.CnG-0D99.css",
+  "https://www.rijksmuseum.nl/_collection/Content.ClZsmOn4.css",
+  "https://www.rijksmuseum.nl/_collection/Badge.BO-abn5D.css",
+  "https://www.rijksmuseum.nl/_collection/BackButton.DHusKh14.css",
+  "https://www.rijksmuseum.nl/_collection/Link.CPGVfqST.css",
+  "https://www.rijksmuseum.nl/_collection/Base.DpgjsaIm.css",
+  "inline:home:desk",
+  "inline:object:desk",
+  "inline:home:phone",
+  "inline:object:phone"
+ ]
+}

@@ -1,0 +1,432 @@
+[
+ {
+  "i": 0,
+  "step": {
+   "do": "goto",
+   "url": "https://linear.app/changelog"
+  },
+  "after": {
+   "url": "https://linear.app/changelog",
+   "title": "Changelog – Linear",
+   "scrollY": 0,
+   "docId": "eql659",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 73,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 72,
+     "vtn": "none"
+    },
+    {
+     "tag": "HEADER",
+     "key": "Now\nAll\nChangelog\nProduct launches\nFrom the team\nF",
+     "x": 80,
+     "y": 72,
+     "w": 1280,
+     "h": 213,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Now",
+     "x": 78,
+     "y": 152,
+     "w": 95,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Linear Documents",
+     "x": 408,
+     "y": 382,
+     "w": 624,
+     "h": 36,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ction/0d7012e54fb03bc0e4923c3228103758fdc3776d-3840x2160.png",
+     "x": 408,
+     "y": 466,
+     "w": 624,
+     "h": 351,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 1,
+  "step": {
+   "do": "eval",
+   "js": "({vt:[...document.styleSheets].map(s=>{try{return [...s.cssRules].filter(r=>/view-transition/.test(r.cssText)).map(r=>r.cssText.slice(0,120))}catch(e){return []}}).flat().slice(0,6), links:[...document.querySelectorAll('a[href*=\"/changelog/\"]')].slice(0,6).map(a=>a.getAttribute('href'))})"
+  },
+  "out": {
+   "vt": [
+    "::view-transition-old(root) { mix-blend-mode: normal; animation: auto ease 0s 1 normal none running none; }",
+    "::view-transition-new(root) { mix-blend-mode: normal; animation: auto ease 0s 1 normal none running none; }",
+    "@media (prefers-reduced-motion: reduce) {\n  ::view-transition-group(*) { animation: auto ease 0s 1 normal none running n"
+   ],
+   "links": [
+    "/changelog/2026-12-03-linear-documents",
+    "/changelog/2026-11-12-bring-your-own-key",
+    "/changelog/2026-11-04-mobile-diffs",
+    "/changelog/2026-10-22-slack-and-github-loops",
+    "/changelog/2026-10-08-stacked-pull-requests",
+    "/changelog/2026-09-24-new-controls-for-linear-coding-agent"
+   ]
+  }
+ },
+ {
+  "i": 2,
+  "step": {
+   "do": "scroll",
+   "y": 600
+  },
+  "after": {
+   "url": "https://linear.app/changelog",
+   "title": "Changelog – Linear",
+   "scrollY": 600,
+   "docId": "eql659",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 73,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 72,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ction/0d7012e54fb03bc0e4923c3228103758fdc3776d-3840x2160.png",
+     "x": 408,
+     "y": -134,
+     "w": 624,
+     "h": 351,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Automation dry runs",
+     "x": 408,
+     "y": 886,
+     "w": 624,
+     "h": 32,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 3,
+  "step": {
+   "do": "click",
+   "sel": "a[href*='/changelog/2']",
+   "nth": 1
+  },
+  "before": {
+   "url": "https://linear.app/changelog",
+   "title": "Changelog – Linear",
+   "scrollY": 600,
+   "docId": "eql659",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 73,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 72,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ction/0d7012e54fb03bc0e4923c3228103758fdc3776d-3840x2160.png",
+     "x": 408,
+     "y": -134,
+     "w": 624,
+     "h": 351,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Automation dry runs",
+     "x": 408,
+     "y": 886,
+     "w": 624,
+     "h": 32,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 1845
+  },
+  "frames": 1,
+  "firstChangeMs": 532,
+  "lastChangeMs": 532,
+  "frameTimes": [
+   532
+  ],
+  "after": {
+   "url": "https://linear.app/changelog/2026-11-12-bring-your-own-key",
+   "title": "Bring your own key (BYOK) – Changelog",
+   "scrollY": 0,
+   "docId": "eql659",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 73,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 72,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Bring your own key (BYOK)",
+     "x": 408,
+     "y": 210,
+     "w": 624,
+     "h": 36,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ction/542dbd0a6dcfe0bba19da26b38da4e3a484369ce-1800x1200.png",
+     "x": 408,
+     "y": 294,
+     "w": 624,
+     "h": 416,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 11330,
+    "kind": "Animation",
+    "name": "",
+    "dur": 200,
+    "delay": 0,
+    "ease": "ease-out",
+    "iter": 1,
+    "tgt": "DIV"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 4,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,links:[...document.querySelectorAll('main a[href]')].slice(0,30).map(a=>a.getAttribute('href')+' | '+a.innerText.slice(0,25))})"
+  },
+  "out": {
+   "url": "https://linear.app/changelog/2026-11-12-bring-your-own-key",
+   "y": 0,
+   "links": [
+    "/changelog | Changelog",
+    "/changelog/2026-11-12-bring-your-own-key | November 12, 2026",
+    "/changelog/2026-11-12-bring-your-own-key | Bring your own key (BYOK)",
+    "https://linear.app/settings/ai/coding-sessions | Settings",
+    "https://linear.app/docs/coding-sessions | documentation"
+   ]
+  }
+ },
+ {
+  "i": 5,
+  "step": {
+   "do": "back",
+   "watch": 2500
+  },
+  "before": {
+   "url": "https://linear.app/changelog/2026-11-12-bring-your-own-key",
+   "title": "Bring your own key (BYOK) – Changelog",
+   "scrollY": 0,
+   "docId": "eql659",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 73,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 72,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Bring your own key (BYOK)",
+     "x": 408,
+     "y": 210,
+     "w": 624,
+     "h": 36,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ction/542dbd0a6dcfe0bba19da26b38da4e3a484369ce-1800x1200.png",
+     "x": 408,
+     "y": 294,
+     "w": 624,
+     "h": 416,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 1,
+  "firstChangeMs": 543,
+  "lastChangeMs": 543,
+  "frameTimes": [
+   543
+  ],
+  "after": {
+   "url": "https://linear.app/changelog",
+   "title": "Changelog – Linear",
+   "scrollY": 1845,
+   "docId": "eql659",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 73,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLo",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 72,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Team-scoped MCP access",
+     "x": 408,
+     "y": 198,
+     "w": 624,
+     "h": 32,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Bring your own key (BYOK)",
+     "x": 408,
+     "y": 470,
+     "w": 624,
+     "h": 36,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ction/542dbd0a6dcfe0bba19da26b38da4e3a484369ce-1800x1200.png",
+     "x": 408,
+     "y": 554,
+     "w": 624,
+     "h": 416,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 15875,
+    "kind": "Animation",
+    "name": "",
+    "dur": 200,
+    "delay": 0,
+    "ease": "ease-out",
+    "iter": 1,
+    "tgt": "DIV"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 6,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY})"
+  },
+  "out": {
+   "url": "https://linear.app/changelog",
+   "y": 1845
+  }
+ }
+]

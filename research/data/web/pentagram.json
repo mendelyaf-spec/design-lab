@@ -1,0 +1,1848 @@
+{
+ "name": "Pentagram",
+ "slug": "pentagram",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://www.pentagram.com/",
+   "status": 200,
+   "fullErr": "TimeoutError: page.screenshot: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - takin",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "We value your privacy\n\nWe use cookies to"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgb(255, 255, 255)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Site navigation"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(118, 118, 118)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": ""
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 286,
+     "text": "Yoto Player 3rd Generation"
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 573,
+     "text": "Pentagram is the world\u2019s most acclaimed ",
+     "parentW": 573,
+     "chars": 297
+    },
+    "link": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Poetry Foundation\nWith a bold new identi"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "button": {
+     "tag": "button",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 125,
+     "text": "Customise"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 25563
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--breakpoint": "\"xxl\"",
+     "--container-width": "1792px",
+     "--inner-gutter": "16px",
+     "--outer-gutter": "32px",
+     "--grid-columns": "12",
+     "--env": "\"production\"",
+     "--grid-column-bg": "rgba(127, 255, 255, .25)",
+     "--spacing-header": "3.75rem",
+     "--spacing-spacing-1": ".25rem",
+     "--spacing-spacing-2": ".5rem",
+     "--spacing-spacing-3": ".75rem",
+     "--spacing-spacing-4": "1.125rem",
+     "--spacing-spacing-5": "1.5rem",
+     "--spacing-spacing-6": "2rem",
+     "--spacing-spacing-7": "3rem",
+     "--spacing-spacing-8": "4rem",
+     "--spacing-spacing-9": "6rem",
+     "--spacing-spacing-10": "8rem",
+     "--spacing-spacing-11": "10rem",
+     "--spacing-spacing-12": "12.25rem",
+     "--sans": "-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue",
+     "--serif": "Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Time",
+     "--mono": "ui-monospace, Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospac",
+     "--plain": "Plain, Arial, Sans-Serif",
+     "--f-display-1-font-family": "var(--plain)",
+     "--f-display-1-font-size": "8.1875rem",
+     "--f-display-1-font-stretch": "initial",
+     "--f-display-1-font-style": "initial",
+     "--f-display-1-font-variant": "initial",
+     "--f-display-1-font-weight": "350",
+     "--f-display-1-line-height": "1",
+     "--f-display-1-letter-spacing": "-.04em",
+     "--f-display-1-font-feature-settings": "\"case\" on",
+     "--f-display-1--moz-osx-font-smoothing": "grayscale",
+     "--f-display-1--webkit-font-smoothing": "antialiased",
+     "--f-display-1---bold-weight": "initial",
+     "--f-heading-1-font-family": "var(--plain)",
+     "--f-heading-1-font-size": "3.25rem",
+     "--f-heading-1-font-stretch": "initial",
+     "--f-heading-1-font-style": "initial",
+     "--f-heading-1-font-variant": "initial",
+     "--f-heading-1-font-weight": "400",
+     "--f-heading-1-line-height": "1.05",
+     "--f-heading-1-letter-spacing": "-.02em",
+     "--f-heading-1-font-feature-settings": "\"case\" on",
+     "--f-heading-1--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-1--webkit-font-smoothing": "antialiased",
+     "--f-heading-1---bold-weight": "initial",
+     "--f-heading-2-font-family": "var(--plain)",
+     "--f-heading-2-font-size": "4.0625rem",
+     "--f-heading-2-font-stretch": "initial",
+     "--f-heading-2-font-style": "initial",
+     "--f-heading-2-font-variant": "initial",
+     "--f-heading-2-font-weight": "375",
+     "--f-heading-2-line-height": "1.05",
+     "--f-heading-2-letter-spacing": "-.02em",
+     "--f-heading-2-font-feature-settings": "\"case\" on",
+     "--f-heading-2--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-2--webkit-font-smoothing": "antialiased",
+     "--f-heading-2---bold-weight": "initial",
+     "--f-heading-3-font-family": "var(--plain)",
+     "--f-heading-3-font-size": "2.5625rem",
+     "--f-heading-3-font-stretch": "initial",
+     "--f-heading-3-font-style": "initial",
+     "--f-heading-3-font-variant": "initial",
+     "--f-heading-3-font-weight": "400",
+     "--f-heading-3-line-height": "1.2",
+     "--f-heading-3-letter-spacing": "-.02em",
+     "--f-heading-3-font-feature-settings": "\"case\" on",
+     "--f-heading-3--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-3--webkit-font-smoothing": "antialiased",
+     "--f-heading-3---bold-weight": "initial",
+     "--f-heading-4-font-family": "var(--plain)",
+     "--f-heading-4-font-size": "2rem",
+     "--f-heading-4-font-stretch": "initial",
+     "--f-heading-4-font-style": "initial",
+     "--f-heading-4-font-variant": "initial",
+     "--f-heading-4-font-weight": "400",
+     "--f-heading-4-line-height": "1.2",
+     "--f-heading-4-letter-spacing": "-.01em",
+     "--f-heading-4-font-feature-settings": "\"case\" on",
+     "--f-heading-4--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-4--webkit-font-smoothing": "antialiased",
+     "--f-heading-4---bold-weight": "initial",
+     "--f-heading-5-font-family": "var(--plain)",
+     "--f-heading-5-font-size": "1.5rem",
+     "--f-heading-5-font-stretch": "initial",
+     "--f-heading-5-font-style": "initial",
+     "--f-heading-5-font-variant": "initial",
+     "--f-heading-5-font-weight": "400",
+     "--f-heading-5-line-height": "1.2",
+     "--f-heading-5-letter-spacing": "-.02em",
+     "--f-heading-5-font-feature-settings": "\"case\" on",
+     "--f-heading-5--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-5--webkit-font-smoothing": "antialiased",
+     "--f-heading-5---bold-weight": "initial",
+     "--f-body-1-font-family": "var(--plain)",
+     "--f-body-1-font-size": "1rem",
+     "--f-body-1-font-stretch": "initial",
+     "--f-body-1-font-style": "initial",
+     "--f-body-1-font-variant": "initial",
+     "--f-body-1-font-weight": "400",
+     "--f-body-1-line-height": "1.25",
+     "--f-body-1-letter-spacing": "0",
+     "--f-body-1-font-feature-settings": "\"case\" on",
+     "--f-body-1--moz-osx-font-smoothing": "grayscale",
+     "--f-body-1--webkit-font-smoothing": "antialiased",
+     "--f-body-1---bold-weight": "initial",
+     "--f-body-2-font-family": "var(--plain)",
+     "--f-body-2-font-size": "1rem",
+     "--f-body-2-font-stretch": "initial",
+     "--f-body-2-font-style": "initial",
+     "--f-body-2-font-variant": "initial",
+     "--f-body-2-font-weight": "400",
+     "--f-body-2-line-height": "1.25",
+     "--f-body-2-letter-spacing": "0",
+     "--f-body-2-font-feature-settings": "\"case\" on",
+     "--f-body-2--moz-osx-font-smoothing": "grayscale",
+     "--f-body-2--webkit-font-smoothing": "antialiased",
+     "--f-body-2---bold-weight": "initial",
+     "--f-caption-font-family": "var(--plain)",
+     "--f-caption-font-size": ".8125rem",
+     "--f-caption-font-stretch": "initial",
+     "--f-caption-font-style": "initial",
+     "--f-caption-font-variant": "initial",
+     "--f-caption-font-weight": "400",
+     "--f-caption-line-height": "1.25",
+     "--f-caption-letter-spacing": "0",
+     "--f-caption-font-feature-settings": "\"case\" on",
+     "--f-caption--moz-osx-font-smoothing": "grayscale",
+     "--f-caption--webkit-font-smoothing": "antialiased",
+     "--f-caption---bold-weight": "initial",
+     "--f-number-font-family": "var(--plain)",
+     "--f-number-font-size": ".8125rem",
+     "--f-number-font-stretch": "initial",
+     "--f-number-font-style": "initial",
+     "--f-number-font-variant": "initial",
+     "--f-number-font-weight": "400",
+     "--f-number-line-height": "1",
+     "--f-number-letter-spacing": "0",
+     "--f-number-font-feature-settings": "\"case\" on",
+     "--f-number--moz-osx-font-smoothing": "grayscale",
+     "--f-number--webkit-font-smoothing": "antialiased",
+     "--f-number---bold-weight": "initial",
+     "--f-shop-cart-font-family": "var(--plain)",
+     "--f-shop-cart-font-size": ".6875rem",
+     "--f-shop-cart-font-stretch": "initial",
+     "--f-shop-cart-font-style": "initial",
+     "--f-shop-cart-font-variant": "initial",
+     "--f-shop-cart-font-weight": "400",
+     "--f-shop-cart-line-height": "1",
+     "--f-shop-cart-letter-spacing": "0",
+     "--f-shop-cart-font-feature-settings": "\"case\" on",
+     "--f-shop-cart--moz-osx-font-smoothing": "grayscale",
+     "--f-shop-cart--webkit-font-smoothing": "antialiased",
+     "--f-shop-cart---bold-weight": "initial",
+     "--white": "#FFFFFF",
+     "--black": "#000000",
+     "--dark": "#222222",
+     "--gray-050": "#F5F5F5",
+     "--gray-100": "#E3E4E5",
+     "--gray-150": "#D9D9D9",
+     "--gray-200": "#CCCCCC",
+     "--gray-250": "#BFBFBF",
+     "--gray-300": "#B3B3B3",
+     "--gray-350": "#A6A6A6",
+     "--gray-400": "#999999",
+     "--gray-450": "#8C8C8C",
+     "--gray-500": "#808080",
+     "--gray-550": "#767676",
+     "--gray-600": "#666666",
+     "--gray-650": "#595959",
+     "--gray-700": "#4D4D4D",
+     "--gray-750": "#404040",
+     "--gray-800": "#333333",
+     "--gray-850": "#222222",
+     "--gray-900": "#1A1A1A",
+     "--gray-950": "#0D0D0D",
+     "--red-500": "#E52222",
+     "--neutral-850": "#282828",
+     "--swiper-theme-color": "#007aff"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.pentagram.com/build/main/assets/index-VriWBFX-.css"
+    ],
+    "elements": 3790,
+    "computedTransitions": {
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 188,
+     "0.4s | cubic-bezier(0.59, 0.01, 0.28, 1), linear": 1,
+     "0.25s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.5s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.6s, 0s | ease, ease": 1,
+     "1s | ease": 13,
+     "0.3s, 0.3s | ease-in-out, ease-in-out": 1,
+     "0.4s | ease": 2,
+     "0.3s | ease-in-out": 4,
+     "0.5s, 0s | ease, ease": 1,
+     "0.3s, 0s | cubic-bezier(0.25, 0.46, 0.45, 0.94), ease": 2,
+     "0.4s, 0.4s | ease-in-out, ease-in-out": 6,
+     "0.15s | cubic-bezier(0.4, 0, 0.2, 1)": 20,
+     "0.4s | cubic-bezier(0.4, 0, 0.2, 1)": 63,
+     "0.2s | cubic-bezier(0.25, 0.46, 0.45, 0.94)": 7,
+     "0.35s, 0s | ease, ease": 3
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://scripts.clarity.ms/0.8.78/clarity.js",
+     "https://www.clarity.ms/tag/q99d8cn0x7?ref=gtm",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-P54WBMVF",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/script.js",
+     "https://www.pentagram.com/build/main/assets/index-CKmpWSqo.js",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/banner.js"
+    ],
+    "globals": [
+     "gsap",
+     "Barba"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Plain"
+    ]
+   },
+   "inlineLen": 22256,
+   "anims": [
+    {
+     "at": "load",
+     "anims": [
+      {
+       "type": "CSSTransition",
+       "name": "opacity",
+       "dur": 1000,
+       "easing": "ease",
+       "delay": 0
+      },
+      {
+       "type": "CSSTransition",
+       "name": "opacity",
+       "dur": 1000,
+       "easing": "ease",
+       "delay": 0
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ff6c48",
+     36.5
+    ],
+    [
+     "#560606",
+     18.7
+    ],
+    [
+     "#ffffff",
+     16.4
+    ],
+    [
+     "#2e2020",
+     14.1
+    ],
+    [
+     "#9b503f",
+     3.8
+    ],
+    [
+     "#ff6c46",
+     3.4
+    ],
+    [
+     "#fa6c49",
+     1.9
+    ],
+    [
+     "#560604",
+     1.5
+    ],
+    [
+     "#e89d8a",
+     1.2
+    ],
+    [
+     "#ff6c4a",
+     1.0
+    ],
+    [
+     "#590608",
+     0.9
+    ],
+    [
+     "#580404",
+     0.5
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "work",
+   "url": "https://www.pentagram.com/work",
+   "status": 200,
+   "cookie": "refused",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-work-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-work-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Pentagram\nSite navigation\nWork\nAbout\nNew"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgb(255, 255, 255)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Site navigation"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(118, 118, 118)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": ""
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 573,
+     "text": "Pentagram is the world\u2019s most acclaimed ",
+     "parentW": 573,
+     "chars": 297
+    },
+    "link": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 456,
+     "text": ""
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "19px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "button": {
+     "tag": "button",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Customise"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 10980
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--breakpoint": "\"xxl\"",
+     "--container-width": "1792px",
+     "--inner-gutter": "16px",
+     "--outer-gutter": "32px",
+     "--grid-columns": "12",
+     "--env": "\"production\"",
+     "--grid-column-bg": "rgba(127, 255, 255, .25)",
+     "--spacing-header": "3.75rem",
+     "--spacing-spacing-1": ".25rem",
+     "--spacing-spacing-2": ".5rem",
+     "--spacing-spacing-3": ".75rem",
+     "--spacing-spacing-4": "1.125rem",
+     "--spacing-spacing-5": "1.5rem",
+     "--spacing-spacing-6": "2rem",
+     "--spacing-spacing-7": "3rem",
+     "--spacing-spacing-8": "4rem",
+     "--spacing-spacing-9": "6rem",
+     "--spacing-spacing-10": "8rem",
+     "--spacing-spacing-11": "10rem",
+     "--spacing-spacing-12": "12.25rem",
+     "--sans": "-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue",
+     "--serif": "Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Time",
+     "--mono": "ui-monospace, Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospac",
+     "--plain": "Plain, Arial, Sans-Serif",
+     "--f-display-1-font-family": "var(--plain)",
+     "--f-display-1-font-size": "8.1875rem",
+     "--f-display-1-font-stretch": "initial",
+     "--f-display-1-font-style": "initial",
+     "--f-display-1-font-variant": "initial",
+     "--f-display-1-font-weight": "350",
+     "--f-display-1-line-height": "1",
+     "--f-display-1-letter-spacing": "-.04em",
+     "--f-display-1-font-feature-settings": "\"case\" on",
+     "--f-display-1--moz-osx-font-smoothing": "grayscale",
+     "--f-display-1--webkit-font-smoothing": "antialiased",
+     "--f-display-1---bold-weight": "initial",
+     "--f-heading-1-font-family": "var(--plain)",
+     "--f-heading-1-font-size": "3.25rem",
+     "--f-heading-1-font-stretch": "initial",
+     "--f-heading-1-font-style": "initial",
+     "--f-heading-1-font-variant": "initial",
+     "--f-heading-1-font-weight": "400",
+     "--f-heading-1-line-height": "1.05",
+     "--f-heading-1-letter-spacing": "-.02em",
+     "--f-heading-1-font-feature-settings": "\"case\" on",
+     "--f-heading-1--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-1--webkit-font-smoothing": "antialiased",
+     "--f-heading-1---bold-weight": "initial",
+     "--f-heading-2-font-family": "var(--plain)",
+     "--f-heading-2-font-size": "4.0625rem",
+     "--f-heading-2-font-stretch": "initial",
+     "--f-heading-2-font-style": "initial",
+     "--f-heading-2-font-variant": "initial",
+     "--f-heading-2-font-weight": "375",
+     "--f-heading-2-line-height": "1.05",
+     "--f-heading-2-letter-spacing": "-.02em",
+     "--f-heading-2-font-feature-settings": "\"case\" on",
+     "--f-heading-2--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-2--webkit-font-smoothing": "antialiased",
+     "--f-heading-2---bold-weight": "initial",
+     "--f-heading-3-font-family": "var(--plain)",
+     "--f-heading-3-font-size": "2.5625rem",
+     "--f-heading-3-font-stretch": "initial",
+     "--f-heading-3-font-style": "initial",
+     "--f-heading-3-font-variant": "initial",
+     "--f-heading-3-font-weight": "400",
+     "--f-heading-3-line-height": "1.2",
+     "--f-heading-3-letter-spacing": "-.02em",
+     "--f-heading-3-font-feature-settings": "\"case\" on",
+     "--f-heading-3--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-3--webkit-font-smoothing": "antialiased",
+     "--f-heading-3---bold-weight": "initial",
+     "--f-heading-4-font-family": "var(--plain)",
+     "--f-heading-4-font-size": "2rem",
+     "--f-heading-4-font-stretch": "initial",
+     "--f-heading-4-font-style": "initial",
+     "--f-heading-4-font-variant": "initial",
+     "--f-heading-4-font-weight": "400",
+     "--f-heading-4-line-height": "1.2",
+     "--f-heading-4-letter-spacing": "-.01em",
+     "--f-heading-4-font-feature-settings": "\"case\" on",
+     "--f-heading-4--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-4--webkit-font-smoothing": "antialiased",
+     "--f-heading-4---bold-weight": "initial",
+     "--f-heading-5-font-family": "var(--plain)",
+     "--f-heading-5-font-size": "1.5rem",
+     "--f-heading-5-font-stretch": "initial",
+     "--f-heading-5-font-style": "initial",
+     "--f-heading-5-font-variant": "initial",
+     "--f-heading-5-font-weight": "400",
+     "--f-heading-5-line-height": "1.2",
+     "--f-heading-5-letter-spacing": "-.02em",
+     "--f-heading-5-font-feature-settings": "\"case\" on",
+     "--f-heading-5--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-5--webkit-font-smoothing": "antialiased",
+     "--f-heading-5---bold-weight": "initial",
+     "--f-body-1-font-family": "var(--plain)",
+     "--f-body-1-font-size": "1rem",
+     "--f-body-1-font-stretch": "initial",
+     "--f-body-1-font-style": "initial",
+     "--f-body-1-font-variant": "initial",
+     "--f-body-1-font-weight": "400",
+     "--f-body-1-line-height": "1.25",
+     "--f-body-1-letter-spacing": "0",
+     "--f-body-1-font-feature-settings": "\"case\" on",
+     "--f-body-1--moz-osx-font-smoothing": "grayscale",
+     "--f-body-1--webkit-font-smoothing": "antialiased",
+     "--f-body-1---bold-weight": "initial",
+     "--f-body-2-font-family": "var(--plain)",
+     "--f-body-2-font-size": "1rem",
+     "--f-body-2-font-stretch": "initial",
+     "--f-body-2-font-style": "initial",
+     "--f-body-2-font-variant": "initial",
+     "--f-body-2-font-weight": "400",
+     "--f-body-2-line-height": "1.25",
+     "--f-body-2-letter-spacing": "0",
+     "--f-body-2-font-feature-settings": "\"case\" on",
+     "--f-body-2--moz-osx-font-smoothing": "grayscale",
+     "--f-body-2--webkit-font-smoothing": "antialiased",
+     "--f-body-2---bold-weight": "initial",
+     "--f-caption-font-family": "var(--plain)",
+     "--f-caption-font-size": ".8125rem",
+     "--f-caption-font-stretch": "initial",
+     "--f-caption-font-style": "initial",
+     "--f-caption-font-variant": "initial",
+     "--f-caption-font-weight": "400",
+     "--f-caption-line-height": "1.25",
+     "--f-caption-letter-spacing": "0",
+     "--f-caption-font-feature-settings": "\"case\" on",
+     "--f-caption--moz-osx-font-smoothing": "grayscale",
+     "--f-caption--webkit-font-smoothing": "antialiased",
+     "--f-caption---bold-weight": "initial",
+     "--f-number-font-family": "var(--plain)",
+     "--f-number-font-size": ".8125rem",
+     "--f-number-font-stretch": "initial",
+     "--f-number-font-style": "initial",
+     "--f-number-font-variant": "initial",
+     "--f-number-font-weight": "400",
+     "--f-number-line-height": "1",
+     "--f-number-letter-spacing": "0",
+     "--f-number-font-feature-settings": "\"case\" on",
+     "--f-number--moz-osx-font-smoothing": "grayscale",
+     "--f-number--webkit-font-smoothing": "antialiased",
+     "--f-number---bold-weight": "initial",
+     "--f-shop-cart-font-family": "var(--plain)",
+     "--f-shop-cart-font-size": ".6875rem",
+     "--f-shop-cart-font-stretch": "initial",
+     "--f-shop-cart-font-style": "initial",
+     "--f-shop-cart-font-variant": "initial",
+     "--f-shop-cart-font-weight": "400",
+     "--f-shop-cart-line-height": "1",
+     "--f-shop-cart-letter-spacing": "0",
+     "--f-shop-cart-font-feature-settings": "\"case\" on",
+     "--f-shop-cart--moz-osx-font-smoothing": "grayscale",
+     "--f-shop-cart--webkit-font-smoothing": "antialiased",
+     "--f-shop-cart---bold-weight": "initial",
+     "--white": "#FFFFFF",
+     "--black": "#000000",
+     "--dark": "#222222",
+     "--gray-050": "#F5F5F5",
+     "--gray-100": "#E3E4E5",
+     "--gray-150": "#D9D9D9",
+     "--gray-200": "#CCCCCC",
+     "--gray-250": "#BFBFBF",
+     "--gray-300": "#B3B3B3",
+     "--gray-350": "#A6A6A6",
+     "--gray-400": "#999999",
+     "--gray-450": "#8C8C8C",
+     "--gray-500": "#808080",
+     "--gray-550": "#767676",
+     "--gray-600": "#666666",
+     "--gray-650": "#595959",
+     "--gray-700": "#4D4D4D",
+     "--gray-750": "#404040",
+     "--gray-800": "#333333",
+     "--gray-850": "#222222",
+     "--gray-900": "#1A1A1A",
+     "--gray-950": "#0D0D0D",
+     "--red-500": "#E52222",
+     "--neutral-850": "#282828",
+     "--swiper-theme-color": "#007aff"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.pentagram.com/build/main/assets/index-VriWBFX-.css"
+    ],
+    "elements": 1861,
+    "computedTransitions": {
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 42,
+     "0.4s | cubic-bezier(0.59, 0.01, 0.28, 1), linear": 1,
+     "0.25s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.5s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.6s, 0s | ease, ease": 1,
+     "0.3s, 0.3s | ease-in-out, ease-in-out": 1,
+     "0.4s | ease": 2,
+     "0.3s | ease-in-out": 4,
+     "0.5s, 0s | ease, ease": 1,
+     "0.3s, 0s | cubic-bezier(0.25, 0.46, 0.45, 0.94), ease": 2,
+     "0.4s | cubic-bezier(0.4, 0, 0.2, 1)": 40,
+     "0.2s | cubic-bezier(0.25, 0.46, 0.45, 0.94)": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://scripts.clarity.ms/0.8.78/clarity.js",
+     "https://www.clarity.ms/tag/q99d8cn0x7?ref=gtm",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-P54WBMVF",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/script.js",
+     "https://www.pentagram.com/build/main/assets/index-CKmpWSqo.js",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/banner.js"
+    ],
+    "globals": [
+     "gsap",
+     "Barba"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Plain"
+    ]
+   },
+   "inlineLen": 22256,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    },
+    {
+     "at": "hover nav a, header a",
+     "anims": [
+      {
+       "type": "CSSTransition",
+       "name": "opacity",
+       "dur": 400,
+       "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+       "delay": 0
+      },
+      {
+       "type": "CSSTransition",
+       "name": "transform",
+       "dur": 400,
+       "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+       "delay": 0
+      }
+     ]
+    },
+    {
+     "at": "hover main a, article a, a[href*=collection], a[href*=object], a[href*=blog], li a",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     47.8
+    ],
+    [
+     "#b2acab",
+     6.8
+    ],
+    [
+     "#f5f3f2",
+     6.7
+    ],
+    [
+     "#979897",
+     6.5
+    ],
+    [
+     "#76706b",
+     6.4
+    ],
+    [
+     "#e3d8df",
+     6.0
+    ],
+    [
+     "#c7ced2",
+     5.8
+    ],
+    [
+     "#2d2522",
+     5.3
+    ],
+    [
+     "#dde6e8",
+     4.7
+    ],
+    [
+     "#fcfdfd",
+     2.8
+    ],
+    [
+     "#fefdfe",
+     1.1
+    ],
+    [
+     "#fefdfd",
+     0.2
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://www.pentagram.com/",
+   "status": 200,
+   "cookie": "refused",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Pentagram\nPoetry Foundation\nDesign Doha "
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgb(255, 255, 255)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Site navigation"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(118, 118, 118)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": ""
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 176,
+     "text": "Behold Wildlife Camera"
+    },
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 388,
+     "text": "Pentagram is the world\u2019s most acclaimed ",
+     "parentW": 388,
+     "chars": 297
+    },
+    "link": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Poetry Foundation"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "button": {
+     "tag": "button",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Customise"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 35798
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--breakpoint": "\"xxl\"",
+     "--container-width": "1792px",
+     "--inner-gutter": "16px",
+     "--outer-gutter": "32px",
+     "--grid-columns": "12",
+     "--env": "\"production\"",
+     "--grid-column-bg": "rgba(127, 255, 255, .25)",
+     "--spacing-header": "3.75rem",
+     "--spacing-spacing-1": ".25rem",
+     "--spacing-spacing-2": ".5rem",
+     "--spacing-spacing-3": ".75rem",
+     "--spacing-spacing-4": "1.125rem",
+     "--spacing-spacing-5": "1.5rem",
+     "--spacing-spacing-6": "2rem",
+     "--spacing-spacing-7": "3rem",
+     "--spacing-spacing-8": "4rem",
+     "--spacing-spacing-9": "6rem",
+     "--spacing-spacing-10": "8rem",
+     "--spacing-spacing-11": "10rem",
+     "--spacing-spacing-12": "12.25rem",
+     "--sans": "-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue",
+     "--serif": "Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Time",
+     "--mono": "ui-monospace, Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospac",
+     "--plain": "Plain, Arial, Sans-Serif",
+     "--f-display-1-font-family": "var(--plain)",
+     "--f-display-1-font-size": "8.1875rem",
+     "--f-display-1-font-stretch": "initial",
+     "--f-display-1-font-style": "initial",
+     "--f-display-1-font-variant": "initial",
+     "--f-display-1-font-weight": "350",
+     "--f-display-1-line-height": "1",
+     "--f-display-1-letter-spacing": "-.04em",
+     "--f-display-1-font-feature-settings": "\"case\" on",
+     "--f-display-1--moz-osx-font-smoothing": "grayscale",
+     "--f-display-1--webkit-font-smoothing": "antialiased",
+     "--f-display-1---bold-weight": "initial",
+     "--f-heading-1-font-family": "var(--plain)",
+     "--f-heading-1-font-size": "3.25rem",
+     "--f-heading-1-font-stretch": "initial",
+     "--f-heading-1-font-style": "initial",
+     "--f-heading-1-font-variant": "initial",
+     "--f-heading-1-font-weight": "400",
+     "--f-heading-1-line-height": "1.05",
+     "--f-heading-1-letter-spacing": "-.02em",
+     "--f-heading-1-font-feature-settings": "\"case\" on",
+     "--f-heading-1--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-1--webkit-font-smoothing": "antialiased",
+     "--f-heading-1---bold-weight": "initial",
+     "--f-heading-2-font-family": "var(--plain)",
+     "--f-heading-2-font-size": "4.0625rem",
+     "--f-heading-2-font-stretch": "initial",
+     "--f-heading-2-font-style": "initial",
+     "--f-heading-2-font-variant": "initial",
+     "--f-heading-2-font-weight": "375",
+     "--f-heading-2-line-height": "1.05",
+     "--f-heading-2-letter-spacing": "-.02em",
+     "--f-heading-2-font-feature-settings": "\"case\" on",
+     "--f-heading-2--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-2--webkit-font-smoothing": "antialiased",
+     "--f-heading-2---bold-weight": "initial",
+     "--f-heading-3-font-family": "var(--plain)",
+     "--f-heading-3-font-size": "2.5625rem",
+     "--f-heading-3-font-stretch": "initial",
+     "--f-heading-3-font-style": "initial",
+     "--f-heading-3-font-variant": "initial",
+     "--f-heading-3-font-weight": "400",
+     "--f-heading-3-line-height": "1.2",
+     "--f-heading-3-letter-spacing": "-.02em",
+     "--f-heading-3-font-feature-settings": "\"case\" on",
+     "--f-heading-3--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-3--webkit-font-smoothing": "antialiased",
+     "--f-heading-3---bold-weight": "initial",
+     "--f-heading-4-font-family": "var(--plain)",
+     "--f-heading-4-font-size": "2rem",
+     "--f-heading-4-font-stretch": "initial",
+     "--f-heading-4-font-style": "initial",
+     "--f-heading-4-font-variant": "initial",
+     "--f-heading-4-font-weight": "400",
+     "--f-heading-4-line-height": "1.2",
+     "--f-heading-4-letter-spacing": "-.01em",
+     "--f-heading-4-font-feature-settings": "\"case\" on",
+     "--f-heading-4--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-4--webkit-font-smoothing": "antialiased",
+     "--f-heading-4---bold-weight": "initial",
+     "--f-heading-5-font-family": "var(--plain)",
+     "--f-heading-5-font-size": "1.5rem",
+     "--f-heading-5-font-stretch": "initial",
+     "--f-heading-5-font-style": "initial",
+     "--f-heading-5-font-variant": "initial",
+     "--f-heading-5-font-weight": "400",
+     "--f-heading-5-line-height": "1.2",
+     "--f-heading-5-letter-spacing": "-.02em",
+     "--f-heading-5-font-feature-settings": "\"case\" on",
+     "--f-heading-5--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-5--webkit-font-smoothing": "antialiased",
+     "--f-heading-5---bold-weight": "initial",
+     "--f-body-1-font-family": "var(--plain)",
+     "--f-body-1-font-size": "1rem",
+     "--f-body-1-font-stretch": "initial",
+     "--f-body-1-font-style": "initial",
+     "--f-body-1-font-variant": "initial",
+     "--f-body-1-font-weight": "400",
+     "--f-body-1-line-height": "1.25",
+     "--f-body-1-letter-spacing": "0",
+     "--f-body-1-font-feature-settings": "\"case\" on",
+     "--f-body-1--moz-osx-font-smoothing": "grayscale",
+     "--f-body-1--webkit-font-smoothing": "antialiased",
+     "--f-body-1---bold-weight": "initial",
+     "--f-body-2-font-family": "var(--plain)",
+     "--f-body-2-font-size": "1rem",
+     "--f-body-2-font-stretch": "initial",
+     "--f-body-2-font-style": "initial",
+     "--f-body-2-font-variant": "initial",
+     "--f-body-2-font-weight": "400",
+     "--f-body-2-line-height": "1.25",
+     "--f-body-2-letter-spacing": "0",
+     "--f-body-2-font-feature-settings": "\"case\" on",
+     "--f-body-2--moz-osx-font-smoothing": "grayscale",
+     "--f-body-2--webkit-font-smoothing": "antialiased",
+     "--f-body-2---bold-weight": "initial",
+     "--f-caption-font-family": "var(--plain)",
+     "--f-caption-font-size": ".8125rem",
+     "--f-caption-font-stretch": "initial",
+     "--f-caption-font-style": "initial",
+     "--f-caption-font-variant": "initial",
+     "--f-caption-font-weight": "400",
+     "--f-caption-line-height": "1.25",
+     "--f-caption-letter-spacing": "0",
+     "--f-caption-font-feature-settings": "\"case\" on",
+     "--f-caption--moz-osx-font-smoothing": "grayscale",
+     "--f-caption--webkit-font-smoothing": "antialiased",
+     "--f-caption---bold-weight": "initial",
+     "--f-number-font-family": "var(--plain)",
+     "--f-number-font-size": ".8125rem",
+     "--f-number-font-stretch": "initial",
+     "--f-number-font-style": "initial",
+     "--f-number-font-variant": "initial",
+     "--f-number-font-weight": "400",
+     "--f-number-line-height": "1",
+     "--f-number-letter-spacing": "0",
+     "--f-number-font-feature-settings": "\"case\" on",
+     "--f-number--moz-osx-font-smoothing": "grayscale",
+     "--f-number--webkit-font-smoothing": "antialiased",
+     "--f-number---bold-weight": "initial",
+     "--f-shop-cart-font-family": "var(--plain)",
+     "--f-shop-cart-font-size": ".6875rem",
+     "--f-shop-cart-font-stretch": "initial",
+     "--f-shop-cart-font-style": "initial",
+     "--f-shop-cart-font-variant": "initial",
+     "--f-shop-cart-font-weight": "400",
+     "--f-shop-cart-line-height": "1",
+     "--f-shop-cart-letter-spacing": "0",
+     "--f-shop-cart-font-feature-settings": "\"case\" on",
+     "--f-shop-cart--moz-osx-font-smoothing": "grayscale",
+     "--f-shop-cart--webkit-font-smoothing": "antialiased",
+     "--f-shop-cart---bold-weight": "initial",
+     "--white": "#FFFFFF",
+     "--black": "#000000",
+     "--dark": "#222222",
+     "--gray-050": "#F5F5F5",
+     "--gray-100": "#E3E4E5",
+     "--gray-150": "#D9D9D9",
+     "--gray-200": "#CCCCCC",
+     "--gray-250": "#BFBFBF",
+     "--gray-300": "#B3B3B3",
+     "--gray-350": "#A6A6A6",
+     "--gray-400": "#999999",
+     "--gray-450": "#8C8C8C",
+     "--gray-500": "#808080",
+     "--gray-550": "#767676",
+     "--gray-600": "#666666",
+     "--gray-650": "#595959",
+     "--gray-700": "#4D4D4D",
+     "--gray-750": "#404040",
+     "--gray-800": "#333333",
+     "--gray-850": "#222222",
+     "--gray-900": "#1A1A1A",
+     "--gray-950": "#0D0D0D",
+     "--red-500": "#E52222",
+     "--neutral-850": "#282828",
+     "--swiper-theme-color": "#007aff"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.pentagram.com/build/main/assets/index-VriWBFX-.css"
+    ],
+    "elements": 3790,
+    "computedTransitions": {
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 188,
+     "0.4s | cubic-bezier(0.59, 0.01, 0.28, 1), linear": 1,
+     "0.25s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.5s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.6s, 0s | ease, ease": 1,
+     "1s | ease": 13,
+     "0.3s, 0.3s | ease-in-out, ease-in-out": 1,
+     "0.4s | ease": 2,
+     "0.3s | ease-in-out": 4,
+     "0.5s, 0s | ease, ease": 1,
+     "0.3s, 0s | cubic-bezier(0.25, 0.46, 0.45, 0.94), ease": 2,
+     "0.4s, 0.4s | ease-in-out, ease-in-out": 6,
+     "0.15s | cubic-bezier(0.4, 0, 0.2, 1)": 20,
+     "0.4s | cubic-bezier(0.4, 0, 0.2, 1)": 63,
+     "0.2s | cubic-bezier(0.25, 0.46, 0.45, 0.94)": 7,
+     "0.35s, 0s | ease, ease": 3
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://scripts.clarity.ms/0.8.78/clarity.js",
+     "https://www.clarity.ms/tag/q99d8cn0x7?ref=gtm",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-P54WBMVF",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/script.js",
+     "https://www.pentagram.com/build/main/assets/index-CKmpWSqo.js",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/banner.js"
+    ],
+    "globals": [
+     "gsap",
+     "Barba"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Plain"
+    ]
+   },
+   "inlineLen": 22256,
+   "palette12": [
+    [
+     "#ff6c48",
+     28.7
+    ],
+    [
+     "#222222",
+     22.9
+    ],
+    [
+     "#540404",
+     19.4
+    ],
+    [
+     "#ffffff",
+     12.4
+    ],
+    [
+     "#d2a79d",
+     7.5
+    ],
+    [
+     "#ff6c45",
+     2.8
+    ],
+    [
+     "#343434",
+     2.3
+    ],
+    [
+     "#ff6c4a",
+     1.4
+    ],
+    [
+     "#eb6c4b",
+     1.3
+    ],
+    [
+     "#6c1813",
+     0.8
+    ],
+    [
+     "#242222",
+     0.3
+    ],
+    [
+     "#1c1a1a",
+     0.2
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "work",
+   "url": "https://www.pentagram.com/work",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-work-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pentagram-work-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Pentagram\nWe design everything for every"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgb(255, 255, 255)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Site navigation"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "500",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(118, 118, 118)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": ""
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 388,
+     "text": "Pentagram is the world\u2019s most acclaimed ",
+     "parentW": 388,
+     "chars": 297
+    },
+    "link": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "400",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 388,
+     "text": ""
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Plain, Arial, sans-serif",
+     "size": "17px",
+     "weight": "500",
+     "lh": "25px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 103,
+     "text": "Pentagram"
+    },
+    "button": {
+     "tag": "button",
+     "font": "Plain, Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Customise"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 18429
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--breakpoint": "\"xxl\"",
+     "--container-width": "1792px",
+     "--inner-gutter": "16px",
+     "--outer-gutter": "32px",
+     "--grid-columns": "12",
+     "--env": "\"production\"",
+     "--grid-column-bg": "rgba(127, 255, 255, .25)",
+     "--spacing-header": "3.75rem",
+     "--spacing-spacing-1": ".25rem",
+     "--spacing-spacing-2": ".5rem",
+     "--spacing-spacing-3": ".75rem",
+     "--spacing-spacing-4": "1.125rem",
+     "--spacing-spacing-5": "1.5rem",
+     "--spacing-spacing-6": "2rem",
+     "--spacing-spacing-7": "3rem",
+     "--spacing-spacing-8": "4rem",
+     "--spacing-spacing-9": "6rem",
+     "--spacing-spacing-10": "8rem",
+     "--spacing-spacing-11": "10rem",
+     "--spacing-spacing-12": "12.25rem",
+     "--sans": "-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue",
+     "--serif": "Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Time",
+     "--mono": "ui-monospace, Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospac",
+     "--plain": "Plain, Arial, Sans-Serif",
+     "--f-display-1-font-family": "var(--plain)",
+     "--f-display-1-font-size": "8.1875rem",
+     "--f-display-1-font-stretch": "initial",
+     "--f-display-1-font-style": "initial",
+     "--f-display-1-font-variant": "initial",
+     "--f-display-1-font-weight": "350",
+     "--f-display-1-line-height": "1",
+     "--f-display-1-letter-spacing": "-.04em",
+     "--f-display-1-font-feature-settings": "\"case\" on",
+     "--f-display-1--moz-osx-font-smoothing": "grayscale",
+     "--f-display-1--webkit-font-smoothing": "antialiased",
+     "--f-display-1---bold-weight": "initial",
+     "--f-heading-1-font-family": "var(--plain)",
+     "--f-heading-1-font-size": "3.25rem",
+     "--f-heading-1-font-stretch": "initial",
+     "--f-heading-1-font-style": "initial",
+     "--f-heading-1-font-variant": "initial",
+     "--f-heading-1-font-weight": "400",
+     "--f-heading-1-line-height": "1.05",
+     "--f-heading-1-letter-spacing": "-.02em",
+     "--f-heading-1-font-feature-settings": "\"case\" on",
+     "--f-heading-1--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-1--webkit-font-smoothing": "antialiased",
+     "--f-heading-1---bold-weight": "initial",
+     "--f-heading-2-font-family": "var(--plain)",
+     "--f-heading-2-font-size": "4.0625rem",
+     "--f-heading-2-font-stretch": "initial",
+     "--f-heading-2-font-style": "initial",
+     "--f-heading-2-font-variant": "initial",
+     "--f-heading-2-font-weight": "375",
+     "--f-heading-2-line-height": "1.05",
+     "--f-heading-2-letter-spacing": "-.02em",
+     "--f-heading-2-font-feature-settings": "\"case\" on",
+     "--f-heading-2--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-2--webkit-font-smoothing": "antialiased",
+     "--f-heading-2---bold-weight": "initial",
+     "--f-heading-3-font-family": "var(--plain)",
+     "--f-heading-3-font-size": "2.5625rem",
+     "--f-heading-3-font-stretch": "initial",
+     "--f-heading-3-font-style": "initial",
+     "--f-heading-3-font-variant": "initial",
+     "--f-heading-3-font-weight": "400",
+     "--f-heading-3-line-height": "1.2",
+     "--f-heading-3-letter-spacing": "-.02em",
+     "--f-heading-3-font-feature-settings": "\"case\" on",
+     "--f-heading-3--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-3--webkit-font-smoothing": "antialiased",
+     "--f-heading-3---bold-weight": "initial",
+     "--f-heading-4-font-family": "var(--plain)",
+     "--f-heading-4-font-size": "2rem",
+     "--f-heading-4-font-stretch": "initial",
+     "--f-heading-4-font-style": "initial",
+     "--f-heading-4-font-variant": "initial",
+     "--f-heading-4-font-weight": "400",
+     "--f-heading-4-line-height": "1.2",
+     "--f-heading-4-letter-spacing": "-.01em",
+     "--f-heading-4-font-feature-settings": "\"case\" on",
+     "--f-heading-4--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-4--webkit-font-smoothing": "antialiased",
+     "--f-heading-4---bold-weight": "initial",
+     "--f-heading-5-font-family": "var(--plain)",
+     "--f-heading-5-font-size": "1.5rem",
+     "--f-heading-5-font-stretch": "initial",
+     "--f-heading-5-font-style": "initial",
+     "--f-heading-5-font-variant": "initial",
+     "--f-heading-5-font-weight": "400",
+     "--f-heading-5-line-height": "1.2",
+     "--f-heading-5-letter-spacing": "-.02em",
+     "--f-heading-5-font-feature-settings": "\"case\" on",
+     "--f-heading-5--moz-osx-font-smoothing": "grayscale",
+     "--f-heading-5--webkit-font-smoothing": "antialiased",
+     "--f-heading-5---bold-weight": "initial",
+     "--f-body-1-font-family": "var(--plain)",
+     "--f-body-1-font-size": "1rem",
+     "--f-body-1-font-stretch": "initial",
+     "--f-body-1-font-style": "initial",
+     "--f-body-1-font-variant": "initial",
+     "--f-body-1-font-weight": "400",
+     "--f-body-1-line-height": "1.25",
+     "--f-body-1-letter-spacing": "0",
+     "--f-body-1-font-feature-settings": "\"case\" on",
+     "--f-body-1--moz-osx-font-smoothing": "grayscale",
+     "--f-body-1--webkit-font-smoothing": "antialiased",
+     "--f-body-1---bold-weight": "initial",
+     "--f-body-2-font-family": "var(--plain)",
+     "--f-body-2-font-size": "1rem",
+     "--f-body-2-font-stretch": "initial",
+     "--f-body-2-font-style": "initial",
+     "--f-body-2-font-variant": "initial",
+     "--f-body-2-font-weight": "400",
+     "--f-body-2-line-height": "1.25",
+     "--f-body-2-letter-spacing": "0",
+     "--f-body-2-font-feature-settings": "\"case\" on",
+     "--f-body-2--moz-osx-font-smoothing": "grayscale",
+     "--f-body-2--webkit-font-smoothing": "antialiased",
+     "--f-body-2---bold-weight": "initial",
+     "--f-caption-font-family": "var(--plain)",
+     "--f-caption-font-size": ".8125rem",
+     "--f-caption-font-stretch": "initial",
+     "--f-caption-font-style": "initial",
+     "--f-caption-font-variant": "initial",
+     "--f-caption-font-weight": "400",
+     "--f-caption-line-height": "1.25",
+     "--f-caption-letter-spacing": "0",
+     "--f-caption-font-feature-settings": "\"case\" on",
+     "--f-caption--moz-osx-font-smoothing": "grayscale",
+     "--f-caption--webkit-font-smoothing": "antialiased",
+     "--f-caption---bold-weight": "initial",
+     "--f-number-font-family": "var(--plain)",
+     "--f-number-font-size": ".8125rem",
+     "--f-number-font-stretch": "initial",
+     "--f-number-font-style": "initial",
+     "--f-number-font-variant": "initial",
+     "--f-number-font-weight": "400",
+     "--f-number-line-height": "1",
+     "--f-number-letter-spacing": "0",
+     "--f-number-font-feature-settings": "\"case\" on",
+     "--f-number--moz-osx-font-smoothing": "grayscale",
+     "--f-number--webkit-font-smoothing": "antialiased",
+     "--f-number---bold-weight": "initial",
+     "--f-shop-cart-font-family": "var(--plain)",
+     "--f-shop-cart-font-size": ".6875rem",
+     "--f-shop-cart-font-stretch": "initial",
+     "--f-shop-cart-font-style": "initial",
+     "--f-shop-cart-font-variant": "initial",
+     "--f-shop-cart-font-weight": "400",
+     "--f-shop-cart-line-height": "1",
+     "--f-shop-cart-letter-spacing": "0",
+     "--f-shop-cart-font-feature-settings": "\"case\" on",
+     "--f-shop-cart--moz-osx-font-smoothing": "grayscale",
+     "--f-shop-cart--webkit-font-smoothing": "antialiased",
+     "--f-shop-cart---bold-weight": "initial",
+     "--white": "#FFFFFF",
+     "--black": "#000000",
+     "--dark": "#222222",
+     "--gray-050": "#F5F5F5",
+     "--gray-100": "#E3E4E5",
+     "--gray-150": "#D9D9D9",
+     "--gray-200": "#CCCCCC",
+     "--gray-250": "#BFBFBF",
+     "--gray-300": "#B3B3B3",
+     "--gray-350": "#A6A6A6",
+     "--gray-400": "#999999",
+     "--gray-450": "#8C8C8C",
+     "--gray-500": "#808080",
+     "--gray-550": "#767676",
+     "--gray-600": "#666666",
+     "--gray-650": "#595959",
+     "--gray-700": "#4D4D4D",
+     "--gray-750": "#404040",
+     "--gray-800": "#333333",
+     "--gray-850": "#222222",
+     "--gray-900": "#1A1A1A",
+     "--gray-950": "#0D0D0D",
+     "--red-500": "#E52222",
+     "--neutral-850": "#282828",
+     "--swiper-theme-color": "#007aff"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.pentagram.com/build/main/assets/index-VriWBFX-.css"
+    ],
+    "elements": 1862,
+    "computedTransitions": {
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 42,
+     "0.4s | cubic-bezier(0.59, 0.01, 0.28, 1), linear": 1,
+     "0.25s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.5s | cubic-bezier(0.59, 0.01, 0.28, 1)": 2,
+     "0.6s, 0s | ease, ease": 1,
+     "0.3s, 0.3s | ease-in-out, ease-in-out": 1,
+     "0.4s | ease": 2,
+     "0.3s | ease-in-out": 4,
+     "0.5s, 0s | ease, ease": 1,
+     "0.3s, 0s | cubic-bezier(0.25, 0.46, 0.45, 0.94), ease": 2,
+     "0.4s | cubic-bezier(0.4, 0, 0.2, 1)": 40,
+     "0.2s | cubic-bezier(0.25, 0.46, 0.45, 0.94)": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://scripts.clarity.ms/0.8.78/clarity.js",
+     "https://www.clarity.ms/tag/q99d8cn0x7?ref=gtm",
+     "https://www.googletagmanager.com/gtag/js?id=G-ERFR393RMS&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-P54WBMVF",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/script.js",
+     "https://www.pentagram.com/build/main/assets/index-CKmpWSqo.js",
+     "https://cdn-cookieyes.com/client_data/d9cd3004972fc2d0bb89382bedd6e874/banner.js"
+    ],
+    "globals": [
+     "gsap",
+     "Barba"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Plain"
+    ]
+   },
+   "inlineLen": 22256,
+   "palette12": [
+    [
+     "#ffffff",
+     43.1
+    ],
+    [
+     "#d1d9df",
+     7.6
+    ],
+    [
+     "#a8a7a7",
+     7.3
+    ],
+    [
+     "#cbe0e7",
+     6.5
+    ],
+    [
+     "#f3f3f3",
+     6.3
+    ],
+    [
+     "#262122",
+     6.1
+    ],
+    [
+     "#c8c8ca",
+     5.3
+    ],
+    [
+     "#ebdaec",
+     5.2
+    ],
+    [
+     "#ede9e7",
+     5.1
+    ],
+    [
+     "#7e7b7a",
+     4.8
+    ],
+    [
+     "#fffdfd",
+     1.5
+    ],
+    [
+     "#faf9f9",
+     1.3
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 622377,
+  "cubicBezier": [
+   [
+    "cubic-bezier(.59,.01,.28,1)",
+    26
+   ],
+   [
+    "cubic-bezier(.4,0,.2,1)",
+    18
+   ],
+   [
+    "cubic-bezier(.25,.46,.45,.94)",
+    6
+   ],
+   [
+    "cubic-bezier(.46,.03,.52,.96)",
+    3
+   ],
+   [
+    "cubic-bezier(0,0,.65,1)",
+    1
+   ]
+  ],
+  "linearFn": 0,
+  "transitionDur": [
+   [
+    ".3s",
+    38
+   ],
+   [
+    ".4s",
+    16
+   ],
+   [
+    ".25s",
+    15
+   ],
+   [
+    ".15s",
+    12
+   ],
+   [
+    "0s",
+    9
+   ],
+   [
+    "0.4s",
+    8
+   ],
+   [
+    ".5s",
+    7
+   ],
+   [
+    ".6s",
+    7
+   ],
+   [
+    "1s",
+    5
+   ],
+   [
+    ".2s",
+    4
+   ],
+   [
+    ".35s",
+    4
+   ],
+   [
+    "0.2s",
+    4
+   ],
+   [
+    "159ms",
+    2
+   ],
+   [
+    ".7s",
+    2
+   ]
+  ],
+  "animationDur": [
+   [
+    "1.5s",
+    3
+   ],
+   [
+    "2s",
+    2
+   ],
+   [
+    ".5s",
+    1
+   ],
+   [
+    "19.5s",
+    1
+   ],
+   [
+    "20s",
+    1
+   ],
+   [
+    "18.5s",
+    1
+   ],
+   [
+    "1s",
+    1
+   ]
+  ],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 2,
+  "clampFont": [],
+  "maxWidths": [
+   [
+    "799px",
+    123
+   ],
+   [
+    "1039px",
+    109
+   ],
+   [
+    "599px",
+    97
+   ],
+   [
+    "1599px",
+    84
+   ],
+   [
+    "576px",
+    16
+   ],
+   [
+    "440px",
+    16
+   ],
+   [
+    "352px",
+    16
+   ],
+   [
+    "425px",
+    16
+   ],
+   [
+    "845px",
+    4
+   ],
+   [
+    "768px",
+    4
+   ],
+   [
+    "480px",
+    4
+   ],
+   [
+    "1728px",
+    3
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://www.pentagram.com/build/main/assets/index-VriWBFX-.css",
+  "inline:home:desk",
+  "inline:work:desk",
+  "inline:home:phone",
+  "inline:work:phone"
+ ]
+}

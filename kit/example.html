@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening a source: an example lab page</title>
+<link rel="stylesheet" href="palettes.css">
+<link rel="stylesheet" href="lab.css">
+<style>
+/* This page's own parts. Class names start with ex- so they never meet the kit's (lab-…). */
+.ex-wrap{display:grid;grid-template-columns:minmax(0,790px) minmax(260px,1fr);gap:0 36px;max-width:1240px;margin:0 auto;padding:44px 28px 120px}
+.ex-sheet{background:var(--sheet);color:var(--on-sheet);border-radius:12px;padding:34px 40px 40px;box-shadow:var(--shadow)}
+.ex-sheet h1{margin-bottom:6px}
+.ex-sheet .ex-meta{margin-bottom:26px}
+.ex-sheet p.reading{margin:0 0 18px}
+.ex-q{display:inline;text-align:inherit;border:0;background:none;padding:0 1px;font:inherit;color:inherit;cursor:pointer;
+  text-decoration:underline;text-decoration-color:var(--thread-sheet);text-decoration-thickness:2px;text-underline-offset:3px}
+.ex-q[aria-expanded=true]{background:color-mix(in srgb,var(--thread) 26%,transparent);border-radius:3px}
+.ex-margin{position:relative}
+.ex-note{background:var(--sheet);color:var(--on-sheet);border-radius:10px;padding:16px 18px;border-left:4px solid var(--thread);
+  box-shadow:var(--shadow);font:16.5px/1.5 var(--read)}
+.ex-note .small{font-family:var(--ui);color:var(--on-sheet-2);margin-top:8px}
+.ex-note .x{float:right;border:0;background:none;font-size:20px;cursor:pointer;width:36px;height:36px;margin:-8px -10px 0 0;color:var(--on-sheet-2)}
+/* A: beside, in the margin, level with the words */
+.ex-margin .ex-note{position:absolute;left:0;right:0}
+/* B: over, a sheet that rises over the page from below; the page stays where it was under it */
+.ex-over{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(720px,100vw);z-index:50;border-radius:14px 14px 0 0;padding:22px 26px 30px}
+/* T: today, a list of notes at the bottom of the page */
+.ex-foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line-sheet)}
+.ex-foot li{margin:0 0 12px}
+.ex-proof{position:fixed;right:14px;bottom:14px;z-index:60;background:var(--band);color:var(--on-band);font:13px/1.3 var(--ui);padding:9px 12px;border-radius:9px;max-width:320px}
+@media (max-width:860px){
+  .ex-wrap{grid-template-columns:1fr;padding:18px 10px 120px}
+  .ex-sheet{padding:22px 18px 26px}
+  /* on a phone the margin note stands under the sentence that quotes it, inside the sheet */
+  .ex-margin{display:none}
+  .ex-inline{margin:-6px 0 18px}
+  .ex-proof{bottom:auto;top:calc(var(--strip) + 8px)}
+}
+</style>
+</head>
+<body>
+<main class="ex-wrap">
+  <article class="ex-sheet sheet" id="sheet">
+    <h1 class="title">On asking</h1>
+    <p class="ex-meta small quiet">An example text, written for this page. The lab page shows three ways a quoted source can open.</p>
+    <p class="reading">Every good question begins with the person asking it. Before the books, before the teachers, there is someone who
+      wants to know, and it is that wanting that gives the learning its shape.</p>
+    <p class="reading" id="p2">The old teachers put it sharply. <span class="ex-q" role="button" tabindex="0" data-src="s1" aria-expanded="false">If I am not for
+      myself, who will be for me? And if I am only for myself, what am I? And if not now, when?</span> Three questions, and each turns
+      the one before it around.</p>
+    <p class="reading">A question that is only for oneself goes nowhere. A question that is never one's own never starts. The saying holds
+      both at once, and then adds time: the asking cannot wait for a better moment.</p>
+    <p class="reading" id="p4">Elsewhere the same teachers warn against the opposite failure. <span class="ex-q" role="button" tabindex="0" data-src="s2" aria-expanded="false">The bashful one does not learn, and the impatient one cannot teach.</span> The one who will not ask keeps
+      his ignorance; the one who cannot bear being asked keeps his students from theirs.</p>
+    <p class="reading">So the shape of a learning life is a centre that holds still, the question, and around it everything that is
+      gathered, each piece in its place, each one able to show where it came from.</p>
+    <p class="reading">That is the test for a page as well. When a reader follows a quotation to its source, the words they were reading
+      should still be there when they look back up.</p>
+    <ol class="ex-foot small" id="foot" hidden></ol>
+  </article>
+  <aside class="ex-margin" id="margin" aria-label="Sources"></aside>
+</main>
+<div class="ex-proof" id="proof" role="status">Press an underlined quotation.</div>
+
+<script src="lab.js"></script>
+<script>
+(function () {
+  const SRC = {
+    s1: { ref: "Pirkei Avot 1:14", text: "He used to say: If I am not for myself, who will be for me? And if I am only for myself, what am I? And if not now, when?", who: "Hillel" },
+    s2: { ref: "Pirkei Avot 2:5", text: "A bashful person cannot learn, nor can an impatient person teach.", who: "Hillel" },
+  };
+  const { h, $, $$ } = Lab;
+  let mode = "A", open = null, started = false;
+  const proof = $("#proof"), margin = $("#margin"), foot = $("#foot");
+
+  function closeAll() {
+    $$(".ex-note").forEach((n) => n.remove());
+    $$(".ex-q").forEach((b) => b.setAttribute("aria-expanded", "false"));
+    open = null;
+  }
+  function note(id, extra) {
+    const s = SRC[id];
+    return h("div", { class: "ex-note " + (extra || ""), role: "note" },
+      h("button", { class: "x", type: "button", "aria-label": "Close", text: "×", onclick: () => { history.back(); } }),
+      s.text, h("div", { class: "small", text: s.ref + " · " + s.who }));
+  }
+  function show(id, fromHistory) {
+    const btn = $('.ex-q[data-src="' + id + '"]');
+    const para = btn.closest("p");
+    const before = Lab.top(para);
+    closeAll();
+    open = id; btn.setAttribute("aria-expanded", "true");
+    if (mode === "A") {
+      if (matchMedia("(max-width:860px)").matches) para.after(note(id, "ex-inline"));
+      else { const n = note(id); n.style.top = (para.offsetTop - margin.offsetTop + btn.offsetTop - para.offsetTop) + "px"; margin.append(n); Lab.fade(n, { y: 6 }); }
+    } else if (mode === "B") {
+      const n = note(id, "ex-over"); document.body.append(n); Lab.fade(n, { y: 24, d: 300 });
+    } else {
+      foot.hidden = false; foot.innerHTML = "";
+      Object.keys(SRC).forEach((k) => foot.append(h("li", { id: "fn-" + k }, SRC[k].text + " (" + SRC[k].ref + ")")));
+      const target = $("#fn-" + id); target.scrollIntoView();
+    }
+    if (!fromHistory) history.pushState({ src: id }, "", "#" + id);
+    requestAnimationFrame(() => {
+      const moved = Lab.top(para) - before;
+      proof.textContent = moved === 0 ? "The words you were reading moved 0 px. Back closes it." : "The words you were reading moved " + Math.abs(moved) + " px.";
+    });
+  }
+  document.addEventListener("click", (e) => { const b = e.target.closest(".ex-q"); if (b) show(b.dataset.src); });
+  document.addEventListener("keydown", (e) => { const b = e.target.closest && e.target.closest(".ex-q"); if (b && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); show(b.dataset.src); } });
+  addEventListener("popstate", (e) => {
+    if (e.state && e.state.src) show(e.state.src, true);
+    else { closeAll(); if (mode === "T") foot.hidden = true; proof.textContent = "Press an underlined quotation."; }
+  });
+
+  addEventListener("load", () => { const id = location.hash.slice(1); if (SRC[id]) { history.replaceState({ src: id }, "", location.href); show(id, true); } });
+  Lab.page({
+    title: "Opening a source",
+    hub: "hub.html",
+    options: [{ id: "A", label: "Beside" }, { id: "B", label: "Over" }, { id: "T", label: "Today: notes at the end" }],
+    default: "A",
+    onOption(on) { mode = on[0]; closeAll(); foot.hidden = true; if (started && location.hash) history.replaceState(null, "", location.pathname + location.search); proof.textContent = "Press an underlined quotation."; started = true; },
+    why: {
+      intro: "The question: when a reader follows a quotation to its source, how does the source open without losing their place?",
+      A: { h: "Beside: in the margin, level with the words", p: "The quoted text opens in the margin beside the sentence; nothing in the column moves. On a phone it stands under the sentence, inside the sheet.",
+        rules: [["B1 What you came from does not move", "pass"], ["B3 The open source has an address; Back closes it", "pass"], ["D3 The margin is made of real units, not gutter", "pass"]],
+        src: [["Sefaria's connections panel", "https://www.sefaria.org"], ["The Talmud page (the daf)", ""], ["Alexander, Book 1, pp. 159 to 162 (boundaries)", ""]] },
+      B: { h: "Over: a sheet rises over the page", p: "The source rises from the bottom over the page; the page stays put under it. Good where there is no room for a margin.",
+        rules: [["B1 What you came from does not move", "pass"], ["B6 One overlay at a time, with a visible ×", "pass"], ["D3 Boundary made of real units", "fail"]],
+        src: [["Rijksmuseum collection: the item over its list", "https://www.rijksmuseum.nl/en/collection"]] },
+      T: { h: "Today: notes at the end of the page", p: "What many sites do: the reader is thrown to the bottom of the page and must find their way back.",
+        rules: [["B2 Never throw a note to the bottom of a page", "fail"], ["B1 What you came from does not move", "fail"]],
+        src: [["Public Domain Review: a footnote 20,000 px down", "https://publicdomainreview.org"]] },
+    },
+  });
+})();
+</script>
+</body>
+</html>

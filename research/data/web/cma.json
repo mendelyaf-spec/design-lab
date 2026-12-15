@@ -1,0 +1,1116 @@
+{
+ "name": "Cleveland Museum of Art collection",
+ "slug": "cma",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://www.clevelandart.org/art/collection/search",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "13.12px",
+     "weight": "400",
+     "lh": "19.68px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Skip to Main Content\nMain Menu\nVisit\nWha"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Roboto Serif\", serif",
+     "size": "62.32px",
+     "weight": "500",
+     "lh": "68.552px",
+     "ls": "-1.2464px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Search the Cleveland Museum of Art's col"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Roboto Serif\", serif",
+     "size": "44.28px",
+     "weight": "500",
+     "lh": "57.564px",
+     "ls": "-0.8856px",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Main Menu"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Roboto Serif\", serif",
+     "size": "19.68px",
+     "weight": "500",
+     "lh": "26.24px",
+     "ls": "-0.2788px",
+     "color": "rgb(71, 78, 245)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Plan Your Visit"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Roboto Serif\", serif",
+     "size": "27.88px",
+     "weight": "500",
+     "lh": "33.456px",
+     "ls": "-0.5576px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 183,
+     "text": "Support"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "\"Fold Grotesque\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Ubuntu, Can",
+     "size": "15.58px",
+     "weight": "500",
+     "lh": "28.044px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 385,
+     "text": "Hours"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "\"Roboto Serif\", serif",
+     "size": "19.68px",
+     "weight": "500",
+     "lh": "26.24px",
+     "ls": "-0.2788px",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 109,
+     "text": "Hide Filters",
+     "parentW": 143,
+     "chars": 12
+    },
+    "link": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "12.3px",
+     "weight": "400",
+     "lh": "18.45px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 80,
+     "text": "Home / Art"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "13.12px",
+     "weight": "400",
+     "lh": "19.68px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Skip to Main Content"
+    },
+    "button": {
+     "tag": "button",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "19.68px",
+     "weight": "500",
+     "lh": "26.24px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 77,
+     "text": "Visit"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 15833
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--csstools-color-scheme--dark": "initial"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.clevelandart.org/_next/static/css/11cb46001e857f1d.css"
+    ],
+    "elements": 4017,
+    "computedTransitions": {
+     "0.15s | cubic-bezier(0.4, 0, 0.2, 1)": 217,
+     "0.3s | ease": 4,
+     "0.1s | ease": 4
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js",
+     "https://connect.facebook.net/signals/config/373569636567180?v=2.9.445&r=stable&domain=www.clevelandart.org&hme=cbe7cb90d14413a5ea42d5ead2d4f",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.googletagmanager.com/gtag/js?id=G-9NYCJEYX0K&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-6SEJWH256T&cx=c&gtm=4e6c81",
+     "https://www.clevelandart.org/_next/static/chunks/polyfills-42372ed130431b0a.js",
+     "https://www.clevelandart.org/_next/static/chunks/6832.a1728f72b49c5682.js",
+     "https://www.clevelandart.org/_next/static/chunks/6110.ae00a419d03fb4b1.js",
+     "https://www.clevelandart.org/_next/static/chunks/webpack-b92f5b0c723ac715.js",
+     "https://www.clevelandart.org/_next/static/chunks/framework-b9fd9bcc3ecde907.js",
+     "https://www.clevelandart.org/_next/static/chunks/main-6346c59be90c3817.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/_app-eea5e7eef4c4fbe4.js",
+     "https://www.clevelandart.org/_next/static/chunks/3992-6a56964a0a5ea570.js",
+     "https://www.clevelandart.org/_next/static/chunks/2867-05fbb03ac3179292.js",
+     "https://www.clevelandart.org/_next/static/chunks/413-9fed4437785afb8e.js",
+     "https://www.clevelandart.org/_next/static/chunks/8992-80f0601cfe71a6d9.js",
+     "https://www.clevelandart.org/_next/static/chunks/8601-c2fe96f1b8e11086.js",
+     "https://www.clevelandart.org/_next/static/chunks/6894-29a4098722ddc1ba.js",
+     "https://www.clevelandart.org/_next/static/chunks/9682-e6f3ba49b68b5531.js",
+     "https://www.clevelandart.org/_next/static/chunks/3822-800972975c341900.js",
+     "https://www.clevelandart.org/_next/static/chunks/1516-623b434d9b5990a2.js",
+     "https://www.clevelandart.org/_next/static/chunks/1135-ef7e1c714718e3df.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/art/collection/search-c596709afa1a4599.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_buildManifest.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_ssgManifest.js",
+     "https://www.clevelandart.org/_vercel/insights/script.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-WNKFX72P"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Roboto Serif",
+     "Fold Grotesque"
+    ]
+   },
+   "inlineLen": 88,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     47.3
+    ],
+    [
+     "#f5f5f5",
+     13.6
+    ],
+    [
+     "#645d57",
+     5.8
+    ],
+    [
+     "#111110",
+     5.7
+    ],
+    [
+     "#aba7a3",
+     5.6
+    ],
+    [
+     "#767473",
+     5.5
+    ],
+    [
+     "#978b83",
+     4.7
+    ],
+    [
+     "#c1beba",
+     4.4
+    ],
+    [
+     "#292623",
+     4.4
+    ],
+    [
+     "#4c4a60",
+     2.9
+    ],
+    [
+     "#fafafa",
+     0.0
+    ],
+    [
+     "#f8f5f4",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "inner",
+   "url": "https://www.clevelandart.org/art/collection",
+   "status": 404,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-inner-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-inner-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "13.12px",
+     "weight": "400",
+     "lh": "19.68px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Skip to Main Content\nMain Menu\nVisit\nWha"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Roboto Serif\", serif",
+     "size": "62.32px",
+     "weight": "500",
+     "lh": "68.552px",
+     "ls": "-1.2464px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Search the Cleveland Museum of Art's col"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Roboto Serif\", serif",
+     "size": "44.28px",
+     "weight": "500",
+     "lh": "57.564px",
+     "ls": "-0.8856px",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Main Menu"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Roboto Serif\", serif",
+     "size": "19.68px",
+     "weight": "500",
+     "lh": "26.24px",
+     "ls": "-0.2788px",
+     "color": "rgb(71, 78, 245)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Plan Your Visit"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Roboto Serif\", serif",
+     "size": "27.88px",
+     "weight": "500",
+     "lh": "33.456px",
+     "ls": "-0.5576px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 183,
+     "text": "Support"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "\"Fold Grotesque\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Ubuntu, Can",
+     "size": "15.58px",
+     "weight": "500",
+     "lh": "28.044px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 385,
+     "text": "Hours"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "19.68px",
+     "weight": "400",
+     "lh": "39.36px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1194,
+     "text": "It appears you have reached a page that ",
+     "parentW": 1194,
+     "chars": 441
+    },
+    "link": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "19.68px",
+     "weight": "400",
+     "lh": "39.36px",
+     "ls": "1.312px",
+     "color": "rgb(71, 78, 245)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 116,
+     "text": "home page"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "13.12px",
+     "weight": "400",
+     "lh": "19.68px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Skip to Main Content"
+    },
+    "button": {
+     "tag": "button",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "19.68px",
+     "weight": "500",
+     "lh": "26.24px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 77,
+     "text": "Visit"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 1551
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {
+     "--csstools-color-scheme--dark": "initial"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.clevelandart.org/_next/static/css/11cb46001e857f1d.css"
+    ],
+    "elements": 462,
+    "computedTransitions": {
+     "0.15s | cubic-bezier(0.4, 0, 0.2, 1)": 7,
+     "0.1s | ease": 5,
+     "0.3s | ease": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js",
+     "https://connect.facebook.net/signals/config/373569636567180?v=2.9.445&r=stable&domain=www.clevelandart.org&hme=cbe7cb90d14413a5ea42d5ead2d4f",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.googletagmanager.com/gtag/js?id=G-9NYCJEYX0K&cx=c&gtm=4e6c81",
+     "https://www.googletagmanager.com/gtag/js?id=G-6SEJWH256T&cx=c&gtm=4e6c81",
+     "https://www.clevelandart.org/_next/static/chunks/polyfills-42372ed130431b0a.js",
+     "https://www.clevelandart.org/_next/static/chunks/webpack-b92f5b0c723ac715.js",
+     "https://www.clevelandart.org/_next/static/chunks/framework-b9fd9bcc3ecde907.js",
+     "https://www.clevelandart.org/_next/static/chunks/main-6346c59be90c3817.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/_app-eea5e7eef4c4fbe4.js",
+     "https://www.clevelandart.org/_next/static/chunks/2867-05fbb03ac3179292.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/404-0ceb856d1e358716.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_buildManifest.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_ssgManifest.js",
+     "https://www.clevelandart.org/_vercel/insights/script.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-WNKFX72P"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Roboto Serif",
+     "Fold Grotesque"
+    ]
+   },
+   "inlineLen": 88,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     51.0
+    ],
+    [
+     "#111111",
+     45.4
+    ],
+    [
+     "#c1c1c1",
+     0.5
+    ],
+    [
+     "#9d9d9e",
+     0.5
+    ],
+    [
+     "#585862",
+     0.5
+    ],
+    [
+     "#7c7c7e",
+     0.4
+    ],
+    [
+     "#3b3b3b",
+     0.4
+    ],
+    [
+     "#eaebec",
+     0.3
+    ],
+    [
+     "#d9d9da",
+     0.3
+    ],
+    [
+     "#1c1c1c",
+     0.3
+    ],
+    [
+     "#f9f9f9",
+     0.2
+    ],
+    [
+     "#101010",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://www.clevelandart.org/art/collection/search",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Displaying 300 highlights from CMA's col"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Roboto Serif\", serif",
+     "size": "36px",
+     "weight": "500",
+     "lh": "39.6px",
+     "ls": "-1.26px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Search the Cleveland Museum of Art's col"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Roboto Serif\", serif",
+     "size": "28px",
+     "weight": "500",
+     "lh": "30.8px",
+     "ls": "-0.56px",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Utility and Main Menu"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Roboto Serif\", serif",
+     "size": "20px",
+     "weight": "500",
+     "lh": "28px",
+     "ls": "-0.42px",
+     "color": "rgb(71, 78, 245)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Plan Your Visit"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Roboto Serif\", serif",
+     "size": "21px",
+     "weight": "500",
+     "lh": "27.3px",
+     "ls": "-0.42px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 182,
+     "text": "Support"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "\"Fold Grotesque\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Ubuntu, Can",
+     "size": "13px",
+     "weight": "500",
+     "lh": "20.8px",
+     "ls": "-0.13px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "Hours"
+    },
+    "longestP": null,
+    "link": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "11px",
+     "weight": "400",
+     "lh": "17.6px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 71,
+     "text": "Home / Art"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Skip to Main Content"
+    },
+    "button": {
+     "tag": "button",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "11px",
+     "weight": "500",
+     "lh": "14.192px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgb(255, 255, 255)",
+     "w": 48,
+     "text": "Log In"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 24571
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--csstools-color-scheme--dark": "initial"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.clevelandart.org/_next/static/css/11cb46001e857f1d.css"
+    ],
+    "elements": 3881,
+    "computedTransitions": {
+     "0.15s | cubic-bezier(0.4, 0, 0.2, 1)": 207,
+     "0.3s | ease": 4,
+     "0.1s | ease": 4
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js",
+     "https://connect.facebook.net/signals/config/373569636567180?v=2.9.445&r=stable&domain=www.clevelandart.org&hme=cbe7cb90d14413a5ea42d5ead2d4f",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.googletagmanager.com/gtag/js?id=G-9NYCJEYX0K&cx=c&gtm=4e6c90h2",
+     "https://www.googletagmanager.com/gtag/js?id=G-6SEJWH256T&cx=c&gtm=4e6c90h2",
+     "https://www.clevelandart.org/_next/static/chunks/polyfills-42372ed130431b0a.js",
+     "https://www.clevelandart.org/_next/static/chunks/6832.a1728f72b49c5682.js",
+     "https://www.clevelandart.org/_next/static/chunks/6110.ae00a419d03fb4b1.js",
+     "https://www.clevelandart.org/_next/static/chunks/webpack-b92f5b0c723ac715.js",
+     "https://www.clevelandart.org/_next/static/chunks/framework-b9fd9bcc3ecde907.js",
+     "https://www.clevelandart.org/_next/static/chunks/main-6346c59be90c3817.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/_app-eea5e7eef4c4fbe4.js",
+     "https://www.clevelandart.org/_next/static/chunks/3992-6a56964a0a5ea570.js",
+     "https://www.clevelandart.org/_next/static/chunks/2867-05fbb03ac3179292.js",
+     "https://www.clevelandart.org/_next/static/chunks/413-9fed4437785afb8e.js",
+     "https://www.clevelandart.org/_next/static/chunks/8992-80f0601cfe71a6d9.js",
+     "https://www.clevelandart.org/_next/static/chunks/8601-c2fe96f1b8e11086.js",
+     "https://www.clevelandart.org/_next/static/chunks/6894-29a4098722ddc1ba.js",
+     "https://www.clevelandart.org/_next/static/chunks/9682-e6f3ba49b68b5531.js",
+     "https://www.clevelandart.org/_next/static/chunks/3822-800972975c341900.js",
+     "https://www.clevelandart.org/_next/static/chunks/1516-623b434d9b5990a2.js",
+     "https://www.clevelandart.org/_next/static/chunks/1135-ef7e1c714718e3df.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/art/collection/search-c596709afa1a4599.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_buildManifest.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_ssgManifest.js",
+     "https://www.clevelandart.org/_vercel/insights/script.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-WNKFX72P"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Roboto Serif",
+     "Fold Grotesque"
+    ]
+   },
+   "inlineLen": 88,
+   "palette12": [
+    [
+     "#ffffff",
+     59.3
+    ],
+    [
+     "#aca9aa",
+     5.3
+    ],
+    [
+     "#1c1b1a",
+     5.3
+    ],
+    [
+     "#bcb9ba",
+     4.9
+    ],
+    [
+     "#514d4a",
+     4.6
+    ],
+    [
+     "#605e5d",
+     4.5
+    ],
+    [
+     "#c7c5c4",
+     4.3
+    ],
+    [
+     "#959292",
+     4.1
+    ],
+    [
+     "#6f6f6e",
+     3.3
+    ],
+    [
+     "#7f7b79",
+     2.8
+    ],
+    [
+     "#dedddc",
+     1.0
+    ],
+    [
+     "#414170",
+     0.7
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "inner",
+   "url": "https://www.clevelandart.org/art/collection",
+   "status": 404,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-inner-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/cma-inner-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "Skip to Main Content\nUtility and Main Me"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "\"Roboto Serif\", serif",
+     "size": "36px",
+     "weight": "500",
+     "lh": "39.6px",
+     "ls": "-1.26px",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Search the Cleveland Museum of Art's col"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "\"Roboto Serif\", serif",
+     "size": "28px",
+     "weight": "500",
+     "lh": "30.8px",
+     "ls": "-0.56px",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Utility and Main Menu"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "\"Roboto Serif\", serif",
+     "size": "20px",
+     "weight": "500",
+     "lh": "28px",
+     "ls": "-0.42px",
+     "color": "rgb(71, 78, 245)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Plan Your Visit"
+    },
+    "h4": {
+     "tag": "h4",
+     "font": "\"Roboto Serif\", serif",
+     "size": "21px",
+     "weight": "500",
+     "lh": "27.3px",
+     "ls": "-0.42px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 182,
+     "text": "Support"
+    },
+    "h5": {
+     "tag": "h5",
+     "font": "\"Fold Grotesque\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Ubuntu, Can",
+     "size": "13px",
+     "weight": "500",
+     "lh": "20.8px",
+     "ls": "-0.13px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "Hours"
+    },
+    "longestP": {
+     "tag": "p",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "28.8px",
+     "ls": "-0.16px",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "It appears you have reached a page that ",
+     "parentW": 380,
+     "chars": 441
+    },
+    "link": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "28.8px",
+     "ls": "1.6px",
+     "color": "rgb(71, 78, 245)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 99,
+     "text": "home page"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Skip to Main Content"
+    },
+    "button": {
+     "tag": "button",
+     "font": "-apple-system, \"Fold Grotesque\", Sans",
+     "size": "11px",
+     "weight": "500",
+     "lh": "14.192px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "bg": "rgb(255, 255, 255)",
+     "w": 48,
+     "text": "Log In"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 2371
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {
+     "--csstools-color-scheme--dark": "initial"
+    },
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://www.clevelandart.org/_next/static/css/11cb46001e857f1d.css"
+    ],
+    "elements": 331,
+    "computedTransitions": {
+     "0.1s | ease": 5,
+     "0.3s | ease": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js",
+     "https://connect.facebook.net/signals/config/373569636567180?v=2.9.445&r=stable&domain=www.clevelandart.org&hme=cbe7cb90d14413a5ea42d5ead2d4f",
+     "https://connect.facebook.net/en_US/fbevents.js",
+     "https://www.googletagmanager.com/gtag/js?id=G-9NYCJEYX0K&cx=c&gtm=4e6c90h2",
+     "https://www.googletagmanager.com/gtag/js?id=G-6SEJWH256T&cx=c&gtm=4e6c90h2",
+     "https://www.clevelandart.org/_next/static/chunks/polyfills-42372ed130431b0a.js",
+     "https://www.clevelandart.org/_next/static/chunks/webpack-b92f5b0c723ac715.js",
+     "https://www.clevelandart.org/_next/static/chunks/framework-b9fd9bcc3ecde907.js",
+     "https://www.clevelandart.org/_next/static/chunks/main-6346c59be90c3817.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/_app-eea5e7eef4c4fbe4.js",
+     "https://www.clevelandart.org/_next/static/chunks/2867-05fbb03ac3179292.js",
+     "https://www.clevelandart.org/_next/static/chunks/pages/404-0ceb856d1e358716.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_buildManifest.js",
+     "https://www.clevelandart.org/_next/static/YUOSUevZAjxUuo2nCHfrp/_ssgManifest.js",
+     "https://www.clevelandart.org/_vercel/insights/script.js",
+     "https://www.googletagmanager.com/gtm.js?id=GTM-WNKFX72P"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Roboto Serif",
+     "Fold Grotesque"
+    ]
+   },
+   "inlineLen": 88,
+   "palette12": [
+    [
+     "#ffffff",
+     58.4
+    ],
+    [
+     "#111111",
+     34.3
+    ],
+    [
+     "#c4c4c4",
+     1.0
+    ],
+    [
+     "#5c5c60",
+     0.9
+    ],
+    [
+     "#9f9fa1",
+     0.8
+    ],
+    [
+     "#404047",
+     0.8
+    ],
+    [
+     "#1f1f1f",
+     0.8
+    ],
+    [
+     "#efeff0",
+     0.7
+    ],
+    [
+     "#dfdfe1",
+     0.7
+    ],
+    [
+     "#858587",
+     0.7
+    ],
+    [
+     "#737376",
+     0.6
+    ],
+    [
+     "#fafafb",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 213568,
+  "cubicBezier": [
+   [
+    "cubic-bezier(.4,0,.2,1)",
+    9
+   ],
+   [
+    "cubic-bezier(0,0,.2,1)",
+    2
+   ]
+  ],
+  "linearFn": 0,
+  "transitionDur": [
+   [
+    ".15s",
+    8
+   ],
+   [
+    "0s",
+    4
+   ],
+   [
+    ".3s",
+    2
+   ],
+   [
+    ".7s",
+    2
+   ],
+   [
+    ".1s",
+    2
+   ],
+   [
+    ".2s",
+    1
+   ],
+   [
+    ".6s",
+    1
+   ],
+   [
+    ".01ms",
+    1
+   ],
+   [
+    ".5s",
+    1
+   ]
+  ],
+  "animationDur": [
+   [
+    ".1s",
+    4
+   ],
+   [
+    ".2s",
+    2
+   ],
+   [
+    "1.4s",
+    2
+   ],
+   [
+    "1s",
+    1
+   ],
+   [
+    ".01ms",
+    1
+   ]
+  ],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 3,
+  "clampFont": [],
+  "maxWidths": [
+   [
+    "1024px",
+    5
+   ],
+   [
+    "120em",
+    3
+   ],
+   [
+    "64rem",
+    3
+   ],
+   [
+    "42rem",
+    2
+   ],
+   [
+    "120rem",
+    2
+   ],
+   [
+    "1760px",
+    2
+   ],
+   [
+    "1716px",
+    2
+   ],
+   [
+    "110rem",
+    1
+   ],
+   [
+    "1600px",
+    1
+   ],
+   [
+    "1700px",
+    1
+   ],
+   [
+    "1rem",
+    1
+   ],
+   [
+    "200px",
+    1
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://www.clevelandart.org/_next/static/css/11cb46001e857f1d.css",
+  "inline:home:desk",
+  "inline:inner:desk",
+  "inline:home:phone",
+  "inline:inner:phone"
+ ]
+}

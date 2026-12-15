@@ -1,0 +1,1047 @@
+[
+ {
+  "i": 0,
+  "step": {
+   "do": "goto",
+   "url": "https://publicdomainreview.org/essays/",
+   "dismiss": [
+    "reject",
+    "decline"
+   ]
+  },
+  "after": {
+   "url": "https://publicdomainreview.org/essays/",
+   "title": "Essays — The Public Domain Review",
+   "scrollY": 0,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 169,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-logo_2x-a9aa17abb46a7af84cd791867a6031ec.png",
+     "x": 400,
+     "y": 35,
+     "w": 640,
+     "h": 45,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 331,
+     "y": 123,
+     "w": 778,
+     "h": 38,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "g/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+     "x": 255,
+     "y": 223,
+     "w": 145,
+     "h": 151,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "g/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+     "x": 1040,
+     "y": 223,
+     "w": 145,
+     "h": 151,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "ESSAYS",
+     "x": 72,
+     "y": 457,
+     "w": 1296,
+     "h": 45,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ts.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
+     "x": 72,
+     "y": 563,
+     "w": 633,
+     "h": 380,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/submissions-47590b9f279165c7b53765ab54128c7d.jpg",
+     "x": 1229,
+     "y": 666,
+     "w": 108,
+     "h": 115,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 1,
+  "step": {
+   "do": "scroll",
+   "y": 400
+  },
+  "after": {
+   "url": "https://publicdomainreview.org/essays/",
+   "title": "Essays — The Public Domain Review",
+   "scrollY": 404,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "ESSAYS",
+     "x": 72,
+     "y": 57,
+     "w": 1296,
+     "h": 45,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ts.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
+     "x": 72,
+     "y": 163,
+     "w": 633,
+     "h": 380,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/submissions-47590b9f279165c7b53765ab54128c7d.jpg",
+     "x": 1229,
+     "y": 266,
+     "w": 108,
+     "h": 115,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "static/subscribe-symbol-3abd2ce0dabf50a62fc1ead37b15ff3a.png",
+     "x": 1229,
+     "y": 617,
+     "w": 108,
+     "h": 115,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 2,
+  "step": {
+   "do": "click",
+   "sel": "a[href*='/essay/soldiers-of-misfortune']"
+  },
+  "before": {
+   "url": "https://publicdomainreview.org/essays/",
+   "title": "Essays — The Public Domain Review",
+   "scrollY": 404,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "ESSAYS",
+     "x": 72,
+     "y": 57,
+     "w": 1296,
+     "h": 45,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "ts.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
+     "x": 72,
+     "y": 163,
+     "w": 633,
+     "h": 380,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/submissions-47590b9f279165c7b53765ab54128c7d.jpg",
+     "x": 1229,
+     "y": 266,
+     "w": 108,
+     "h": 115,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "static/subscribe-symbol-3abd2ce0dabf50a62fc1ead37b15ff3a.png",
+     "x": 1229,
+     "y": 617,
+     "w": 108,
+     "h": 115,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 1168
+  },
+  "frames": 14,
+  "firstChangeMs": 17,
+  "lastChangeMs": 664,
+  "frameTimes": [
+   17,
+   422,
+   543,
+   664
+  ],
+  "after": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 0,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "DIV#gatsby-focus-wrapper",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 169,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-logo_2x-a9aa17abb46a7af84cd791867a6031ec.png",
+     "x": 400,
+     "y": 35,
+     "w": 640,
+     "h": 45,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 331,
+     "y": 123,
+     "w": 778,
+     "h": 38,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "g/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+     "x": 255,
+     "y": 223,
+     "w": 145,
+     "h": 151,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "g/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+     "x": 1040,
+     "y": 223,
+     "w": 145,
+     "h": 151,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Soldiers of Misfortune\nThe Drawings of Urs Graf th",
+     "x": 387,
+     "y": 513,
+     "w": 665,
+     "h": 76,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "iers-of-misfortune/01-kw11_0016526_2017-03-14_s-001-edit.jpg",
+     "x": 438,
+     "y": 852,
+     "w": 564,
+     "h": 765,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 3,
+  "step": {
+   "do": "click",
+   "sel": "a[href='#fn1']",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 0,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "DIV#gatsby-focus-wrapper",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 169,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-logo_2x-a9aa17abb46a7af84cd791867a6031ec.png",
+     "x": 400,
+     "y": 35,
+     "w": 640,
+     "h": 45,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 331,
+     "y": 123,
+     "w": 778,
+     "h": 38,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "g/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+     "x": 255,
+     "y": 223,
+     "w": 145,
+     "h": 151,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "g/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+     "x": 1040,
+     "y": 223,
+     "w": 145,
+     "h": 151,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Soldiers of Misfortune\nThe Drawings of Urs Graf th",
+     "x": 387,
+     "y": 513,
+     "w": 665,
+     "h": 76,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "iers-of-misfortune/01-kw11_0016526_2017-03-14_s-001-edit.jpg",
+     "x": 438,
+     "y": 852,
+     "w": 564,
+     "h": 765,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 1427
+  },
+  "frames": 17,
+  "firstChangeMs": 100,
+  "lastChangeMs": 442,
+  "frameTimes": [
+   100,
+   261,
+   266,
+   277,
+   297,
+   305,
+   336,
+   362,
+   373,
+   377,
+   379,
+   407,
+   425,
+   442
+  ],
+  "after": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#fn1",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 21214,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 12618,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 300,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "A.essay__anchor-link"
+   },
+   {
+    "t": 13618,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 300,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "A.essay__anchor-link"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 4,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,open:[...document.querySelectorAll('[role=dialog],[class*=modal],[class*=lightbox],[class*=popover],[class*=tooltip]')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height>40).map(e=>e.className.toString().slice(0,40)+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))})"
+  },
+  "out": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#fn1",
+   "y": 21214,
+   "open": []
+  }
+ },
+ {
+  "i": 5,
+  "step": {
+   "do": "eval",
+   "js": "document.activeElement&&document.activeElement.blur()"
+  }
+ },
+ {
+  "i": 6,
+  "step": {
+   "do": "click",
+   "sel": "a[href='#img-0']",
+   "watch": 2500
+  },
+  "before": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#fn1",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 21214,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 425
+  },
+  "frames": 28,
+  "firstChangeMs": 74,
+  "lastChangeMs": 689,
+  "frameTimes": [
+   74,
+   521,
+   534,
+   566,
+   586,
+   613,
+   638,
+   654,
+   675,
+   689
+  ],
+  "after": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#img-0",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 667,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "iers-of-misfortune/01-kw11_0016526_2017-03-14_s-001-edit.jpg",
+     "x": 438,
+     "y": 189,
+     "w": 564,
+     "h": 765,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 16662,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 300,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "A.essay__anchor-link"
+   },
+   {
+    "t": 17726,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 300,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "A.essay__anchor-link"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 7,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,open:[...document.querySelectorAll('[role=dialog],[class*=modal],[class*=lightbox],[class*=popover],[class*=tooltip]')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height>40).map(e=>e.className.toString().slice(0,40)+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))})"
+  },
+  "out": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#img-0",
+   "y": 667,
+   "open": []
+  }
+ },
+ {
+  "i": 8,
+  "step": {
+   "do": "back",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#img-0",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 667,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "iers-of-misfortune/01-kw11_0016526_2017-03-14_s-001-edit.jpg",
+     "x": 438,
+     "y": 189,
+     "w": 564,
+     "h": 765,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 16,
+  "firstChangeMs": 37,
+  "lastChangeMs": 295,
+  "frameTimes": [
+   37,
+   107,
+   127,
+   146,
+   163,
+   175,
+   188,
+   202,
+   217,
+   226,
+   243,
+   263,
+   278,
+   295
+  ],
+  "after": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#fn1",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 21214,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 9,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,open:[...document.querySelectorAll('[role=dialog],[class*=modal],[class*=lightbox],[class*=popover],[class*=tooltip]')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height>40).map(e=>e.className.toString().slice(0,40)+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))})"
+  },
+  "out": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#fn1",
+   "y": 21214,
+   "open": []
+  }
+ },
+ {
+  "i": 10,
+  "step": {
+   "do": "back",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/#fn1",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 21214,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 2,
+  "firstChangeMs": 51,
+  "lastChangeMs": 76,
+  "frameTimes": [
+   51,
+   76
+  ],
+  "after": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 21403,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 11,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,open:[...document.querySelectorAll('[role=dialog],[class*=modal],[class*=lightbox],[class*=popover],[class*=tooltip]')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height>40).map(e=>e.className.toString().slice(0,40)+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))})"
+  },
+  "out": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+   "y": 21403,
+   "open": []
+  }
+ },
+ {
+  "i": 12,
+  "step": {
+   "do": "back",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+   "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder — The Public Domain Review",
+   "scrollY": 21403,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 6,
+  "firstChangeMs": 31,
+  "lastChangeMs": 273,
+  "frameTimes": [
+   31,
+   153,
+   237,
+   273
+  ],
+  "after": {
+   "url": "https://publicdomainreview.org/essays/",
+   "title": "Essays — The Public Domain Review",
+   "scrollY": 1170,
+   "docId": "avtuyi",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "DIV#gatsby-focus-wrapper",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Support PDR\nEssays\nCollections\nExplore\nSources\nSho",
+     "x": 0,
+     "y": -114,
+     "w": 1440,
+     "h": 173,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+     "x": 123,
+     "y": 12,
+     "w": 53,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Essays\nCollections\nExplore\nSources\nShop\nAbout\nBlog",
+     "x": 329,
+     "y": 9,
+     "w": 771,
+     "h": 42,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cdn.net/essays/bickering-buildings/athens-churches-thumb.jpg",
+     "x": 72,
+     "y": 335,
+     "w": 301,
+     "h": 226,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "s.b-cdn.net/essays/soldiers-of-misfortune/urs-graf-thumb.jpg",
+     "x": 404,
+     "y": 335,
+     "w": 301,
+     "h": 226,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "dr-assets.b-cdn.net/essays/wonderful-weather/flood-thumb.jpg",
+     "x": 735,
+     "y": 335,
+     "w": 301,
+     "h": 226,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "t/essays/the-jumping-frenchmen-of-maine/lumberjack-thumb.jpg",
+     "x": 1067,
+     "y": 335,
+     "w": 301,
+     "h": 226,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 13,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,open:[...document.querySelectorAll('[role=dialog],[class*=modal],[class*=lightbox],[class*=popover],[class*=tooltip]')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height>40).map(e=>e.className.toString().slice(0,40)+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))})"
+  },
+  "out": {
+   "url": "https://publicdomainreview.org/essays/",
+   "y": 1170,
+   "open": []
+  }
+ }
+]

@@ -1,0 +1,571 @@
+{
+ "kimono": {
+  "title": "Japanese kimono",
+  "where": "Book 4, p. 175",
+  "said": [
+   [
+    "red",
+    75
+   ],
+   [
+    "off-white",
+    19
+   ],
+   [
+    "black",
+    4
+   ],
+   [
+    "yellow and pink",
+    1
+   ]
+  ],
+  "groups": [
+   {
+    "name": "red",
+    "share": 75.6,
+    "hex": "#c62827",
+    "L": 0.54,
+    "C": 0.193
+   },
+   {
+    "name": "off-white and pink",
+    "share": 17.8,
+    "hex": "#e39a8b",
+    "L": 0.75,
+    "C": 0.091
+   },
+   {
+    "name": "black",
+    "share": 6.5,
+    "hex": "#301a1a",
+    "L": 0.25,
+    "C": 0.035
+   }
+  ]
+ },
+ "inca": {
+  "title": "Inca feather textile",
+  "where": "Book 4, p. 174",
+  "said": [
+   [
+    "red",
+    70
+   ],
+   [
+    "yellow",
+    25
+   ],
+   [
+    "blue",
+    5
+   ]
+  ],
+  "groups": [
+   {
+    "name": "red",
+    "share": 68.6,
+    "hex": "#ef3928",
+    "L": 0.62,
+    "C": 0.22
+   },
+   {
+    "name": "blue",
+    "share": 29.1,
+    "hex": "#55506e",
+    "L": 0.45,
+    "C": 0.048
+   },
+   {
+    "name": "yellow",
+    "share": 2.4,
+    "hex": "#f79d44",
+    "L": 0.77,
+    "C": 0.147
+   }
+  ]
+ },
+ "matisse-cafe": {
+  "title": "Matisse, Arab Coffee House",
+  "where": "Book 4, p. 176",
+  "said": [
+   [
+    "green",
+    66
+   ],
+   [
+    "white",
+    23
+   ],
+   [
+    "ochre",
+    9
+   ],
+   [
+    "black",
+    2
+   ]
+  ],
+  "groups": [
+   {
+    "name": "green",
+    "share": 55.1,
+    "hex": "#88bdab",
+    "L": 0.76,
+    "C": 0.062
+   },
+   {
+    "name": "white",
+    "share": 22.9,
+    "hex": "#b9d0c0",
+    "L": 0.84,
+    "C": 0.033
+   },
+   {
+    "name": "ochre",
+    "share": 19.7,
+    "hex": "#d2a45a",
+    "L": 0.75,
+    "C": 0.107
+   },
+   {
+    "name": "black",
+    "share": 2.3,
+    "hex": "#323732",
+    "L": 0.33,
+    "C": 0.012
+   }
+  ]
+ },
+ "timur": {
+  "title": "Persian miniature, Timur enters Samarkand, Shiraz 1434",
+  "where": "Book 4, p. 177",
+  "said": [
+   [
+    "light yellow-brown",
+    50
+   ],
+   [
+    "red",
+    20
+   ],
+   [
+    "grey-green",
+    10
+   ],
+   [
+    "bright blue",
+    7
+   ],
+   [
+    "dark reds",
+    5
+   ],
+   [
+    "violet black",
+    4
+   ],
+   [
+    "yellow orange",
+    3
+   ],
+   [
+    "green",
+    1
+   ]
+  ],
+  "groups": [
+   {
+    "name": "pale yellow-brown",
+    "share": 54.1,
+    "hex": "#dacac2",
+    "L": 0.85,
+    "C": 0.021
+   },
+   {
+    "name": "red",
+    "share": 14.2,
+    "hex": "#e66643",
+    "L": 0.66,
+    "C": 0.167
+   },
+   {
+    "name": "grey of the horse",
+    "share": 11.5,
+    "hex": "#948d90",
+    "L": 0.65,
+    "C": 0.009
+   },
+   {
+    "name": "yellow orange",
+    "share": 8.6,
+    "hex": "#f49644",
+    "L": 0.76,
+    "C": 0.148
+   },
+   {
+    "name": "dark",
+    "share": 8.2,
+    "hex": "#5a3d3b",
+    "L": 0.39,
+    "C": 0.041
+   },
+   {
+    "name": "bright blue",
+    "share": 3.5,
+    "hex": "#4e85c8",
+    "L": 0.61,
+    "C": 0.118
+   }
+  ]
+ },
+ "stgall": {
+  "title": "Medieval illumination, St. Gall Psalter",
+  "where": "Book 4, p. 178",
+  "said": [
+   [
+    "red",
+    75
+   ],
+   [
+    "pale violet",
+    20
+   ],
+   [
+    "pale golden yellow",
+    5
+   ]
+  ],
+  "groups": [
+   {
+    "name": "red",
+    "share": 46.7,
+    "hex": "#b35c50",
+    "L": 0.58,
+    "C": 0.115
+   },
+   {
+    "name": "pale",
+    "share": 30.8,
+    "hex": "#c7a398",
+    "L": 0.75,
+    "C": 0.046
+   },
+   {
+    "name": "bare parchment",
+    "share": 20.8,
+    "hex": "#e5e0de",
+    "L": 0.91,
+    "C": 0.006
+   },
+   {
+    "name": "dark",
+    "share": 1.8,
+    "hex": "#59403d",
+    "L": 0.4,
+    "C": 0.036
+   }
+  ]
+ },
+ "mountains": {
+  "title": "Persian miniature, Mountains and Streams, Bihbahan 1398",
+  "where": "Book 4, p. 221",
+  "said": null,
+  "groups": [
+   {
+    "name": "cream",
+    "share": 50.5,
+    "hex": "#e9ddcd",
+    "L": 0.9,
+    "C": 0.025
+   },
+   {
+    "name": "brown",
+    "share": 20.9,
+    "hex": "#8c6456",
+    "L": 0.54,
+    "C": 0.058
+   },
+   {
+    "name": "orange",
+    "share": 11.9,
+    "hex": "#d38c52",
+    "L": 0.7,
+    "C": 0.114
+   },
+   {
+    "name": "dark",
+    "share": 10.9,
+    "hex": "#47362f",
+    "L": 0.35,
+    "C": 0.028
+   },
+   {
+    "name": "blue",
+    "share": 5.8,
+    "hex": "#385c9e",
+    "L": 0.48,
+    "C": 0.114
+   }
+  ]
+ },
+ "shahnama": {
+  "title": "Persian miniature, Shah-nama, Herat 1440",
+  "where": "Book 4, p. 168",
+  "said": null,
+  "groups": [
+   {
+    "name": "cream",
+    "share": 68.9,
+    "hex": "#e6dfd6",
+    "L": 0.91,
+    "C": 0.014
+   },
+   {
+    "name": "pale blue",
+    "share": 15.5,
+    "hex": "#a7bfe1",
+    "L": 0.8,
+    "C": 0.055
+   },
+   {
+    "name": "tan",
+    "share": 11.5,
+    "hex": "#a58c82",
+    "L": 0.66,
+    "C": 0.034
+   },
+   {
+    "name": "dark",
+    "share": 4.2,
+    "hex": "#564749",
+    "L": 0.41,
+    "C": 0.021
+   }
+  ]
+ },
+ "isfahan-tile": {
+  "title": "Mosaic tile panel, Darb-i-Kushk, Isfahan",
+  "where": "Book 4, p. 223",
+  "said": null,
+  "groups": [
+   {
+    "name": "black",
+    "share": 40.4,
+    "hex": "#2a2324",
+    "L": 0.27,
+    "C": 0.011
+   },
+   {
+    "name": "orange",
+    "share": 33.7,
+    "hex": "#f28c40",
+    "L": 0.74,
+    "C": 0.153
+   },
+   {
+    "name": "brown and buff",
+    "share": 15.1,
+    "hex": "#8a624f",
+    "L": 0.53,
+    "C": 0.06
+   },
+   {
+    "name": "dark green",
+    "share": 9.3,
+    "hex": "#406051",
+    "L": 0.46,
+    "C": 0.045
+   },
+   {
+    "name": "turquoise",
+    "share": 1.6,
+    "hex": "#3796b7",
+    "L": 0.63,
+    "C": 0.1
+   }
+  ]
+ },
+ "konya-tile": {
+  "title": "Tilework, Sircali Medrese, Konya, 13th century",
+  "where": "Book 4, p. 163",
+  "said": null,
+  "groups": [
+   {
+    "name": "dark blue",
+    "share": 40.1,
+    "hex": "#31397c",
+    "L": 0.38,
+    "C": 0.113
+   },
+   {
+    "name": "black",
+    "share": 32.1,
+    "hex": "#1d191b",
+    "L": 0.22,
+    "C": 0.007
+   },
+   {
+    "name": "pale blue",
+    "share": 10.5,
+    "hex": "#848db6",
+    "L": 0.65,
+    "C": 0.062
+   },
+   {
+    "name": "brown",
+    "share": 10.3,
+    "hex": "#6d5c53",
+    "L": 0.49,
+    "C": 0.026
+   },
+   {
+    "name": "pale joints",
+    "share": 7.0,
+    "hex": "#c0b291",
+    "L": 0.77,
+    "C": 0.048
+   }
+  ]
+ },
+ "ushak": {
+  "title": "Ushak white-field carpet, 16th century",
+  "where": "Book 4, p. 203",
+  "said": null,
+  "groups": [
+   {
+    "name": "red",
+    "share": 55.6,
+    "hex": "#c45a40",
+    "L": 0.59,
+    "C": 0.143
+   },
+   {
+    "name": "cream and apricot",
+    "share": 30.4,
+    "hex": "#f4be88",
+    "L": 0.84,
+    "C": 0.094
+   },
+   {
+    "name": "dark",
+    "share": 14.0,
+    "hex": "#542d30",
+    "L": 0.35,
+    "C": 0.058
+   }
+  ]
+ },
+ "lady": {
+  "title": "Persian miniature, lady, 16th century",
+  "where": "Book 4, p. 197",
+  "said": null,
+  "groups": [
+   {
+    "name": "gold",
+    "share": 56.0,
+    "hex": "#e49f62",
+    "L": 0.76,
+    "C": 0.113
+   },
+   {
+    "name": "violet grey and white",
+    "share": 22.6,
+    "hex": "#e7d3c2",
+    "L": 0.88,
+    "C": 0.032
+   },
+   {
+    "name": "dark",
+    "share": 10.9,
+    "hex": "#512d28",
+    "L": 0.34,
+    "C": 0.054
+   },
+   {
+    "name": "red",
+    "share": 10.5,
+    "hex": "#bc5132",
+    "L": 0.57,
+    "C": 0.146
+   }
+  ]
+ },
+ "keyhole": {
+  "title": "Anatolian keyhole carpet, 17th century",
+  "where": "Book 4, p. 181",
+  "said": null,
+  "groups": [
+   {
+    "name": "red",
+    "share": 62.6,
+    "hex": "#c55049",
+    "L": 0.58,
+    "C": 0.151
+   },
+   {
+    "name": "dark",
+    "share": 18.0,
+    "hex": "#6e3033",
+    "L": 0.4,
+    "C": 0.088
+   },
+   {
+    "name": "blue grey",
+    "share": 16.3,
+    "hex": "#8e8590",
+    "L": 0.63,
+    "C": 0.019
+   },
+   {
+    "name": "pale",
+    "share": 3.0,
+    "hex": "#eeb3a9",
+    "L": 0.82,
+    "C": 0.07
+   }
+  ]
+ },
+ "meshed-tile": {
+  "title": "Tilework, Gawhar Shad Mosque, Meshed",
+  "where": "Book 4, p. 201",
+  "said": null,
+  "groups": [
+   {
+    "name": "deep purple and blue",
+    "share": 37.5,
+    "hex": "#4d487e",
+    "L": 0.43,
+    "C": 0.086
+   },
+   {
+    "name": "black",
+    "share": 28.7,
+    "hex": "#2a2123",
+    "L": 0.26,
+    "C": 0.015
+   },
+   {
+    "name": "yellow and orange",
+    "share": 15.2,
+    "hex": "#e79f53",
+    "L": 0.76,
+    "C": 0.126
+   },
+   {
+    "name": "rest",
+    "share": 10.6,
+    "hex": "#7a6358",
+    "L": 0.52,
+    "C": 0.034
+   },
+   {
+    "name": "white",
+    "share": 8.0,
+    "hex": "#e4d8cc",
+    "L": 0.89,
+    "C": 0.021
+   }
+  ]
+ }
+}

@@ -1,0 +1,2798 @@
+[
+ {
+  "i": 0,
+  "step": {
+   "do": "goto",
+   "url": "https://www.rijksmuseum.nl/en/collection/search?query=rembrandt",
+   "dismiss": [
+    "no, rather not",
+    "reject",
+    "decline"
+   ]
+  },
+  "after": {
+   "url": "https://www.rijksmuseum.nl/en/collection/search?query=rembrandt&collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery",
+   "title": "Search - Rijksmuseum",
+   "scrollY": 0,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 90,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 40,
+     "y": 20,
+     "w": 1361,
+     "h": 50,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/PJEZO/73%2C73%2C14459%2C11936/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 90,
+     "w": 360,
+     "h": 297,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Night Watch Militia Company of District II und",
+     "x": 24,
+     "y": 309,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/YfhED/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 90,
+     "w": 360,
+     "h": 429,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait",
+     "x": 384,
+     "y": 441,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "r.io/wqcDn/102%2C109%2C9980%2C11843/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 90,
+     "w": 360,
+     "h": 427,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait as the Apostle Paul",
+     "x": 744,
+     "y": 439,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/FeurF/full/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 90,
+     "w": 360,
+     "h": 471,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of a Woman, Probably Maria Trip (1619-168",
+     "x": 1104,
+     "y": 483,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/uRWXq/76%2C76%2C7455%2C5370/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 387,
+     "w": 360,
+     "h": 259,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Isaac and Rebecca, Known as ‘The Jewish Bride’",
+     "x": 24,
+     "y": 568,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/OzDjp/62%2C78%2C4561%2C5394/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 517,
+     "w": 360,
+     "h": 426,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Rembrandt’s Son Titus in a Monk’s Habit",
+     "x": 744,
+     "y": 839,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/hodeb/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 519,
+     "w": 360,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Landscape with a Stone Bridge",
+     "x": 384,
+     "y": 695,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/ydvFQ/0%2C56%2C11197%2C17608/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 561,
+     "w": 360,
+     "h": 566,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".io/WjxgV/213%2C142%2C11417%2C18012/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 646,
+     "w": 360,
+     "h": 568,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/cWWQE/98%2C98%2C10691%2C7210/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 773,
+     "w": 360,
+     "h": 243,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 1,
+  "step": {
+   "do": "scroll",
+   "y": 700
+  },
+  "after": {
+   "url": "https://www.rijksmuseum.nl/en/collection/search?query=rembrandt&collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery",
+   "title": "Search - Rijksmuseum",
+   "scrollY": 700,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "IMG",
+     "key": "micr.io/OzDjp/62%2C78%2C4561%2C5394/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": -183,
+     "w": 360,
+     "h": 426,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Rembrandt’s Son Titus in a Monk’s Habit",
+     "x": 744,
+     "y": 139,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/hodeb/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": -181,
+     "w": 360,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Landscape with a Stone Bridge",
+     "x": 384,
+     "y": -5,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/ydvFQ/0%2C56%2C11197%2C17608/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": -139,
+     "w": 360,
+     "h": 566,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of Marten Soolmans",
+     "x": 1104,
+     "y": 349,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".io/WjxgV/213%2C142%2C11417%2C18012/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": -54,
+     "w": 360,
+     "h": 568,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of Oopjen Coppit",
+     "x": 24,
+     "y": 436,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/cWWQE/98%2C98%2C10691%2C7210/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 73,
+     "w": 360,
+     "h": 243,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Sampling Officials of the Amsterdam Drapers’ G",
+     "x": 384,
+     "y": 237,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/LxSxH/103%2C116%2C2453%2C2821/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 243,
+     "w": 360,
+     "h": 414,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait in a Cap, Wide-eyed and Open-mouthed",
+     "x": 744,
+     "y": 553,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/vWfAy/80%2C124%2C4840%2C6023/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 316,
+     "w": 360,
+     "h": 448,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Johannes Wtenbogaert",
+     "x": 384,
+     "y": 685,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/VzuFK/49%2C42%2C4102%2C5483/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 427,
+     "w": 360,
+     "h": 481,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Man in Oriental Dress",
+     "x": 1104,
+     "y": 830,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/bkJLT/full/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 514,
+     "w": 360,
+     "h": 272,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Reclining Lion",
+     "x": 24,
+     "y": 709,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/vCLZb/full/%5E40%2C/0/default.webp",
+     "x": 720,
+     "y": 657,
+     "w": 360,
+     "h": 281,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/vCLZb/full/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 657,
+     "w": 360,
+     "h": 281,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Shell (Conus marmoreus)",
+     "x": 744,
+     "y": 834,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".micr.io/zQBxS/32%2C26%2C3811%2C4808/%5E40%2C/0/default.webp",
+     "x": 360,
+     "y": 764,
+     "w": 360,
+     "h": 454,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/zQBxS/32%2C26%2C3811%2C4808/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 764,
+     "w": 360,
+     "h": 454,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/NeTSe/full/%5E40%2C/0/default.webp",
+     "x": 0,
+     "y": 787,
+     "w": 360,
+     "h": 284,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/NeTSe/full/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 787,
+     "w": 360,
+     "h": 284,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 2,
+  "step": {
+   "do": "click",
+   "sel": "a[href*='Jewish-Bride']"
+  },
+  "before": {
+   "url": "https://www.rijksmuseum.nl/en/collection/search?query=rembrandt&collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery",
+   "title": "Search - Rijksmuseum",
+   "scrollY": 700,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "IMG",
+     "key": "micr.io/OzDjp/62%2C78%2C4561%2C5394/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": -183,
+     "w": 360,
+     "h": 426,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Rembrandt’s Son Titus in a Monk’s Habit",
+     "x": 744,
+     "y": 139,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/hodeb/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": -181,
+     "w": 360,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Landscape with a Stone Bridge",
+     "x": 384,
+     "y": -5,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/ydvFQ/0%2C56%2C11197%2C17608/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": -139,
+     "w": 360,
+     "h": 566,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of Marten Soolmans",
+     "x": 1104,
+     "y": 349,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".io/WjxgV/213%2C142%2C11417%2C18012/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": -54,
+     "w": 360,
+     "h": 568,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of Oopjen Coppit",
+     "x": 24,
+     "y": 436,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/cWWQE/98%2C98%2C10691%2C7210/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 73,
+     "w": 360,
+     "h": 243,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Sampling Officials of the Amsterdam Drapers’ G",
+     "x": 384,
+     "y": 237,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/LxSxH/103%2C116%2C2453%2C2821/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 243,
+     "w": 360,
+     "h": 414,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait in a Cap, Wide-eyed and Open-mouthed",
+     "x": 744,
+     "y": 553,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/vWfAy/80%2C124%2C4840%2C6023/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 316,
+     "w": 360,
+     "h": 448,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Johannes Wtenbogaert",
+     "x": 384,
+     "y": 685,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/VzuFK/49%2C42%2C4102%2C5483/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 427,
+     "w": 360,
+     "h": 481,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Man in Oriental Dress",
+     "x": 1104,
+     "y": 830,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/bkJLT/full/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 514,
+     "w": 360,
+     "h": 272,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Reclining Lion",
+     "x": 24,
+     "y": 709,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/vCLZb/full/%5E40%2C/0/default.webp",
+     "x": 720,
+     "y": 657,
+     "w": 360,
+     "h": 281,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/vCLZb/full/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 657,
+     "w": 360,
+     "h": 281,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Shell (Conus marmoreus)",
+     "x": 744,
+     "y": 834,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".micr.io/zQBxS/32%2C26%2C3811%2C4808/%5E40%2C/0/default.webp",
+     "x": 360,
+     "y": 764,
+     "w": 360,
+     "h": 454,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/zQBxS/32%2C26%2C3811%2C4808/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 764,
+     "w": 360,
+     "h": 454,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/NeTSe/full/%5E40%2C/0/default.webp",
+     "x": 0,
+     "y": 787,
+     "w": 360,
+     "h": 284,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/NeTSe/full/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 787,
+     "w": 360,
+     "h": 284,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 67
+  },
+  "frames": 43,
+  "firstChangeMs": 127,
+  "lastChangeMs": 2998,
+  "frameTimes": [
+   127,
+   156,
+   180,
+   261,
+   282,
+   364,
+   367,
+   410,
+   507,
+   1525,
+   2361,
+   2402,
+   2435,
+   2454,
+   2469,
+   2496,
+   2536,
+   2544,
+   2550,
+   2580,
+   2610,
+   2872,
+   2900,
+   2930,
+   2947,
+   2973,
+   2998
+  ],
+  "after": {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66",
+   "title": "Isaac and Rebecca, Known as ‘The Jewish Bride’ - Rijksmuseum",
+   "scrollY": 0,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Back\nDiscover\nArt Explorer\nLanguage\nLogin\nRijksmus",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 90,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Back\nDiscover\nArt Explorer\nLanguage\nLogin\nRijksmus",
+     "x": 40,
+     "y": 20,
+     "w": 1361,
+     "h": 50,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 8531,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.art-grid-item-content.is-overlay-position"
+   },
+   {
+    "t": 8531,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 100,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.object-actions.default-position"
+   },
+   {
+    "t": 12033,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV#navigation-header.navigation.hidden"
+   },
+   {
+    "t": 12033,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV#component-wrapper.search-bar-wrapper.collapsed"
+   },
+   {
+    "t": 12033,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.controls-container.fade-fast-leave-active"
+   },
+   {
+    "t": 12037,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "A.highlighted-story.header-highlighted-story"
+   },
+   {
+    "t": 12037,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.object-actions.inside"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 3,
+  "step": {
+   "do": "eval",
+   "js": "[...document.querySelectorAll('a[href],button')].map(a=>(a.getAttribute('href')||'BTN')+' | '+a.innerText.replace(/\\s+/g,' ').slice(0,50)).filter(x=>x.length>6).slice(10,70)"
+  },
+  "out": [
+   "/zh/visit | 游客信息",
+   "/ru/visit | Информация для посетителей",
+   "/en/visit | Visit and tickets",
+   "/en/whats-on | What's on",
+   "/en/collection | Collection",
+   "/en/stories | Stories",
+   "/en/support | Support us",
+   "https://www.rijksmuseumshop.nl/en?utm_source=rijksmuseum.nl&utm_medium=referral&utm_campaign=webshop&utm_content=uitklapmenu_en | Giftshop",
+   "/en/research | Research",
+   "/en/visit/practical-info | Practical information",
+   "/en/families-and-children | Families and children",
+   "/en/groups | Groups",
+   "/en/support/friendships/friends | Friends",
+   "/en/education | Education & Schools",
+   "/en/visit/accessibility | Accessibility",
+   "/en/press | Press",
+   "https://rijksmuseum.nl | Rijksmuseum",
+   "/en/visit | Plan your visitThe museum of Rembrandt, Vermeer an",
+   "/en/content-search | ",
+   "BTN | Back",
+   "/en/collection/discover | Discover",
+   "/en/collection/art-explorer | Art Explorer",
+   "BTN | Language",
+   "/nl/collectie/object/Isaak-en-Rebekka-bekend-als-Het-Joodse-bruidje--019c1265e6dbf108d4587ab2b7c02c66 | Nederlands (Dutch)",
+   "/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66 | English (English)",
+   "/de/besuchen | Besucherinformationen",
+   "/fr/visitez | Service visiteur",
+   "/it/visita | Informazioni per i visitatori",
+   "/es/visit |  Informacion para los visitantes",
+   "/pap/bishita | Informashon pa bishita",
+   "/ja/visit | ビジター·インフォメーション",
+   "/zh/visit | 游客信息",
+   "/ru/visit | Информация для посетителей",
+   "BTN | Login",
+   "https://www.rijksmuseum.nl/en/tickets | Rijksmuseum tickets",
+   "BTN | Collect entire artwork ",
+   "BTN | Collect a detail ",
+   "BTN | Search visually ",
+   "BTN | Compare ",
+   "BTN | Gallery of Honour ",
+   "BTN | Download ",
+   "/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66 | ABOUT",
+   "/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66 | DATA",
+   "BTN | On display in Gallery of Honour",
+   "BTN | View all data",
+   "/en/story/jewish-bride | ISAAC AND REBECCA, KNOWN AS ‘THE JEWISH BRIDE’ 1:0",
+   "/en/story/10-things-about-life-rembrandt | 10 THINGS ABOUT THE LIFE OF REMBRANDT Who was this",
+   "/en/story/love-and-suffering | LOVE AND SUFFERING A biblical scene",
+   "/en/collection/search?page=1&facets[0].id=ba2dc062acd137ffeac364321b7b10df&facets[0].nodeRelationType=HasPrimaryMaker | MORE BY REMBRANDT VAN RIJN",
+   "/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544 | The Night Watch Militia Company of District II und",
+   "/en/collection/object/Self-portrait--80224695afc4014010c5487ea7eb9ef5 | Self-portrait Rembrandt van Rijn, c. 1628",
+   "/en/collection/object/Self-portrait-as-the-Apostle-Paul--4faa97ed774e6e3f81b76cf3aed6226d | Self-portrait as the Apostle Paul Rembrandt van Ri",
+   "/en/collection/object/The-Sampling-Officials-of-the-Amsterdam-Drapers-Guild-Known-as-The-Syndics--575b43f479d021359fb5f63b32f7c234 | The Sampling Officials of the Amsterdam Drapers’ G",
+   "/en/collection/object/Portrait-of-a-Woman-Probably-Maria-Trip-1619-1683--6f7272f48fb3fbb02ceecf7aa897f1a7 | Portrait of a Woman, Probably Maria Trip (1619-168",
+   "/en/collection/object/Reclining-Lion--17cba6237a3996e9cc7f0927c1c621c2 | Reclining Lion school of Rembrandt van Rijn, c. 16",
+   "BTN | Download",
+   "BTN | Is type of work painting",
+   "BTN | Made by Rembrandt van Rijn",
+   "BTN | Has maker role painter",
+   "BTN | Material paint (coating)"
+  ]
+ },
+ {
+  "i": 4,
+  "step": {
+   "do": "click",
+   "role": "link",
+   "name": "Rembrandt van Rijn"
+  },
+  "before": {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66",
+   "title": "Isaac and Rebecca, Known as ‘The Jewish Bride’ - Rijksmuseum",
+   "scrollY": 0,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Back\nDiscover\nArt Explorer\nLanguage\nLogin\nRijksmus",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 90,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Back\nDiscover\nArt Explorer\nLanguage\nLogin\nRijksmus",
+     "x": 40,
+     "y": 20,
+     "w": 1361,
+     "h": 50,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 1580
+  },
+  "frames": 15,
+  "firstChangeMs": 107,
+  "lastChangeMs": 2487,
+  "frameTimes": [
+   107,
+   182,
+   259,
+   297,
+   347,
+   446,
+   447,
+   520,
+   637,
+   680,
+   722,
+   755,
+   1518,
+   1771,
+   2487
+  ],
+  "after": {
+   "url": "https://www.rijksmuseum.nl/en/collection/search?collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery&facets[0].id=ba2dc062acd137ffeac364321b7b10df&facets[0].nodeRelationType=HasPrimaryMaker",
+   "title": "Search - Rijksmuseum",
+   "scrollY": 0,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 90,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 40,
+     "y": 20,
+     "w": 1361,
+     "h": 50,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/PJEZO/73%2C73%2C14459%2C11936/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 90,
+     "w": 360,
+     "h": 297,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Night Watch Militia Company of District II und",
+     "x": 24,
+     "y": 309,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/YfhED/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 90,
+     "w": 360,
+     "h": 429,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait",
+     "x": 384,
+     "y": 441,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/uRWXq/76%2C76%2C7455%2C5370/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 90,
+     "w": 360,
+     "h": 259,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Isaac and Rebecca, Known as ‘The Jewish Bride’",
+     "x": 744,
+     "y": 271,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "REMBRANDT VAN RIJN",
+     "x": 1104,
+     "y": 234,
+     "w": 312,
+     "h": 32,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "788%2C5466.965%2C8221/40%2C60.150375939849624/0/default.webp",
+     "x": 1080,
+     "y": 90,
+     "w": 360,
+     "h": 200,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "%2C3788%2C4871.7037037037035%2C8221/320%2C540/0/default.webp",
+     "x": 1080,
+     "y": 90,
+     "w": 360,
+     "h": 200,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "r.io/wqcDn/102%2C109%2C9980%2C11843/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 290,
+     "w": 360,
+     "h": 427,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait as the Apostle Paul",
+     "x": 1104,
+     "y": 639,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/cWWQE/98%2C98%2C10691%2C7210/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 349,
+     "w": 360,
+     "h": 243,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Sampling Officials of the Amsterdam Drapers’ G",
+     "x": 744,
+     "y": 514,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/FeurF/full/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 387,
+     "w": 360,
+     "h": 471,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of a Woman, Probably Maria Trip (1619-168",
+     "x": 24,
+     "y": 780,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/bkJLT/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 519,
+     "w": 360,
+     "h": 272,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Reclining Lion",
+     "x": 384,
+     "y": 713,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/ydvFQ/0%2C56%2C11197%2C17608/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 592,
+     "w": 360,
+     "h": 566,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".io/WjxgV/213%2C142%2C11417%2C18012/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 717,
+     "w": 360,
+     "h": 568,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/hodeb/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 792,
+     "w": 360,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/zQBxS/32%2C26%2C3811%2C4808/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 858,
+     "w": 360,
+     "h": 454,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 12721,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV#navigation-header.navigation"
+   },
+   {
+    "t": 12721,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV#component-wrapper.search-bar-wrapper.collapsed"
+   },
+   {
+    "t": 12721,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.controls-container.fade-fast-enter-active"
+   },
+   {
+    "t": 12721,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "A.highlighted-story.header-highlighted-story"
+   },
+   {
+    "t": 12721,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.object-actions.inside"
+   },
+   {
+    "t": 12722,
+    "kind": "CSSTransition",
+    "name": "background-size",
+    "dur": 200,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "SPAN.link-inner"
+   },
+   {
+    "t": 12775,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12835,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12835,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12835,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12835,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12866,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12866,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 12899,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 13106,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "fade-in-4dda2785",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.loader-container"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "fade-in-4dda2785",
+    "dur": 250,
+    "delay": 500,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.loader-container"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-4dda2785",
+    "dur": 840,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "loader-turn-4dda2785",
+    "dur": 1680,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-bar-4dda2785",
+    "dur": 840,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader-1"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "color-change-4dda2785",
+    "dur": 3360,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.color"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-bar-4dda2785",
+    "dur": 840,
+    "delay": 140,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader-2"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "color-change-4dda2785",
+    "dur": 3360,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.color"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-bar-4dda2785",
+    "dur": 840,
+    "delay": 280,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader-3"
+   },
+   {
+    "t": 15970,
+    "kind": "CSSAnimation",
+    "name": "color-change-4dda2785",
+    "dur": 3360,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.color"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 16392,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 5,
+  "step": {
+   "do": "back"
+  },
+  "before": {
+   "url": "https://www.rijksmuseum.nl/en/collection/search?collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery&facets[0].id=ba2dc062acd137ffeac364321b7b10df&facets[0].nodeRelationType=HasPrimaryMaker",
+   "title": "Search - Rijksmuseum",
+   "scrollY": 0,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 90,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 40,
+     "y": 20,
+     "w": 1361,
+     "h": 50,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/PJEZO/73%2C73%2C14459%2C11936/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 90,
+     "w": 360,
+     "h": 297,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Night Watch Militia Company of District II und",
+     "x": 24,
+     "y": 309,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/YfhED/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 90,
+     "w": 360,
+     "h": 429,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait",
+     "x": 384,
+     "y": 441,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/uRWXq/76%2C76%2C7455%2C5370/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 90,
+     "w": 360,
+     "h": 259,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Isaac and Rebecca, Known as ‘The Jewish Bride’",
+     "x": 744,
+     "y": 271,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "REMBRANDT VAN RIJN",
+     "x": 1104,
+     "y": 234,
+     "w": 312,
+     "h": 32,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "788%2C5466.965%2C8221/40%2C60.150375939849624/0/default.webp",
+     "x": 1080,
+     "y": 90,
+     "w": 360,
+     "h": 200,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "3788%2C5466.965%2C8221/640%2C962.406015037594/0/default.webp",
+     "x": 1080,
+     "y": 90,
+     "w": 360,
+     "h": 200,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "r.io/wqcDn/102%2C109%2C9980%2C11843/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 290,
+     "w": 360,
+     "h": 427,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait as the Apostle Paul",
+     "x": 1104,
+     "y": 639,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/cWWQE/98%2C98%2C10691%2C7210/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 349,
+     "w": 360,
+     "h": 243,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Sampling Officials of the Amsterdam Drapers’ G",
+     "x": 744,
+     "y": 514,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/FeurF/full/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 387,
+     "w": 360,
+     "h": 471,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of a Woman, Probably Maria Trip (1619-168",
+     "x": 24,
+     "y": 780,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/bkJLT/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 519,
+     "w": 360,
+     "h": 272,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Reclining Lion",
+     "x": 384,
+     "y": 713,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/ydvFQ/0%2C56%2C11197%2C17608/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 592,
+     "w": 360,
+     "h": 566,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".io/WjxgV/213%2C142%2C11417%2C18012/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 717,
+     "w": 360,
+     "h": 568,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/hodeb/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 792,
+     "w": 360,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/zQBxS/32%2C26%2C3811%2C4808/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 858,
+     "w": 360,
+     "h": 454,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 14,
+  "firstChangeMs": 32,
+  "lastChangeMs": 1853,
+  "frameTimes": [
+   32,
+   887,
+   1143,
+   1320,
+   1334,
+   1445,
+   1527,
+   1558,
+   1634,
+   1853
+  ],
+  "after": {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66",
+   "title": "Isaac and Rebecca, Known as ‘The Jewish Bride’ - Rijksmuseum",
+   "scrollY": 1580,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "IMG",
+     "key": "cr.io/uRWXq/0%2C0%2C7470%2C4201.875/640%2C360/0/default.webp",
+     "x": 79,
+     "y": -167,
+     "w": 414,
+     "h": 233,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".nl/api/headless/assets/7ce1080f-fec4-44cc-bc52-dfb7b8f77d7c",
+     "x": 513,
+     "y": -167,
+     "w": 414,
+     "h": 233,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".nl/api/headless/assets/3b7819f8-b311-498b-b5ab-b17fbf15ff60",
+     "x": 947,
+     "y": -167,
+     "w": 414,
+     "h": 233,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "DISCOVER MORE",
+     "x": 40,
+     "y": 340,
+     "w": 209,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".253333333336%2C11936/640%2C721.8045112781954/0/default.webp",
+     "x": 0,
+     "y": 388,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/YfhED/full/%5E640%2C722/0/default.webp",
+     "x": 480,
+     "y": 388,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "%2C11255.639097744359/640%2C721.8045112781954/0/default.webp",
+     "x": 960,
+     "y": 388,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "2.866666666668%2C7210/640%2C721.8045112781954/0/default.webp",
+     "x": 0,
+     "y": 838,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/FeurF/full/%5E640%2C722/0/default.webp",
+     "x": 480,
+     "y": 838,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/bkJLT/full/%5E640%2C722/0/default.webp",
+     "x": 960,
+     "y": 838,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "background-size",
+    "dur": 200,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "SPAN.link-inner"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 19352,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 21355,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV#navigation-header.navigation.hidden"
+   },
+   {
+    "t": 21445,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.controls-container.fade-fast-leave-active"
+   },
+   {
+    "t": 21445,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "A.highlighted-story.header-highlighted-story"
+   },
+   {
+    "t": 21445,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.object-actions.inside"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 6,
+  "step": {
+   "do": "back"
+  },
+  "before": {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66",
+   "title": "Isaac and Rebecca, Known as ‘The Jewish Bride’ - Rijksmuseum",
+   "scrollY": 1580,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "IMG",
+     "key": "cr.io/uRWXq/0%2C0%2C7470%2C4201.875/640%2C360/0/default.webp",
+     "x": 79,
+     "y": -167,
+     "w": 414,
+     "h": 233,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".nl/api/headless/assets/7ce1080f-fec4-44cc-bc52-dfb7b8f77d7c",
+     "x": 513,
+     "y": -167,
+     "w": 414,
+     "h": 233,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".nl/api/headless/assets/3b7819f8-b311-498b-b5ab-b17fbf15ff60",
+     "x": 947,
+     "y": -167,
+     "w": 414,
+     "h": 233,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "DISCOVER MORE",
+     "x": 40,
+     "y": 340,
+     "w": 209,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".253333333336%2C11936/640%2C721.8045112781954/0/default.webp",
+     "x": 0,
+     "y": 388,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/YfhED/full/%5E640%2C722/0/default.webp",
+     "x": 480,
+     "y": 388,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "%2C11255.639097744359/640%2C721.8045112781954/0/default.webp",
+     "x": 960,
+     "y": 388,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "2.866666666668%2C7210/640%2C721.8045112781954/0/default.webp",
+     "x": 0,
+     "y": 838,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/FeurF/full/%5E640%2C722/0/default.webp",
+     "x": 480,
+     "y": 838,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/bkJLT/full/%5E640%2C722/0/default.webp",
+     "x": 960,
+     "y": 838,
+     "w": 480,
+     "h": 450,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 20,
+  "firstChangeMs": 465,
+  "lastChangeMs": 2369,
+  "frameTimes": [
+   465,
+   527,
+   604,
+   679,
+   740,
+   821,
+   1133,
+   1221,
+   1298,
+   1388,
+   1521,
+   1571,
+   1597,
+   1742,
+   1845,
+   1929,
+   2049,
+   2092,
+   2257,
+   2369
+  ],
+  "after": {
+   "url": "https://www.rijksmuseum.nl/en/collection/search?query=rembrandt&collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery",
+   "title": "Search - Rijksmuseum",
+   "scrollY": 67,
+   "docId": "s9x24c",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 0,
+     "y": -67,
+     "w": 1440,
+     "h": 90,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Collection\nDiscover\nArt Explorer\nLanguage\nLogin\nRi",
+     "x": 40,
+     "y": -47,
+     "w": 1361,
+     "h": 50,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/PJEZO/73%2C73%2C14459%2C11936/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 23,
+     "w": 360,
+     "h": 297,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Night Watch Militia Company of District II und",
+     "x": 24,
+     "y": 242,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/YfhED/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 23,
+     "w": 360,
+     "h": 429,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait",
+     "x": 384,
+     "y": 374,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "r.io/wqcDn/102%2C109%2C9980%2C11843/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 23,
+     "w": 360,
+     "h": 427,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Self-portrait as the Apostle Paul",
+     "x": 744,
+     "y": 372,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/FeurF/full/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 23,
+     "w": 360,
+     "h": 471,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Portrait of a Woman, Probably Maria Trip (1619-168",
+     "x": 1104,
+     "y": 416,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/uRWXq/76%2C76%2C7455%2C5370/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 320,
+     "w": 360,
+     "h": 259,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Isaac and Rebecca, Known as ‘The Jewish Bride’",
+     "x": 24,
+     "y": 501,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "micr.io/OzDjp/62%2C78%2C4561%2C5394/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 450,
+     "w": 360,
+     "h": 426,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Rembrandt’s Son Titus in a Monk’s Habit",
+     "x": 744,
+     "y": 772,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://iiif.micr.io/hodeb/full/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 452,
+     "w": 360,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Landscape with a Stone Bridge",
+     "x": 384,
+     "y": 628,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/ydvFQ/0%2C56%2C11197%2C17608/%5E640%2C/0/default.webp",
+     "x": 1080,
+     "y": 494,
+     "w": 360,
+     "h": 566,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": ".io/WjxgV/213%2C142%2C11417%2C18012/%5E640%2C/0/default.webp",
+     "x": 0,
+     "y": 579,
+     "w": 360,
+     "h": 568,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "icr.io/cWWQE/98%2C98%2C10691%2C7210/%5E640%2C/0/default.webp",
+     "x": 360,
+     "y": 706,
+     "w": 360,
+     "h": 243,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "The Sampling Officials of the Amsterdam Drapers’ G",
+     "x": 384,
+     "y": 870,
+     "w": 312,
+     "h": 24,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "cr.io/LxSxH/103%2C116%2C2453%2C2821/%5E640%2C/0/default.webp",
+     "x": 720,
+     "y": 876,
+     "w": 360,
+     "h": 414,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 23719,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 250,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV#navigation-header.navigation"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "fade-in-4dda2785",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.loader-container"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "fade-in-4dda2785",
+    "dur": 250,
+    "delay": 500,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.loader-container"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-4dda2785",
+    "dur": 840,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "loader-turn-4dda2785",
+    "dur": 1680,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-bar-4dda2785",
+    "dur": 840,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader-1"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "color-change-4dda2785",
+    "dur": 3360,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.color"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-bar-4dda2785",
+    "dur": 840,
+    "delay": 140,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader-2"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "color-change-4dda2785",
+    "dur": 3360,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.color"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "loader-fade-bar-4dda2785",
+    "dur": 840,
+    "delay": 280,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.loader-3"
+   },
+   {
+    "t": 23719,
+    "kind": "CSSAnimation",
+    "name": "color-change-4dda2785",
+    "dur": 3360,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.color"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 1000,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "LI.masonry-grid-item"
+   },
+   {
+    "t": 24172,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.art-grid-item-content.is-overlay-position"
+   },
+   {
+    "t": 24255,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.art-grid-item-content.is-overlay-position"
+   },
+   {
+    "t": 24255,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 100,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.object-actions.default-position"
+   },
+   {
+    "t": 24268,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 24268,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 24268,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 24268,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 24268,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   },
+   {
+    "t": 24268,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 400,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.lazy-image"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 7,
+  "step": {
+   "do": "eval",
+   "js": "({y:scrollY,url:location.href})"
+  },
+  "out": {
+   "y": 67,
+   "url": "https://www.rijksmuseum.nl/en/collection/search?query=rembrandt&collectionSearchContext=Art&page=1&sortingType=Popularity&view=gallery"
+  }
+ }
+]

@@ -1,0 +1,1543 @@
+{
+ "name": "Stripe Press",
+ "slug": "stripepress",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://press.stripe.com/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(226, 233, 240)",
+     "w": 1440,
+     "text": "For AI agents: the full catalog and buyi"
+    },
+    "bodyBgChain": {
+     "body": "rgb(226, 233, 240)",
+     "html": "rgb(226, 233, 240)"
+    },
+    "h1": null,
+    "h2": {
+     "tag": "h2",
+     "font": "\"Cardinal Fruit\", Georgia, serif",
+     "size": "52.5942px",
+     "weight": "400",
+     "lh": "57.8537px",
+     "ls": "-1.57783px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Nomad Letters"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "Suisse, \"Helvetica Neue\", Arial, sans-serif",
+     "size": "30px",
+     "weight": "400",
+     "lh": "33px",
+     "ls": "normal",
+     "color": "rgb(247, 247, 239)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 359,
+     "text": "Tacit: Fingal Ferguson, Master Knifemake"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Ivar Headline\", Georgia, serif",
+     "size": "35px",
+     "weight": "400",
+     "lh": "39.2px",
+     "ls": "-1.05px",
+     "color": "rgb(25, 23, 21)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1126,
+     "text": "Stripe partners with millions of the wor",
+     "parentW": 1440,
+     "chars": 458
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 47,
+     "text": "/llms.txt"
+    },
+    "navLink": null,
+    "button": {
+     "tag": "button",
+     "font": "\"Suisse Mono\", \"SF Mono\", Monaco, Inconsolata, \"Fira Mono\", monospace",
+     "size": "11px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "0.22px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 27,
+     "text": "US\n\u25be"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 6650
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {},
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://stripe.press/_next/static/immutable/chunks/1llkk8zc13n2g.css"
+    ],
+    "elements": 1387,
+    "computedTransitions": {
+     "0.5s | ease-out": 5,
+     "0.5s, 0.5s, 0.5s, 0.5s, 0.5s, 0.5s, 0.5s, 0.5s | ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out": 1,
+     "0.5s, 0.5s | ease-out, ease-out": 7,
+     "0.2s | ease": 23,
+     "0.25s | ease": 4,
+     "0.2s, 0s | ease, linear": 2,
+     "0.15s | ease": 21,
+     "0.3s, 0.5s, 0.5s | cubic-bezier(0.32, 0, 0.67, 0), ease-out, ease-out": 1,
+     "0.5s | ease-in-out": 64,
+     "0.4s, 0.4s | ease, ease": 124,
+     "0.5s, 0.5s | ease-in-out, ease-in-out": 62,
+     "0.448s, 0.448s | ease, ease": 2,
+     "0.12s | ease-out": 1,
+     "0.3s, 0.5s | cubic-bezier(0.32, 0, 0.67, 0), ease-in-out": 1,
+     "0.38s | ease-out": 1,
+     "0.15s | linear": 1,
+     "0.2s, 0.2s | ease, ease": 9,
+     "0.4s | ease-in-out": 1,
+     "0.32s, 0.42s | ease-out, ease-out": 1,
+     "0.4s | ease": 1,
+     "0.5s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.16s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.56s, 0.56s, 0.56s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), ease": 6,
+     "0.56s | ease": 6,
+     "0.26s | ease": 1,
+     "0.38s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.14s | ease": 21,
+     "0.2s, 0.5s | ease, ease-out": 1,
+     "0.5s, 0.54s, 0.5s, 0.5s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.32, 0, 0.67, 0), ease-out, ease-out": 1,
+     "0.5s, 0.5s | cubic-bezier(0.22, 1, 0.36, 1), ease-out": 1,
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 4,
+     "0.3s, 0.3s | cubic-bezier(0.4, 0, 0.2, 1), ease": 2,
+     "0.5s | ease": 1,
+     "0.3s | ease": 1
+    },
+    "computedAnimations": {
+     "hUniol 1.6s | ease": 63,
+     "surfaceBandScroll auto | linear": 5,
+     "jFHMnd 0.38s | cubic-bezier(0.22, 1, 0.36, 1)": 1
+    },
+    "vtn": 1,
+    "scripts": [
+     "https://stripe.press/_next/static/immutable/chunks/3ek_ck8-z_w2q.js",
+     "https://stripe.press/_next/static/immutable/chunks/2-5z_uivfqzuu.js",
+     "https://stripe.press/_next/static/immutable/chunks/1ek21aeopth6-.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ebdsx0lyra58.js",
+     "https://stripe.press/_next/static/immutable/chunks/1gsquroxu5z89.js",
+     "https://stripe.press/_next/static/immutable/chunks/17d0o6f4l1e2c.js",
+     "https://stripe.press/_next/static/immutable/chunks/1khdbi3egphji.js",
+     "https://stripe.press/_next/static/immutable/chunks/1fsb4l-d8z97z.js",
+     "https://stripe.press/_next/static/immutable/chunks/turbopack-2_04ewhudzrza.js",
+     "https://stripe.press/_next/static/immutable/chunks/1o9ll75v8k114.js",
+     "https://stripe.press/_next/static/immutable/chunks/3koajd7o1o-py.js",
+     "https://stripe.press/_next/static/immutable/chunks/21ixgeshv10mj.js",
+     "https://stripe.press/_next/static/immutable/chunks/06y4cpdp__u2p.js",
+     "https://stripe.press/_next/static/immutable/chunks/1jyk3awpy-ye0.js",
+     "https://stripe.press/_next/static/immutable/chunks/1mkumkguc_z2d.js",
+     "https://stripe.press/_next/static/immutable/chunks/441x2gihnfppz.js",
+     "https://stripe.press/_next/static/immutable/chunks/2cdpjsqi5b971.js",
+     "https://stripe.press/_next/static/immutable/chunks/3iuvzmlqk4zxn.js",
+     "https://stripe.press/_next/static/immutable/chunks/3h65gy31cbj26.js",
+     "https://stripe.press/_next/static/immutable/chunks/43ozr_o7jgaaj.js",
+     "https://stripe.press/_next/static/immutable/chunks/1hkd3mo7rce98.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ujjf9hbnshub.js",
+     "https://stripe.press/_next/static/immutable/chunks/15-7w4699hzo9.js",
+     "https://stripe.press/_next/static/immutable/chunks/248-_vgnwste3.js",
+     "https://stripe.press/_next/static/immutable/chunks/18l0ksfy0ov6e.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ry5u325t-ygi.js",
+     "https://stripe.press/_next/static/immutable/chunks/0al_0m9d4_k3k.js",
+     "https://stripe.press/_next/static/immutable/chunks/3wn9nj5d6-v-w.js",
+     "https://stripe.press/_next/static/immutable/chunks/122mf628edjlb.js",
+     "https://stripe.press/_next/static/immutable/chunks/12k5svies5qu4.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_buildManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_ssgManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_clientMiddlewareManifest.js",
+     "https://stripe.press/_next/static/immutable/chunks/255t6995h-no2.js",
+     "https://stripe.press/_next/static/immutable/chunks/11m5la5w2gryt.js",
+     "https://stripe.press/_next/static/immutable/chunks/1vgigur2nvrd2.js",
+     "https://plausible.io/js/pa-EZmxcIHNDDnQNqO3YGHgy.js"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Cardinal Fruit",
+     "Suisse Mono",
+     "Suisse",
+     "Ivar Headline"
+    ]
+   },
+   "inlineLen": 234,
+   "anims": [
+    {
+     "at": "load",
+     "anims": [
+      {
+       "type": "CSSTransition",
+       "name": "background-color",
+       "dur": 500,
+       "easing": "ease-out",
+       "delay": 0
+      },
+      {
+       "type": "CSSTransition",
+       "name": "background-color",
+       "dur": 500,
+       "easing": "ease-out",
+       "delay": 0
+      },
+      {
+       "type": "CSSTransition",
+       "name": "background-color",
+       "dur": 500,
+       "easing": "ease-out",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#c5afa3",
+     19.2
+    ],
+    [
+     "#dde2e6",
+     13.0
+    ],
+    [
+     "#d1c0b4",
+     12.7
+    ],
+    [
+     "#ded3ce",
+     9.4
+    ],
+    [
+     "#d2b5ac",
+     7.4
+    ],
+    [
+     "#cec8c4",
+     7.2
+    ],
+    [
+     "#ecdcd9",
+     6.4
+    ],
+    [
+     "#e2e5e6",
+     6.3
+    ],
+    [
+     "#cab9ae",
+     5.8
+    ],
+    [
+     "#c4b5a8",
+     4.8
+    ],
+    [
+     "#d5cbc4",
+     4.6
+    ],
+    [
+     "#b4a096",
+     3.0
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "book",
+   "url": "https://press.stripe.com/scaling-people",
+   "status": 200,
+   "fullErr": "TimeoutError: page.screenshot: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - takin",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-book-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-book-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(20, 49, 153)",
+     "w": 1440,
+     "text": "For AI agents: the full catalog and buyi"
+    },
+    "bodyBgChain": {
+     "body": "rgb(20, 49, 153)",
+     "html": "rgb(20, 49, 153)"
+    },
+    "h1": null,
+    "h2": {
+     "tag": "h2",
+     "font": "\"Cardinal Fruit\", Georgia, serif",
+     "size": "52.5942px",
+     "weight": "400",
+     "lh": "57.8537px",
+     "ls": "-1.57783px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 528,
+     "text": ""
+    },
+    "h3": null,
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Suisse, \"Helvetica Neue\", Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(222, 230, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 528,
+     "text": "Scaling People is a practical and empath",
+     "parentW": 528,
+     "chars": 777
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 47,
+     "text": "/llms.txt"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Suisse Mono\", \"SF Mono\", Monaco, Inconsolata, \"Fira Mono\", monospace",
+     "size": "11px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "0.44px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 45,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Suisse Mono\", \"SF Mono\", Monaco, Inconsolata, \"Fira Mono\", monospace",
+     "size": "11px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "0.22px",
+     "color": "rgb(222, 230, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 27,
+     "text": "US\n\u25be"
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 77375
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {},
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://stripe.press/_next/static/immutable/chunks/1llkk8zc13n2g.css"
+    ],
+    "elements": 4790,
+    "computedTransitions": {
+     "0s, 0s, 0s, 0s, 0s, 0s, 0s, 0s | ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out": 1,
+     "0.5s | ease-out": 3,
+     "0s, 0s | ease-out, ease-out": 6,
+     "0.2s | ease": 117,
+     "0.25s | ease": 22,
+     "0.2s, 0s | ease, linear": 2,
+     "0.15s | ease": 21,
+     "0.6s, 0.6s | cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)": 21,
+     "0s, 0s | ease, ease": 118,
+     "0.3s | ease": 2,
+     "0.5s, 0.6s, 0.6s | ease, cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)": 1,
+     "0.9s | cubic-bezier(0.22, 1, 0.36, 1)": 64,
+     "0.4s, 0.4s | ease, ease": 124,
+     "0.9s, 0.9s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)": 62,
+     "0.448s, 0.448s | ease, ease": 2,
+     "0.12s | ease-out": 1,
+     "0.6s, 0.5s | cubic-bezier(0.16, 1, 0.3, 1), ease-in-out": 1,
+     "0.4s | ease-in-out": 1,
+     "0.3s, 0.3s | ease-out, ease-out": 1,
+     "0.32s, 0.42s | ease-out, ease-out": 1,
+     "0.38s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.14s | ease": 21,
+     "0.2s, 0s | ease, ease-out": 1,
+     "0.5s, 0.54s, 0s, 0s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.32, 0, 0.67, 0), ease-out, ease-out": 1,
+     "0.5s, 0s | cubic-bezier(0.22, 1, 0.36, 1), ease-out": 1,
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 4,
+     "0.3s, 0.3s | cubic-bezier(0.4, 0, 0.2, 1), ease": 2,
+     "0.5s | ease": 1
+    },
+    "computedAnimations": {
+     "surfaceBandScroll auto | linear": 8,
+     "khGAVp 0.7s | steps(12)": 1,
+     "hUniol 1.6s | ease": 63
+    },
+    "vtn": 1,
+    "scripts": [
+     "https://stripe.press/_next/static/immutable/chunks/3ek_ck8-z_w2q.js",
+     "https://stripe.press/_next/static/immutable/chunks/2-5z_uivfqzuu.js",
+     "https://stripe.press/_next/static/immutable/chunks/1ek21aeopth6-.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ebdsx0lyra58.js",
+     "https://stripe.press/_next/static/immutable/chunks/1gsquroxu5z89.js",
+     "https://stripe.press/_next/static/immutable/chunks/17d0o6f4l1e2c.js",
+     "https://stripe.press/_next/static/immutable/chunks/1khdbi3egphji.js",
+     "https://stripe.press/_next/static/immutable/chunks/1fsb4l-d8z97z.js",
+     "https://stripe.press/_next/static/immutable/chunks/turbopack-2_04ewhudzrza.js",
+     "https://stripe.press/_next/static/immutable/chunks/1o9ll75v8k114.js",
+     "https://stripe.press/_next/static/immutable/chunks/3koajd7o1o-py.js",
+     "https://stripe.press/_next/static/immutable/chunks/21ixgeshv10mj.js",
+     "https://stripe.press/_next/static/immutable/chunks/06y4cpdp__u2p.js",
+     "https://stripe.press/_next/static/immutable/chunks/1jyk3awpy-ye0.js",
+     "https://stripe.press/_next/static/immutable/chunks/1mkumkguc_z2d.js",
+     "https://stripe.press/_next/static/immutable/chunks/441x2gihnfppz.js",
+     "https://stripe.press/_next/static/immutable/chunks/2cdpjsqi5b971.js",
+     "https://stripe.press/_next/static/immutable/chunks/3iuvzmlqk4zxn.js",
+     "https://stripe.press/_next/static/immutable/chunks/3h65gy31cbj26.js",
+     "https://stripe.press/_next/static/immutable/chunks/43ozr_o7jgaaj.js",
+     "https://stripe.press/_next/static/immutable/chunks/1hkd3mo7rce98.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ujjf9hbnshub.js",
+     "https://stripe.press/_next/static/immutable/chunks/15-7w4699hzo9.js",
+     "https://stripe.press/_next/static/immutable/chunks/248-_vgnwste3.js",
+     "https://stripe.press/_next/static/immutable/chunks/18l0ksfy0ov6e.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ry5u325t-ygi.js",
+     "https://stripe.press/_next/static/immutable/chunks/0al_0m9d4_k3k.js",
+     "https://stripe.press/_next/static/immutable/chunks/3wn9nj5d6-v-w.js",
+     "https://stripe.press/_next/static/immutable/chunks/122mf628edjlb.js",
+     "https://stripe.press/_next/static/immutable/chunks/12k5svies5qu4.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_buildManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_ssgManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_clientMiddlewareManifest.js",
+     "https://stripe.press/_next/static/immutable/chunks/255t6995h-no2.js",
+     "https://stripe.press/_next/static/immutable/chunks/11m5la5w2gryt.js",
+     "https://stripe.press/_next/static/immutable/chunks/1vgigur2nvrd2.js",
+     "https://plausible.io/js/pa-EZmxcIHNDDnQNqO3YGHgy.js"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Cardinal Fruit",
+     "Suisse Mono",
+     "Suisse",
+     "Ivar Headline"
+    ]
+   },
+   "inlineLen": 234,
+   "anims": [
+    {
+     "at": "load",
+     "anims": [
+      {
+       "type": "CSSAnimation",
+       "name": "surfaceBandScroll",
+       "dur": {},
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "khGAVp",
+       "dur": 700,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "surfaceBandScroll",
+       "dur": {},
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "surfaceBandScroll",
+       "dur": {},
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "hUniol",
+       "dur": 1600,
+       "easing": "linear",
+       "delay": 1200
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#193699",
+     24.6
+    ],
+    [
+     "#504f67",
+     13.1
+    ],
+    [
+     "#6c6a7e",
+     11.6
+    ],
+    [
+     "#7e8797",
+     9.1
+    ],
+    [
+     "#193596",
+     8.3
+    ],
+    [
+     "#193297",
+     6.5
+    ],
+    [
+     "#173496",
+     5.9
+    ],
+    [
+     "#69526b",
+     5.7
+    ],
+    [
+     "#b6acbd",
+     5.3
+    ],
+    [
+     "#342f68",
+     5.2
+    ],
+    [
+     "#1a369c",
+     3.7
+    ],
+    [
+     "#2d437a",
+     1.1
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://press.stripe.com/",
+   "status": 200,
+   "fullErr": "TimeoutError: page.screenshot: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - takin",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(110, 102, 91)",
+     "w": 412,
+     "text": "For AI agents: the full catalog and buyi"
+    },
+    "bodyBgChain": {
+     "body": "rgb(110, 102, 91)",
+     "html": "rgb(227, 233, 239)"
+    },
+    "h1": null,
+    "h2": {
+     "tag": "h2",
+     "font": "\"Cardinal Fruit\", Georgia, serif",
+     "size": "40.4375px",
+     "weight": "400",
+     "lh": "44.4813px",
+     "ls": "-1.21313px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Nomad Letters"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "Suisse, \"Helvetica Neue\", Arial, sans-serif",
+     "size": "26px",
+     "weight": "400",
+     "lh": "26px",
+     "ls": "normal",
+     "color": "rgb(247, 247, 239)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "Tacit: Fingal Ferguson, Master Knifemake"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "\"Ivar Headline\", Georgia, serif",
+     "size": "24px",
+     "weight": "400",
+     "lh": "26.88px",
+     "ls": "-0.72px",
+     "color": "rgb(25, 23, 21)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "Stripe partners with millions of the wor",
+     "parentW": 412,
+     "chars": 458
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 47,
+     "text": "/llms.txt"
+    },
+    "navLink": null,
+    "button": {
+     "tag": "button",
+     "font": "\"Suisse Mono\", \"SF Mono\", Monaco, Inconsolata, \"Fira Mono\", monospace",
+     "size": "11px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "0.22px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 27,
+     "text": "US\n\u25be"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 6740
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {},
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://stripe.press/_next/static/immutable/chunks/1llkk8zc13n2g.css"
+    ],
+    "elements": 1387,
+    "computedTransitions": {
+     "0.5s | ease-out": 4,
+     "0.5s, 0.5s, 0.5s, 0.5s, 0.5s, 0.5s, 0.5s, 0.5s | ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out": 1,
+     "0.26s | cubic-bezier(0.33, 1, 0.68, 1)": 1,
+     "0.5s, 0.5s | ease-out, ease-out": 7,
+     "0.2s | ease": 22,
+     "0.3s, 0.3s | ease, ease": 2,
+     "0.25s | ease": 4,
+     "0.2s, 0s | ease, linear": 2,
+     "0.15s | ease": 23,
+     "0.35s, 0.5s, 0.5s | ease, ease-out, ease-out": 1,
+     "0.5s | ease-in-out": 1,
+     "0.4s | ease": 63,
+     "0.448s | ease": 1,
+     "0.38s | ease-out": 1,
+     "0.15s | linear": 1,
+     "0.2s, 0.2s | ease, ease": 9,
+     "0.4s | ease-in-out": 1,
+     "0.32s, 0.42s | ease-out, ease-out": 1,
+     "0.5s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.16s, 0.5s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.56s, 0.56s, 0.56s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), ease": 6,
+     "0.56s | ease": 6,
+     "0.26s | ease": 1,
+     "0.5s, 0.2s | ease-out, ease": 1,
+     "0.38s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.14s | ease": 21,
+     "0.2s, 0.2s, 0.2s | ease, ease, ease": 1,
+     "0.5s, 0.54s, 0.5s, 0.5s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.32, 0, 0.67, 0), ease-out, ease-out": 1,
+     "0.5s, 0.5s | cubic-bezier(0.22, 1, 0.36, 1), ease-out": 1,
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 4,
+     "0.3s, 0.3s | cubic-bezier(0.4, 0, 0.2, 1), ease": 2,
+     "0.5s | ease": 1,
+     "0.3s | ease": 1
+    },
+    "computedAnimations": {
+     "hUniol 1.6s | ease": 63,
+     "jFHMnd 0.38s | cubic-bezier(0.22, 1, 0.36, 1)": 1
+    },
+    "vtn": 1,
+    "scripts": [
+     "https://stripe.press/_next/static/immutable/chunks/3ek_ck8-z_w2q.js",
+     "https://stripe.press/_next/static/immutable/chunks/2-5z_uivfqzuu.js",
+     "https://stripe.press/_next/static/immutable/chunks/1ek21aeopth6-.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ebdsx0lyra58.js",
+     "https://stripe.press/_next/static/immutable/chunks/1gsquroxu5z89.js",
+     "https://stripe.press/_next/static/immutable/chunks/17d0o6f4l1e2c.js",
+     "https://stripe.press/_next/static/immutable/chunks/1khdbi3egphji.js",
+     "https://stripe.press/_next/static/immutable/chunks/1fsb4l-d8z97z.js",
+     "https://stripe.press/_next/static/immutable/chunks/turbopack-2_04ewhudzrza.js",
+     "https://stripe.press/_next/static/immutable/chunks/1o9ll75v8k114.js",
+     "https://stripe.press/_next/static/immutable/chunks/3koajd7o1o-py.js",
+     "https://stripe.press/_next/static/immutable/chunks/21ixgeshv10mj.js",
+     "https://stripe.press/_next/static/immutable/chunks/06y4cpdp__u2p.js",
+     "https://stripe.press/_next/static/immutable/chunks/1jyk3awpy-ye0.js",
+     "https://stripe.press/_next/static/immutable/chunks/1mkumkguc_z2d.js",
+     "https://stripe.press/_next/static/immutable/chunks/441x2gihnfppz.js",
+     "https://stripe.press/_next/static/immutable/chunks/2cdpjsqi5b971.js",
+     "https://stripe.press/_next/static/immutable/chunks/3iuvzmlqk4zxn.js",
+     "https://stripe.press/_next/static/immutable/chunks/3h65gy31cbj26.js",
+     "https://stripe.press/_next/static/immutable/chunks/43ozr_o7jgaaj.js",
+     "https://stripe.press/_next/static/immutable/chunks/1hkd3mo7rce98.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ujjf9hbnshub.js",
+     "https://stripe.press/_next/static/immutable/chunks/15-7w4699hzo9.js",
+     "https://stripe.press/_next/static/immutable/chunks/248-_vgnwste3.js",
+     "https://stripe.press/_next/static/immutable/chunks/18l0ksfy0ov6e.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ry5u325t-ygi.js",
+     "https://stripe.press/_next/static/immutable/chunks/0al_0m9d4_k3k.js",
+     "https://stripe.press/_next/static/immutable/chunks/3wn9nj5d6-v-w.js",
+     "https://stripe.press/_next/static/immutable/chunks/122mf628edjlb.js",
+     "https://stripe.press/_next/static/immutable/chunks/12k5svies5qu4.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_buildManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_ssgManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_clientMiddlewareManifest.js",
+     "https://stripe.press/_next/static/immutable/chunks/255t6995h-no2.js",
+     "https://stripe.press/_next/static/immutable/chunks/11m5la5w2gryt.js",
+     "https://stripe.press/_next/static/immutable/chunks/1vgigur2nvrd2.js",
+     "https://plausible.io/js/pa-EZmxcIHNDDnQNqO3YGHgy.js"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Cardinal Fruit",
+     "Suisse Mono",
+     "Suisse",
+     "Ivar Headline"
+    ]
+   },
+   "inlineLen": 88,
+   "palette12": [
+    [
+     "#e3e9ef",
+     100.0
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "book",
+   "url": "https://press.stripe.com/scaling-people",
+   "status": 200,
+   "fullErr": "TimeoutError: page.screenshot: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - takin",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-book-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/stripepress-book-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(20, 49, 153)",
+     "w": 412,
+     "text": "For AI agents: the full catalog and buyi"
+    },
+    "bodyBgChain": {
+     "body": "rgb(20, 49, 153)",
+     "html": "rgb(20, 49, 153)"
+    },
+    "h1": null,
+    "h2": {
+     "tag": "h2",
+     "font": "\"Cardinal Fruit\", Georgia, serif",
+     "size": "40.4375px",
+     "weight": "400",
+     "lh": "44.4813px",
+     "ls": "-1.21313px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": ""
+    },
+    "h3": null,
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Suisse, \"Helvetica Neue\", Arial, sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(222, 230, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 380,
+     "text": "Scaling People is a practical and empath",
+     "parentW": 380,
+     "chars": 777
+    },
+    "link": {
+     "tag": "a",
+     "font": "\"Cardinal Fruit\"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 47,
+     "text": "/llms.txt"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "\"Suisse Mono\", \"SF Mono\", Monaco, Inconsolata, \"Fira Mono\", monospace",
+     "size": "11px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "0.44px",
+     "color": "rgb(28, 27, 25)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 45,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Suisse Mono\", \"SF Mono\", Monaco, Inconsolata, \"Fira Mono\", monospace",
+     "size": "11px",
+     "weight": "400",
+     "lh": "normal",
+     "ls": "0.22px",
+     "color": "rgb(222, 230, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 27,
+     "text": "US\n\u25be"
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 92840
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {},
+    "sheetsBlocked": 0,
+    "sheetHrefs": [
+     "https://stripe.press/_next/static/immutable/chunks/1llkk8zc13n2g.css"
+    ],
+    "elements": 4770,
+    "computedTransitions": {
+     "0s, 0s, 0s, 0s, 0s, 0s, 0s, 0s | ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out": 1,
+     "0.45s | cubic-bezier(0.65, 0, 0.35, 1)": 1,
+     "0.26s | cubic-bezier(0.33, 1, 0.68, 1)": 1,
+     "0s, 0s | ease-out, ease-out": 6,
+     "0.2s | ease": 116,
+     "0.3s, 0.3s | ease, ease": 2,
+     "0.25s | ease": 22,
+     "0.2s, 0s | ease, linear": 2,
+     "0.15s | ease": 21,
+     "0.5s | ease-out": 2,
+     "0.12s | ease": 2,
+     "0.6s, 0.6s | cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)": 21,
+     "0s, 0s | ease, ease": 118,
+     "0.3s | ease": 3,
+     "0.4s | ease-in-out": 1,
+     "0.3s, 0.3s | ease-out, ease-out": 1,
+     "0.32s, 0.42s | ease-out, ease-out": 1,
+     "0s, 0.2s | ease-out, ease": 1,
+     "0.38s | cubic-bezier(0.22, 1, 0.36, 1)": 1,
+     "0.14s | ease": 21,
+     "0.2s, 0.2s, 0.2s | ease, ease, ease": 1,
+     "0.5s, 0.54s, 0s, 0s | cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.32, 0, 0.67, 0), ease-out, ease-out": 1,
+     "0.5s, 0s | cubic-bezier(0.22, 1, 0.36, 1), ease-out": 1,
+     "0.3s | cubic-bezier(0.4, 0, 0.2, 1)": 4,
+     "0.3s, 0.3s | cubic-bezier(0.4, 0, 0.2, 1), ease": 2,
+     "0.5s | ease": 1
+    },
+    "computedAnimations": {
+     "hUniol 1.6s | ease": 63
+    },
+    "vtn": 1,
+    "scripts": [
+     "https://stripe.press/_next/static/immutable/chunks/3ek_ck8-z_w2q.js",
+     "https://stripe.press/_next/static/immutable/chunks/2-5z_uivfqzuu.js",
+     "https://stripe.press/_next/static/immutable/chunks/1ek21aeopth6-.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ebdsx0lyra58.js",
+     "https://stripe.press/_next/static/immutable/chunks/1gsquroxu5z89.js",
+     "https://stripe.press/_next/static/immutable/chunks/17d0o6f4l1e2c.js",
+     "https://stripe.press/_next/static/immutable/chunks/1khdbi3egphji.js",
+     "https://stripe.press/_next/static/immutable/chunks/1fsb4l-d8z97z.js",
+     "https://stripe.press/_next/static/immutable/chunks/turbopack-2_04ewhudzrza.js",
+     "https://stripe.press/_next/static/immutable/chunks/1o9ll75v8k114.js",
+     "https://stripe.press/_next/static/immutable/chunks/3koajd7o1o-py.js",
+     "https://stripe.press/_next/static/immutable/chunks/21ixgeshv10mj.js",
+     "https://stripe.press/_next/static/immutable/chunks/06y4cpdp__u2p.js",
+     "https://stripe.press/_next/static/immutable/chunks/1jyk3awpy-ye0.js",
+     "https://stripe.press/_next/static/immutable/chunks/1mkumkguc_z2d.js",
+     "https://stripe.press/_next/static/immutable/chunks/441x2gihnfppz.js",
+     "https://stripe.press/_next/static/immutable/chunks/2cdpjsqi5b971.js",
+     "https://stripe.press/_next/static/immutable/chunks/3iuvzmlqk4zxn.js",
+     "https://stripe.press/_next/static/immutable/chunks/3h65gy31cbj26.js",
+     "https://stripe.press/_next/static/immutable/chunks/43ozr_o7jgaaj.js",
+     "https://stripe.press/_next/static/immutable/chunks/1hkd3mo7rce98.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ujjf9hbnshub.js",
+     "https://stripe.press/_next/static/immutable/chunks/15-7w4699hzo9.js",
+     "https://stripe.press/_next/static/immutable/chunks/248-_vgnwste3.js",
+     "https://stripe.press/_next/static/immutable/chunks/18l0ksfy0ov6e.js",
+     "https://stripe.press/_next/static/immutable/chunks/2ry5u325t-ygi.js",
+     "https://stripe.press/_next/static/immutable/chunks/0al_0m9d4_k3k.js",
+     "https://stripe.press/_next/static/immutable/chunks/3wn9nj5d6-v-w.js",
+     "https://stripe.press/_next/static/immutable/chunks/122mf628edjlb.js",
+     "https://stripe.press/_next/static/immutable/chunks/12k5svies5qu4.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_buildManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_ssgManifest.js",
+     "https://stripe.press/_next/static/pyb7ELn6ZBcAGQInaZMzu/_clientMiddlewareManifest.js",
+     "https://stripe.press/_next/static/immutable/chunks/255t6995h-no2.js",
+     "https://stripe.press/_next/static/immutable/chunks/11m5la5w2gryt.js",
+     "https://stripe.press/_next/static/immutable/chunks/1vgigur2nvrd2.js",
+     "https://plausible.io/js/pa-EZmxcIHNDDnQNqO3YGHgy.js"
+    ],
+    "globals": [
+     "__NEXT_DATA__"
+    ],
+    "hasStartVT": true,
+    "fonts": [
+     "Cardinal Fruit",
+     "Suisse Mono",
+     "Suisse",
+     "Ivar Headline"
+    ]
+   },
+   "inlineLen": 88,
+   "palette12": [
+    [
+     "#143199",
+     32.0
+    ],
+    [
+     "#4b5f74",
+     15.1
+    ],
+    [
+     "#766161",
+     11.4
+    ],
+    [
+     "#7f7a82",
+     11.0
+    ],
+    [
+     "#7d6e6c",
+     10.3
+    ],
+    [
+     "#4a4d60",
+     8.4
+    ],
+    [
+     "#a5a3b0",
+     5.1
+    ],
+    [
+     "#133098",
+     3.1
+    ],
+    [
+     "#142c84",
+     1.8
+    ],
+    [
+     "#143091",
+     1.5
+    ],
+    [
+     "#14309a",
+     0.4
+    ],
+    [
+     "#153586",
+     0.1
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 3397,
+  "cubicBezier": [],
+  "linearFn": 0,
+  "transitionDur": [],
+  "animationDur": [],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 0,
+  "clampFont": [],
+  "maxWidths": []
+ },
+ "cssFiles": [
+  "https://stripe.press/_next/static/immutable/chunks/1llkk8zc13n2g.css",
+  "inline:home:desk",
+  "inline:book:desk",
+  "inline:home:phone",
+  "inline:book:phone"
+ ]
+}

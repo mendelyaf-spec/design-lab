@@ -1,0 +1,1175 @@
+{
+ "name": "iA",
+ "slug": "ia",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://ia.net/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "22px",
+     "weight": "400",
+     "lh": "36.3px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgb(249, 249, 249)",
+     "w": 1440,
+     "text": "iA\nWriter\nPresenter\nNotebook\nHome - iA\ni"
+    },
+    "bodyBgChain": {
+     "body": "rgb(249, 249, 249)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "57px",
+     "weight": "700",
+     "lh": "59.85px",
+     "ls": "-0.855px",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Home - iA"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "22px",
+     "weight": "700",
+     "lh": "25.3px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Where should we ship your\u00a0Notebook?"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "28.5px",
+     "weight": "500",
+     "lh": "41.325px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 684,
+     "text": "The Original Focused Writing App"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "iASansNight, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif,",
+     "size": "16.5px",
+     "weight": "400",
+     "lh": "23.1px",
+     "ls": "normal",
+     "color": "color(display-p3 1 1 1)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 381,
+     "text": "After Red Dot Best of the Best and iF Go",
+     "parentW": 433,
+     "chars": 112
+    },
+    "link": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "20px",
+     "weight": "400",
+     "lh": "30px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "United States            Suggested\n     "
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "18.4333px",
+     "weight": "400",
+     "lh": "18.4333px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 18,
+     "text": "iA"
+    },
+    "button": {
+     "tag": "button",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "17.1px",
+     "weight": "400",
+     "lh": "24.795px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 28,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 8941
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {},
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://static.ia.net/css/085417852fce929bce9597244efcbb19/main.css",
+     "https://static.ia.net/css/bundles/d048f5d39933f090c7e058deb4adf407/home.css"
+    ],
+    "elements": 608,
+    "computedTransitions": {
+     "0.2s, 0s | ease, ease": 1,
+     "0.2s | ease": 146,
+     "0.2s, 0.2s | ease, ease": 13,
+     "0.2s, 0.2s, 0.2s | ease, ease, ease": 7
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://static.ia.net/js/09c473f95020cc465bd4baa6f285e73c/goatcounter.js",
+     "https://counter.ia.net/count.js",
+     "https://static.ia.net/js/8f3d557ec0da9bfd1240723b80528454/product-menu.js",
+     "https://static.ia.net/js/4eccd11538cb8d53894004feb329f4d6/language-hint.js",
+     "https://static.ia.net/js/367b5e61d37ba4b1321ed4ce9f3b25b2/notebook-shipping.js",
+     "https://static.ia.net/js/64044475c52f8167c00716b6d961ea69/newsletter.js",
+     "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "iASansDay",
+     "iASansNight"
+    ]
+   },
+   "inlineLen": 0,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    },
+    {
+     "at": "hover nav a, header a",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#f9f9f9",
+     49.0
+    ],
+    [
+     "#ffffff",
+     22.8
+    ],
+    [
+     "#f7f7f7",
+     12.3
+    ],
+    [
+     "#414c4f",
+     10.6
+    ],
+    [
+     "#f2f3f3",
+     4.0
+    ],
+    [
+     "#fdfdfd",
+     1.0
+    ],
+    [
+     "#faf9fa",
+     0.3
+    ],
+    [
+     "#fffffd",
+     0.1
+    ],
+    [
+     "#fdfffd",
+     0.0
+    ],
+    [
+     "#f9f9fd",
+     0.0
+    ],
+    [
+     "#f9f9f7",
+     0.0
+    ],
+    [
+     "#f2fcfd",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "writer",
+   "url": "https://ia.net/writer",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-writer-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-writer-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "22px",
+     "weight": "400",
+     "lh": "36.3px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgb(249, 249, 249)",
+     "w": 1440,
+     "text": "iA / Writer\nSupport\nBuy\nDownload\niA Writ"
+    },
+    "bodyBgChain": {
+     "body": "rgb(249, 249, 249)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "57px",
+     "weight": "700",
+     "lh": "57px",
+     "ls": "-0.855px",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 968,
+     "text": "iA Writer"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "iASansNight, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif,",
+     "size": "43.1002px",
+     "weight": "700",
+     "lh": "47.4102px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 968,
+     "text": "Get the free iA Writer trial"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "20px",
+     "weight": "700",
+     "lh": "30px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1024,
+     "text": "From the Blog"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "iASerifDay, iASerifDevice, serif",
+     "size": "20px",
+     "weight": "400",
+     "lh": "30px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 417,
+     "text": "Alice is feeling bored and drowsy while ",
+     "parentW": 511,
+     "chars": 677
+    },
+    "link": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "20px",
+     "ls": "normal",
+     "color": "rgba(26, 26, 26, 0.66)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "iPhone"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "17.1px",
+     "weight": "400",
+     "lh": "24.795px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 17,
+     "text": "iA"
+    },
+    "button": {
+     "tag": "button",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "17.1px",
+     "weight": "400",
+     "lh": "24.795px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 28,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 26537
+    },
+    "maxContainerW": 1440,
+    "mainW": 1440,
+    "rootProps": {},
+    "sheetsBlocked": 7,
+    "sheetHrefs": [
+     "https://static.ia.net/css/085417852fce929bce9597244efcbb19/main.css",
+     "https://static.ia.net/css/bundles/f21766d6fe636c7fec77f0de32cdb7d0/video.css",
+     "https://static.ia.net/css/bundles/3870472e5aad8e3fdbc6889710cffb32/landing.css",
+     "https://static.ia.net/css/bundles/8038a19f139eeb2e36b1d79b76cd0b6b/sections.css",
+     "https://static.ia.net/css/bundles/0150d83bbb85c0f9c0aefac6a28c714b/demos.css",
+     "https://static.ia.net/css/bundles/1a47fabd488411db51e2b38950e99fe3/writer-landing.css",
+     "https://static.ia.net/css/bundles/46c642764027acdc92aceaabd40ef27d/downloads.css"
+    ],
+    "elements": 1703,
+    "computedTransitions": {
+     "0.2s, 0s | ease, ease": 1,
+     "0.2s | ease": 267,
+     "0.2s, 0.2s | ease, ease": 34,
+     "0.3s | ease": 10,
+     "0.35s | ease": 57,
+     "0.15s | ease": 3,
+     "0.15s | ease-out": 1,
+     "0.2s, 0.2s, 0.2s | ease, ease, ease": 24,
+     "0.1s, 0.1s | linear, linear": 2,
+     "0.25s | linear, linear": 2,
+     "0.45s | ease": 10,
+     "0.3s, 0.3s, 0.3s, 0.3s | ease, ease, ease, ease": 2
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://static.ia.net/js/09c473f95020cc465bd4baa6f285e73c/goatcounter.js",
+     "https://counter.ia.net/count.js",
+     "https://static.ia.net/js/8f3d557ec0da9bfd1240723b80528454/product-menu.js",
+     "https://static.ia.net/js/4eccd11538cb8d53894004feb329f4d6/language-hint.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/367b5e61d37ba4b1321ed4ce9f3b25b2/notebook-shipping.js",
+     "https://static.ia.net/js/5694e3c62aa7ffcf356c701219878eab/vendor-compare-slider.js",
+     "https://static.ia.net/js/6a28fa67a4000c990fc64357b8de3510/demo-timing.js",
+     "https://static.ia.net/js/2e8c519a6a91bac1366868a576d71f3d/syntax-demo.js",
+     "https://static.ia.net/js/78a975c2955e6d8b770232e42eefdf34/speed-demo.js",
+     "https://static.ia.net/js/0484a8ae174c0f3af320a5aa22eb7711/glass.js",
+     "https://static.ia.net/js/37d3f0fddd1f878b4a808f478ca86d77/writing-demo.js",
+     "https://static.ia.net/js/36ac85fffd2a0122064d33b6455176d2/quotes.js",
+     "https://static.ia.net/js/video/9453124227d8f47c04e0a80ebf6dd4f1/player.js",
+     "https://static.ia.net/js/64044475c52f8167c00716b6d961ea69/newsletter.js",
+     "https://static.ia.net/js/3f6220a7124fbb62801ad38801babf92/download.js",
+     "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "iASansDay",
+     "iASansNight",
+     "iASerifDay",
+     "iAWriterMono",
+     "iAIconic"
+    ]
+   },
+   "inlineLen": 0,
+   "anims": [
+    {
+     "at": "load",
+     "anims": [
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      }
+     ]
+    },
+    {
+     "at": "hover nav a, header a",
+     "anims": [
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      },
+      {
+       "type": "CSSAnimation",
+       "name": "writing-demo-caret",
+       "dur": 1000,
+       "easing": "linear",
+       "delay": 0
+      }
+     ]
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#f9f9f9",
+     55.2
+    ],
+    [
+     "#f4f4f4",
+     33.2
+    ],
+    [
+     "#fcfcfc",
+     3.4
+    ],
+    [
+     "#595958",
+     2.6
+    ],
+    [
+     "#f7f7f7",
+     2.3
+    ],
+    [
+     "#b9e1ec",
+     2.2
+    ],
+    [
+     "#f9f9fb",
+     0.6
+    ],
+    [
+     "#f4f4f6",
+     0.5
+    ],
+    [
+     "#fbf9f8",
+     0.0
+    ],
+    [
+     "#effbfe",
+     0.0
+    ],
+    [
+     "#f4f6f7",
+     0.0
+    ],
+    [
+     "#dff6fc",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://ia.net/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "16.7832px",
+     "weight": "400",
+     "lh": "26.014px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgb(249, 249, 249)",
+     "w": 412,
+     "text": "iA\nWriter\nPresenter\nNotebook\nHome - iA\ni"
+    },
+    "bodyBgChain": {
+     "body": "rgb(249, 249, 249)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "37.1807px",
+     "weight": "700",
+     "lh": "39.0397px",
+     "ls": "-0.55771px",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1,
+     "text": "Home - iA"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "19.3911px",
+     "weight": "700",
+     "lh": "22.2998px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "Where should we ship your\u00a0Notebook?"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "18.8625px",
+     "weight": "500",
+     "lh": "27.3506px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "The Original Focused Writing App"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "iASansNight, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif,",
+     "size": "16.5px",
+     "weight": "400",
+     "lh": "23.1px",
+     "ls": "normal",
+     "color": "color(display-p3 1 1 1)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 319,
+     "text": "After Red Dot Best of the Best and iF Go",
+     "parentW": 363,
+     "chars": 112
+    },
+    "link": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "17.3911px",
+     "weight": "400",
+     "lh": "26.0867px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "United States            Suggested\n     "
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "17.3333px",
+     "weight": "400",
+     "lh": "17.3333px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 17,
+     "text": "iA"
+    },
+    "button": {
+     "tag": "button",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "23.2px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 26,
+     "text": ""
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 10352
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {},
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://static.ia.net/css/085417852fce929bce9597244efcbb19/main.css",
+     "https://static.ia.net/css/bundles/d048f5d39933f090c7e058deb4adf407/home.css"
+    ],
+    "elements": 608,
+    "computedTransitions": {
+     "0.2s, 0s | ease, ease": 1,
+     "0.2s | ease": 146,
+     "0.2s, 0.2s | ease, ease": 13,
+     "0.2s, 0.2s, 0.2s | ease, ease, ease": 7
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://static.ia.net/js/09c473f95020cc465bd4baa6f285e73c/goatcounter.js",
+     "https://counter.ia.net/count.js",
+     "https://static.ia.net/js/8f3d557ec0da9bfd1240723b80528454/product-menu.js",
+     "https://static.ia.net/js/4eccd11538cb8d53894004feb329f4d6/language-hint.js",
+     "https://static.ia.net/js/367b5e61d37ba4b1321ed4ce9f3b25b2/notebook-shipping.js",
+     "https://static.ia.net/js/64044475c52f8167c00716b6d961ea69/newsletter.js",
+     "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "iASansDay",
+     "iASansNight"
+    ]
+   },
+   "inlineLen": 0,
+   "palette12": [
+    [
+     "#f9f9f9",
+     51.6
+    ],
+    [
+     "#141414",
+     28.2
+    ],
+    [
+     "#efefef",
+     5.1
+    ],
+    [
+     "#76cde7",
+     3.8
+    ],
+    [
+     "#6b6c6c",
+     2.6
+    ],
+    [
+     "#000000",
+     2.6
+    ],
+    [
+     "#fdfdfd",
+     2.4
+    ],
+    [
+     "#f9f9f7",
+     2.4
+    ],
+    [
+     "#faf9fa",
+     1.1
+    ],
+    [
+     "#f1fbfc",
+     0.1
+    ],
+    [
+     "#f9f9fa",
+     0.0
+    ],
+    [
+     "#141412",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "writer",
+   "url": "https://ia.net/writer",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-writer-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/ia-writer-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "16.7832px",
+     "weight": "400",
+     "lh": "26.014px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgb(249, 249, 249)",
+     "w": 412,
+     "text": "iA / Writer\nSupport\nBuy\nDownload\niA Writ"
+    },
+    "bodyBgChain": {
+     "body": "rgb(249, 249, 249)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "37.1807px",
+     "weight": "700",
+     "lh": "37.1807px",
+     "ls": "-0.55771px",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 363,
+     "text": "iA Writer"
+    },
+    "h2": {
+     "tag": "h2",
+     "font": "iASansNight, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif,",
+     "size": "28.1139px",
+     "weight": "700",
+     "lh": "30.9253px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 363,
+     "text": "Get the free iA Writer trial"
+    },
+    "h3": {
+     "tag": "h3",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "17.3911px",
+     "weight": "700",
+     "lh": "26.0867px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 363,
+     "text": "From the Blog"
+    },
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "iASerifDay, iASerifDevice, serif",
+     "size": "17.3911px",
+     "weight": "400",
+     "lh": "26.0867px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 379,
+     "text": "Alice is feeling bored and drowsy while ",
+     "parentW": 435,
+     "chars": 677
+    },
+    "link": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "15.13px",
+     "weight": "400",
+     "lh": "18.9125px",
+     "ls": "normal",
+     "color": "rgba(26, 26, 26, 0.66)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": "iPhone"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "23.2px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 16,
+     "text": "iA"
+    },
+    "button": {
+     "tag": "button",
+     "font": "iASansDay, iASansAndroid, iASansDevice, system-ui, system-ui, -apple-system, sans-serif, \"",
+     "size": "16px",
+     "weight": "400",
+     "lh": "23.2px",
+     "ls": "normal",
+     "color": "rgb(26, 26, 26)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 26,
+     "text": ""
+    },
+    "win": {
+     "w": 422,
+     "h": 938,
+     "scrollW": 422,
+     "scrollH": 23371
+    },
+    "maxContainerW": 412,
+    "mainW": 412,
+    "rootProps": {},
+    "sheetsBlocked": 7,
+    "sheetHrefs": [
+     "https://static.ia.net/css/085417852fce929bce9597244efcbb19/main.css",
+     "https://static.ia.net/css/bundles/f21766d6fe636c7fec77f0de32cdb7d0/video.css",
+     "https://static.ia.net/css/bundles/3870472e5aad8e3fdbc6889710cffb32/landing.css",
+     "https://static.ia.net/css/bundles/8038a19f139eeb2e36b1d79b76cd0b6b/sections.css",
+     "https://static.ia.net/css/bundles/0150d83bbb85c0f9c0aefac6a28c714b/demos.css",
+     "https://static.ia.net/css/bundles/1a47fabd488411db51e2b38950e99fe3/writer-landing.css",
+     "https://static.ia.net/css/bundles/46c642764027acdc92aceaabd40ef27d/downloads.css"
+    ],
+    "elements": 1606,
+    "computedTransitions": {
+     "0.2s, 0s | ease, ease": 1,
+     "0.2s | ease": 255,
+     "0.2s, 0.2s | ease, ease": 34,
+     "0.3s | ease": 10,
+     "0.35s | ease": 57,
+     "0.15s | ease": 2,
+     "0.15s | ease-out": 1,
+     "0.2s, 0.2s, 0s | ease, ease, ease": 8,
+     "0.2s, 0.2s, 0.2s | ease, ease, ease": 24,
+     "0.45s | ease": 10,
+     "0.3s, 0.3s, 0.3s, 0.3s | ease, ease, ease, ease": 2
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://static.ia.net/js/09c473f95020cc465bd4baa6f285e73c/goatcounter.js",
+     "https://counter.ia.net/count.js",
+     "https://static.ia.net/js/8f3d557ec0da9bfd1240723b80528454/product-menu.js",
+     "https://static.ia.net/js/4eccd11538cb8d53894004feb329f4d6/language-hint.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/c73325b8019ddb248999bdcfdbe344d2/download-page.js",
+     "https://static.ia.net/js/367b5e61d37ba4b1321ed4ce9f3b25b2/notebook-shipping.js",
+     "https://static.ia.net/js/5694e3c62aa7ffcf356c701219878eab/vendor-compare-slider.js",
+     "https://static.ia.net/js/6a28fa67a4000c990fc64357b8de3510/demo-timing.js",
+     "https://static.ia.net/js/2e8c519a6a91bac1366868a576d71f3d/syntax-demo.js",
+     "https://static.ia.net/js/78a975c2955e6d8b770232e42eefdf34/speed-demo.js",
+     "https://static.ia.net/js/0484a8ae174c0f3af320a5aa22eb7711/glass.js",
+     "https://static.ia.net/js/37d3f0fddd1f878b4a808f478ca86d77/writing-demo.js",
+     "https://static.ia.net/js/36ac85fffd2a0122064d33b6455176d2/quotes.js",
+     "https://static.ia.net/js/video/9453124227d8f47c04e0a80ebf6dd4f1/player.js",
+     "https://static.ia.net/js/64044475c52f8167c00716b6d961ea69/newsletter.js",
+     "https://static.ia.net/js/3f6220a7124fbb62801ad38801babf92/download.js",
+     "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "iASansDay",
+     "iASansNight",
+     "iASerifDay",
+     "iAWriterMono",
+     "iAIconic"
+    ]
+   },
+   "inlineLen": 0,
+   "palette12": [
+    [
+     "#f5f5f5",
+     50.2
+    ],
+    [
+     "#f9f9f9",
+     37.2
+    ],
+    [
+     "#747474",
+     3.4
+    ],
+    [
+     "#262626",
+     3.3
+    ],
+    [
+     "#d8d8d8",
+     2.8
+    ],
+    [
+     "#23bfef",
+     2.7
+    ],
+    [
+     "#fefefe",
+     0.2
+    ],
+    [
+     "#f7f7f7",
+     0.1
+    ],
+    [
+     "#f5f5f6",
+     0.1
+    ],
+    [
+     "#e5f8fe",
+     0.1
+    ],
+    [
+     "#faf9fa",
+     0.0
+    ],
+    [
+     "#f7f9f9",
+     0.0
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 573789,
+  "cubicBezier": [
+   [
+    "cubic-bezier(0.22, 1, 0.36, 1)",
+    2
+   ],
+   [
+    "cubic-bezier(0.37, 0, 0.63, 1)",
+    2
+   ]
+  ],
+  "linearFn": 0,
+  "transitionDur": [
+   [
+    ".3s",
+    15
+   ],
+   [
+    "150ms",
+    10
+   ],
+   [
+    "0s",
+    5
+   ],
+   [
+    ".2s",
+    3
+   ],
+   [
+    ".1s",
+    3
+   ],
+   [
+    ".25s",
+    3
+   ],
+   [
+    ".28s",
+    2
+   ],
+   [
+    ".47s",
+    2
+   ],
+   [
+    ".8s",
+    1
+   ],
+   [
+    "120ms",
+    1
+   ],
+   [
+    ".45s",
+    1
+   ],
+   [
+    ".4s",
+    1
+   ],
+   [
+    ".35s",
+    1
+   ]
+  ],
+  "animationDur": [
+   [
+    "1s",
+    3
+   ],
+   [
+    "100s",
+    2
+   ],
+   [
+    "120ms",
+    1
+   ]
+  ],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 27,
+  "clampFont": [
+   [
+    "clamp(18px,15px + .9375vw,30px)",
+    5
+   ],
+   [
+    "clamp(16px,13.273px + 0.852vw,22px)",
+    1
+   ],
+   [
+    "clamp(15.5px,6.2px + 2.9vw,24px)",
+    1
+   ],
+   [
+    "clamp(var(--text-small),.058*100cqi,var(--text-body))",
+    1
+   ],
+   [
+    "clamp(11px,9px + .55cqi,13px)",
+    1
+   ],
+   [
+    "clamp(22px,14px + 2.4cqi,34px)",
+    1
+   ],
+   [
+    "clamp(16.5px,12px + 1cqi,19px)",
+    1
+   ],
+   [
+    "clamp(13px,11px + .4cqi,15px)",
+    1
+   ],
+   [
+    "clamp(22px,14px + 2.4cqi,46px)",
+    1
+   ],
+   [
+    "clamp(16.5px,12px + 1cqi,22px)",
+    1
+   ]
+  ],
+  "maxWidths": [
+   [
+    "1024px",
+    15
+   ],
+   [
+    "511px",
+    3
+   ],
+   [
+    "44rem",
+    2
+   ],
+   [
+    "559px",
+    2
+   ],
+   [
+    "960px",
+    2
+   ],
+   [
+    "620px",
+    2
+   ],
+   [
+    "34rem",
+    2
+   ],
+   [
+    "34em",
+    2
+   ],
+   [
+    "1200px",
+    1
+   ],
+   [
+    "5em",
+    1
+   ],
+   [
+    "259px",
+    1
+   ],
+   [
+    "359px",
+    1
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://static.ia.net/css/085417852fce929bce9597244efcbb19/main.css",
+  "https://static.ia.net/css/bundles/d048f5d39933f090c7e058deb4adf407/home.css",
+  "inline:home:desk",
+  "https://static.ia.net/css/bundles/f21766d6fe636c7fec77f0de32cdb7d0/video.css",
+  "https://static.ia.net/css/bundles/3870472e5aad8e3fdbc6889710cffb32/landing.css",
+  "https://static.ia.net/css/bundles/8038a19f139eeb2e36b1d79b76cd0b6b/sections.css",
+  "https://static.ia.net/css/bundles/0150d83bbb85c0f9c0aefac6a28c714b/demos.css",
+  "https://static.ia.net/css/bundles/1a47fabd488411db51e2b38950e99fe3/writer-landing.css",
+  "https://static.ia.net/css/bundles/46c642764027acdc92aceaabd40ef27d/downloads.css",
+  "inline:writer:desk",
+  "inline:home:phone",
+  "inline:writer:phone"
+ ]
+}

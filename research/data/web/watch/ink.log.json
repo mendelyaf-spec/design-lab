@@ -1,0 +1,548 @@
+[
+ {
+  "i": 0,
+  "step": {
+   "do": "goto",
+   "url": "https://www.inkandswitch.com/essay"
+  },
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/",
+   "title": "Our Writing",
+   "scrollY": 0,
+   "docId": "swie8m",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Our Writing",
+     "x": 256,
+     "y": 150,
+     "w": 928,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://www.inkandswitch.com/static/logo/logo.svg",
+     "x": 170,
+     "y": 109,
+     "w": 328,
+     "h": 105,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://www.inkandswitch.com/static/inks/slash.svg",
+     "x": 511,
+     "y": 152,
+     "w": 36,
+     "h": 52,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 1,
+  "step": {
+   "do": "scroll",
+   "y": 400
+  },
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/",
+   "title": "Our Writing",
+   "scrollY": 400,
+   "docId": "swie8m",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": []
+  }
+ },
+ {
+  "i": 2,
+  "step": {
+   "do": "click",
+   "sel": "a[href*='/essay/local-first']"
+  },
+  "before": {
+   "url": "https://www.inkandswitch.com/essay/",
+   "title": "Our Writing",
+   "scrollY": 400,
+   "docId": "swie8m",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [],
+   "scrollYclick": 1072
+  },
+  "frames": 5,
+  "firstChangeMs": 236,
+  "lastChangeMs": 2649,
+  "frameTimes": [
+   236,
+   1944,
+   2435,
+   2649
+  ],
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/local-first/",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 0,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Local-first software\nYou own your data, in spite o",
+     "x": 272,
+     "y": 54,
+     "w": 896,
+     "h": 968,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Local-first software",
+     "x": 288,
+     "y": 70,
+     "w": 864,
+     "h": 40,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "You own your data, in spite of the cloud",
+     "x": 288,
+     "y": 118,
+     "w": 864,
+     "h": 32,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://www.inkandswitch.com/static/logo-lockup.svg",
+     "x": 942,
+     "y": 126,
+     "w": 168,
+     "h": 58,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": false,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 3,
+  "step": {
+   "do": "eval",
+   "js": "({asides:[...document.querySelectorAll('aside')].slice(0,3).map(a=>{const r=a.getBoundingClientRect();return [Math.round(r.x),Math.round(r.y+scrollY),Math.round(r.width),a.innerText.slice(0,20)]}), main:(()=>{const p=document.querySelector('p');const r=p.getBoundingClientRect();return [Math.round(r.x),Math.round(r.width)]})(), refs:[...document.querySelectorAll('a[href*=\"#\"]')].map(a=>a.getAttribute('href')).filter(h=>/fn|ref|note|cite/i.test(h)).slice(0,8), smooth:getComputedStyle(document.documentElement).scrollBehavior})"
+  },
+  "out": {
+   "asides": [
+    [
+     968,
+     1870,
+     200,
+     "We will call these s"
+    ],
+    [
+     968,
+     2350,
+     200,
+     "Our research on soft"
+    ],
+    [
+     968,
+     2638,
+     200,
+     "We use the term “own"
+    ]
+   ],
+   "main": [
+    288,
+    864
+   ],
+   "refs": [],
+   "smooth": "auto"
+  }
+ },
+ {
+  "i": 4,
+  "step": {
+   "do": "click",
+   "sel": "a[href='#3-the-network-is-optional']",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://www.inkandswitch.com/essay/local-first/",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 0,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Local-first software\nYou own your data, in spite o",
+     "x": 272,
+     "y": 54,
+     "w": 896,
+     "h": 968,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Local-first software",
+     "x": 288,
+     "y": 70,
+     "w": 864,
+     "h": 40,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "You own your data, in spite of the cloud",
+     "x": 288,
+     "y": 118,
+     "w": 864,
+     "h": 32,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "https://www.inkandswitch.com/static/logo-lockup.svg",
+     "x": 942,
+     "y": 126,
+     "w": 168,
+     "h": 58,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 849
+  },
+  "frames": 1,
+  "firstChangeMs": 408,
+  "lastChangeMs": 408,
+  "frameTimes": [
+   408
+  ],
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/local-first/#3-the-network-is-optional",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 5245,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "ASIDE",
+     "key": "Although it is possible to make web apps work offl",
+     "x": 968,
+     "y": 248,
+     "w": 200,
+     "h": 172,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 5,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY})"
+  },
+  "out": {
+   "url": "https://www.inkandswitch.com/essay/local-first/#3-the-network-is-optional",
+   "y": 5245
+  }
+ },
+ {
+  "i": 6,
+  "step": {
+   "do": "click",
+   "sel": "a[href*='#ref'], a[href*='#fn'], a[href*='#note']",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://www.inkandswitch.com/essay/local-first/#3-the-network-is-optional",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 5245,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "ASIDE",
+     "key": "Although it is possible to make web apps work offl",
+     "x": 968,
+     "y": 248,
+     "w": 200,
+     "h": 172,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 5245
+  },
+  "clickErr": "TimeoutError: locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href*=\\'#ref\\'], a[href*",
+  "frames": 0,
+  "firstChangeMs": null,
+  "lastChangeMs": null,
+  "frameTimes": [],
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/local-first/#3-the-network-is-optional",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 5245,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "ASIDE",
+     "key": "Although it is possible to make web apps work offl",
+     "x": 968,
+     "y": 248,
+     "w": 200,
+     "h": 172,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 7,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY})"
+  },
+  "out": {
+   "url": "https://www.inkandswitch.com/essay/local-first/#3-the-network-is-optional",
+   "y": 5245
+  }
+ },
+ {
+  "i": 8,
+  "step": {
+   "do": "back",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://www.inkandswitch.com/essay/local-first/#3-the-network-is-optional",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 5245,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "ASIDE",
+     "key": "Although it is possible to make web apps work offl",
+     "x": 968,
+     "y": 248,
+     "w": 200,
+     "h": 172,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 2,
+  "firstChangeMs": 126,
+  "lastChangeMs": 154,
+  "frameTimes": [
+   126,
+   154
+  ],
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/local-first/",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 849,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Local-first software\nYou own your data, in spite o",
+     "x": 272,
+     "y": -795,
+     "w": 896,
+     "h": 968,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Contents\nMotivation: collaboration and ownership\nS",
+     "x": 240,
+     "y": 205,
+     "w": 960,
+     "h": 708,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Contents",
+     "x": 272,
+     "y": 237,
+     "w": 896,
+     "h": 32,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 9,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY})"
+  },
+  "out": {
+   "url": "https://www.inkandswitch.com/essay/local-first/",
+   "y": 849
+  }
+ },
+ {
+  "i": 10,
+  "step": {
+   "do": "back",
+   "watch": 2000
+  },
+  "before": {
+   "url": "https://www.inkandswitch.com/essay/local-first/",
+   "title": "Local-first software: You own your data, in spite of the cloud",
+   "scrollY": 849,
+   "docId": "48agjr",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "HEADER",
+     "key": "Local-first software\nYou own your data, in spite o",
+     "x": 272,
+     "y": -795,
+     "w": 896,
+     "h": 968,
+     "vtn": "none"
+    },
+    {
+     "tag": "NAV",
+     "key": "Contents\nMotivation: collaboration and ownership\nS",
+     "x": 240,
+     "y": 205,
+     "w": 960,
+     "h": 708,
+     "vtn": "none"
+    },
+    {
+     "tag": "H2",
+     "key": "Contents",
+     "x": 272,
+     "y": 237,
+     "w": 896,
+     "h": 32,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 1,
+  "firstChangeMs": 255,
+  "lastChangeMs": 255,
+  "frameTimes": [
+   255
+  ],
+  "after": {
+   "url": "https://www.inkandswitch.com/essay/",
+   "title": "Our Writing",
+   "scrollY": 1072,
+   "docId": "cockin",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": []
+  },
+  "sameDoc": false,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 11,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY})"
+  },
+  "out": {
+   "url": "https://www.inkandswitch.com/essay/",
+   "y": 1072
+  }
+ },
+ {
+  "i": 12,
+  "step": {
+   "do": "back",
+   "watch": 2500
+  },
+  "before": {
+   "url": "https://www.inkandswitch.com/essay/",
+   "title": "Our Writing",
+   "scrollY": 1072,
+   "docId": "cockin",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": []
+  },
+  "frames": 1,
+  "firstChangeMs": 116,
+  "lastChangeMs": 116,
+  "frameTimes": [
+   116
+  ],
+  "after": {
+   "url": "about:blank",
+   "title": "",
+   "scrollY": 0,
+   "docId": "lemfv9",
+   "restoration": "auto",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": []
+  },
+  "sameDoc": false,
+  "anims": [],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 13,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY})"
+  },
+  "out": {
+   "url": "about:blank",
+   "y": 0
+  }
+ }
+]

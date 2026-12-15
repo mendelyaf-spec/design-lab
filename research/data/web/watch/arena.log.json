@@ -1,0 +1,2044 @@
+[
+ {
+  "i": 0,
+  "step": {
+   "do": "goto",
+   "url": "https://www.are.na/sm-2b/alchimie-lfhswbkl0pg",
+   "dismiss": [
+    "reject",
+    "decline"
+   ]
+  },
+  "after": {
+   "url": "https://www.are.na/sm-2b/alchimie-lfhswbkl0pg",
+   "title": "alchimie | Are.na",
+   "scrollY": 0,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "HEADER",
+     "key": "Are.na\nsm 2b\nalchimie",
+     "x": 65,
+     "y": 90,
+     "w": 340,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "alchimie",
+     "x": 294,
+     "y": 90,
+     "w": 111,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": 400,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 806,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 806,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 1,
+  "step": {
+   "do": "scroll",
+   "y": 500
+  },
+  "after": {
+   "url": "https://www.are.na/sm-2b/alchimie-lfhswbkl0pg",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    }
+   ]
+  }
+ },
+ {
+  "i": 2,
+  "step": {
+   "do": "click",
+   "sel": "a[href^='/block/']",
+   "nth": 4
+  },
+  "before": {
+   "url": "https://www.are.na/sm-2b/alchimie-lfhswbkl0pg",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 500
+  },
+  "frames": 39,
+  "firstChangeMs": 206,
+  "lastChangeMs": 2365,
+  "frameTimes": [
+   206,
+   297,
+   369,
+   470,
+   470,
+   513,
+   525,
+   581,
+   613,
+   657,
+   686,
+   712,
+   730,
+   770,
+   830,
+   831,
+   869,
+   895,
+   921,
+   968,
+   998,
+   1025,
+   1075,
+   1100,
+   1121,
+   1207,
+   1247,
+   1249,
+   1296,
+   1313,
+   1361,
+   1401,
+   1462,
+   1696,
+   1924,
+   2108,
+   2268,
+   2365
+  ],
+  "after": {
+   "url": "https://www.are.na/block/898822",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BUTTON",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    },
+    {
+     "tag": "DIV",
+     "key": "“The creation of something new is not accomplished",
+     "x": 33,
+     "y": 33,
+     "w": 1375,
+     "h": 835,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Jung",
+     "x": 1062,
+     "y": 69,
+     "w": 310,
+     "h": 28,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 8348,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 8348,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 50,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.PJLV.PJLV-ikcWCwB-css"
+   },
+   {
+    "t": 8348,
+    "kind": "CSSTransition",
+    "name": "visibility",
+    "dur": 50,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.PJLV.PJLV-ikcWCwB-css"
+   },
+   {
+    "t": 9291,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 50,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.PJLV.PJLV-ikcWCwB-css"
+   },
+   {
+    "t": 9291,
+    "kind": "CSSTransition",
+    "name": "visibility",
+    "dur": 50,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.PJLV.PJLV-ikcWCwB-css"
+   },
+   {
+    "t": 9291,
+    "kind": "CSSAnimation",
+    "name": "k-eyOShd",
+    "dur": 150,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.c-dypmMP"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-kqQlqK",
+    "dur": 400,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV#radix-:r9:.c-kAecYS.c-kAecYS-iiXgQsL-css"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9292,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9404,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 9665,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9665,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9665,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 9665,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 3,
+  "step": {
+   "do": "click",
+   "sel": "[role=dialog] a[href*='/wholeness']",
+   "watch": 3000
+  },
+  "before": {
+   "url": "https://www.are.na/block/898822",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BUTTON",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    },
+    {
+     "tag": "DIV",
+     "key": "“The creation of something new is not accomplished",
+     "x": 33,
+     "y": 33,
+     "w": 1375,
+     "h": 835,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Jung",
+     "x": 1062,
+     "y": 69,
+     "w": 310,
+     "h": 28,
+     "vtn": "none"
+    }
+   ],
+   "scrollYclick": 500
+  },
+  "frames": 45,
+  "firstChangeMs": 391,
+  "lastChangeMs": 2943,
+  "frameTimes": [
+   391,
+   607,
+   647,
+   699,
+   747,
+   765,
+   778,
+   794,
+   844,
+   894,
+   931,
+   963,
+   963,
+   1007,
+   1026,
+   1083,
+   1119,
+   1159,
+   1192,
+   1201,
+   1265,
+   1293,
+   1375,
+   1512,
+   1569,
+   1768,
+   1793,
+   1855,
+   1864,
+   1942,
+   2110,
+   2217,
+   2217,
+   2228,
+   2344,
+   2382,
+   2421,
+   2456,
+   2551,
+   2590,
+   2696,
+   2852,
+   2943
+  ],
+  "after": {
+   "url": "https://www.are.na/sofia-ortega/wholeness-ja023dwltis",
+   "title": "Wholeness | Are.na",
+   "scrollY": 0,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "HEADER",
+     "key": "Are.na\nSofía Ortega\nWholeness",
+     "x": 65,
+     "y": 90,
+     "w": 463,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Wholeness",
+     "x": 381,
+     "y": 90,
+     "w": 147,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": 441,
+     "w": 316,
+     "h": 234,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "t.net/54053228/original_412a3b099ae68e1c37c4fd536eddafa5.gif",
+     "x": 440,
+     "y": 400,
+     "w": 229,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 759,
+     "y": 400,
+     "w": 253,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 1128,
+     "y": 400,
+     "w": 178,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 67,
+     "y": 806,
+     "w": 313,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 867,
+     "w": 316,
+     "h": 195,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 728,
+     "y": 838,
+     "w": 316,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 828,
+     "w": 316,
+     "h": 273,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 13511,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 13617,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 13617,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 13617,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ibdvkCu-css::after"
+   },
+   {
+    "t": 13617,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ibdvkCu-css::after"
+   },
+   {
+    "t": 13617,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ibdvkCu-css::after"
+   },
+   {
+    "t": 13617,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 13780,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 13916,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 500,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.c-dlxQFM"
+   },
+   {
+    "t": 13916,
+    "kind": "CSSTransition",
+    "name": "transform",
+    "dur": 150,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.c-dlxQFM"
+   },
+   {
+    "t": 15016,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15524,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15659,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15659,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15659,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15911,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15911,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15911,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15936,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15936,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15936,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15936,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15966,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 15966,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 16356,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 4,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,dialog:document.querySelectorAll('[role=dialog]').length})"
+  },
+  "out": {
+   "url": "https://www.are.na/sofia-ortega/wholeness-ja023dwltis",
+   "y": 0,
+   "dialog": 0
+  }
+ },
+ {
+  "i": 5,
+  "step": {
+   "do": "back",
+   "watch": 3000
+  },
+  "before": {
+   "url": "https://www.are.na/sofia-ortega/wholeness-ja023dwltis",
+   "title": "Wholeness | Are.na",
+   "scrollY": 0,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "HEADER",
+     "key": "Are.na\nSofía Ortega\nWholeness",
+     "x": 65,
+     "y": 90,
+     "w": 463,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Wholeness",
+     "x": 381,
+     "y": 90,
+     "w": 147,
+     "h": 35,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": 441,
+     "w": 316,
+     "h": 234,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "t.net/54053228/original_412a3b099ae68e1c37c4fd536eddafa5.gif",
+     "x": 440,
+     "y": 400,
+     "w": 229,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 759,
+     "y": 400,
+     "w": 253,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 1128,
+     "y": 400,
+     "w": 178,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 67,
+     "y": 806,
+     "w": 313,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 867,
+     "w": 316,
+     "h": 195,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 728,
+     "y": 838,
+     "w": 316,
+     "h": 253,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 828,
+     "w": 316,
+     "h": 273,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 31,
+  "firstChangeMs": 166,
+  "lastChangeMs": 2991,
+  "frameTimes": [
+   166,
+   312,
+   402,
+   477,
+   512,
+   564,
+   652,
+   689,
+   716,
+   717,
+   760,
+   811,
+   846,
+   880,
+   945,
+   972,
+   1004,
+   1032,
+   1078,
+   1292,
+   1455,
+   1508,
+   2073,
+   2175,
+   2371,
+   2535,
+   2756,
+   2867,
+   2991
+  ],
+  "after": {
+   "url": "https://www.are.na/block/898822",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BUTTON",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    },
+    {
+     "tag": "DIV",
+     "key": "“The creation of something new is not accomplished",
+     "x": 33,
+     "y": 33,
+     "w": 1375,
+     "h": 835,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Jung",
+     "x": 1062,
+     "y": 69,
+     "w": 310,
+     "h": 28,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 773,
+     "y": 642,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "t.net/54053228/original_412a3b099ae68e1c37c4fd536eddafa5.gif",
+     "x": 864,
+     "y": 642,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 955,
+     "y": 642,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "MjAzfX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
+     "x": 773,
+     "y": 733,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 864,
+     "y": 733,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 955,
+     "y": 733,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 17983,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 18526,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 500,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.c-dlxQFM"
+   },
+   {
+    "t": 18526,
+    "kind": "CSSTransition",
+    "name": "transform",
+    "dur": 150,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.c-dlxQFM"
+   },
+   {
+    "t": 18526,
+    "kind": "CSSAnimation",
+    "name": "k-eyOShd",
+    "dur": 150,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.c-dypmMP"
+   },
+   {
+    "t": 18526,
+    "kind": "CSSAnimation",
+    "name": "k-kqQlqK",
+    "dur": 400,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV#radix-:r9u:.c-kAecYS.c-kAecYS-iiXgQsL-css"
+   },
+   {
+    "t": 18802,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-fvyGIa",
+    "dur": 100,
+    "delay": 0,
+    "ease": "linear",
+    "iter": 1,
+    "tgt": "DIV.c-khdqcz"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ihinyfY-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ihinyfY-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ihinyfY-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ihinyfY-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ihinyfY-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "DIV.c-lhJMUg.c-lhJMUg-ihinyfY-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 19823,
+    "kind": "CSSAnimation",
+    "name": "k-cLjNWA",
+    "dur": 500,
+    "delay": 0,
+    "ease": "linear",
+    "iter": null,
+    "tgt": "SPAN.c-lhJMUg.c-lhJMUg-iyNPUR-css::after"
+   },
+   {
+    "t": 20199,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 20199,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 20199,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 20227,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 20435,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   },
+   {
+    "t": 20494,
+    "kind": "Animation",
+    "name": "",
+    "dur": 100,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "IMG.c-fpBhwK.c-fpBhwK-inIDvk-css"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 6,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,dialog:document.querySelectorAll('[role=dialog]').length})"
+  },
+  "out": {
+   "url": "https://www.are.na/block/898822",
+   "y": 500,
+   "dialog": 1
+  }
+ },
+ {
+  "i": 7,
+  "step": {
+   "do": "back",
+   "watch": 2500
+  },
+  "before": {
+   "url": "https://www.are.na/block/898822",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BUTTON",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    },
+    {
+     "tag": "DIV",
+     "key": "“The creation of something new is not accomplished",
+     "x": 33,
+     "y": 33,
+     "w": 1375,
+     "h": 835,
+     "vtn": "none"
+    },
+    {
+     "tag": "H1",
+     "key": "Jung",
+     "x": 1062,
+     "y": 69,
+     "w": 310,
+     "h": 28,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 773,
+     "y": 642,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "t.net/54053228/original_412a3b099ae68e1c37c4fd536eddafa5.gif",
+     "x": 864,
+     "y": 642,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 955,
+     "y": 642,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "MjAzfX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
+     "x": 773,
+     "y": 733,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 864,
+     "y": 733,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 955,
+     "y": 733,
+     "w": 86,
+     "h": 86,
+     "vtn": "none"
+    }
+   ]
+  },
+  "frames": 8,
+  "firstChangeMs": 80,
+  "lastChangeMs": 707,
+  "frameTimes": [
+   80,
+   199,
+   365,
+   567,
+   632,
+   661,
+   707
+  ],
+  "after": {
+   "url": "https://www.are.na/sm-2b/alchimie-lfhswbkl0pg",
+   "title": "alchimie | Are.na",
+   "scrollY": 500,
+   "docId": "9ykmjj",
+   "restoration": "manual",
+   "vt": 0,
+   "focus": "BODY",
+   "vis": [
+    {
+     "tag": "NAV",
+     "key": "Search Are.na\nLog in\nSign up",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 55,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 65,
+     "y": -100,
+     "w": 316,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "IjoyMDN9fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19",
+     "x": 452,
+     "y": 306,
+     "w": 205,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1110,
+     "y": 306,
+     "w": 213,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 80,
+     "y": 713,
+     "w": 286,
+     "h": 316,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 396,
+     "y": 827,
+     "w": 316,
+     "h": 86,
+     "vtn": "none"
+    },
+    {
+     "tag": "IMG",
+     "key": "OjIwM319LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=",
+     "x": 1059,
+     "y": 752,
+     "w": 316,
+     "h": 237,
+     "vtn": "none"
+    }
+   ]
+  },
+  "sameDoc": true,
+  "anims": [
+   {
+    "t": 22898,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 125,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 23189,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 19.498460891001653,
+    "delay": 125,
+    "ease": "ease-in",
+    "iter": 1,
+    "tgt": "DIV.c-iYglRF"
+   },
+   {
+    "t": 23189,
+    "kind": "CSSTransition",
+    "name": "opacity",
+    "dur": 50,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.PJLV.PJLV-ikcWCwB-css"
+   },
+   {
+    "t": 23189,
+    "kind": "CSSTransition",
+    "name": "visibility",
+    "dur": 50,
+    "delay": 0,
+    "ease": "ease",
+    "iter": 1,
+    "tgt": "DIV.PJLV.PJLV-ikcWCwB-css"
+   }
+  ],
+  "keptNodes": "n/a"
+ },
+ {
+  "i": 8,
+  "step": {
+   "do": "eval",
+   "js": "({url:location.href,y:scrollY,dialog:document.querySelectorAll('[role=dialog]').length})"
+  },
+  "out": {
+   "url": "https://www.are.na/sm-2b/alchimie-lfhswbkl0pg",
+   "y": 500,
+   "dialog": 0
+  }
+ }
+]

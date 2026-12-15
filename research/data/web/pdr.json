@@ -1,0 +1,932 @@
+{
+ "name": "The Public Domain Review",
+ "slug": "pdr",
+ "pages": [
+  {
+   "vp": "desk",
+   "label": "home",
+   "url": "https://publicdomainreview.org/",
+   "status": 200,
+   "cookie": "refused",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-home-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-home-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Support PDR\nEssays\nCollections\nExplore\nS"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Alegreya, serif",
+     "size": "32px",
+     "weight": "700",
+     "lh": "36.8px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1176,
+     "text": ""
+    },
+    "h2": null,
+    "h3": null,
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 771,
+     "text": "In 1912, Rainer Maria Rilke travelled to",
+     "parentW": 786,
+     "chars": 390
+    },
+    "link": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "30.2px",
+     "weight": "700",
+     "lh": "34.73px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 680,
+     "text": "\u201cCan You Feel the Angel?\u201d: Rilke in Spai"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "32px",
+     "weight": "700",
+     "lh": "36.8px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 640,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Open Sans\", sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 5117
+    },
+    "maxContainerW": 1440,
+    "mainW": null,
+    "rootProps": {},
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://publicdomainreview.org/styles.165f67987770d64eaa93.css",
+     "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600|Alegreya:400,400i,500,500i,700,700i&display=swap",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/responsive_styles.1796336670.css"
+    ],
+    "elements": 837,
+    "computedTransitions": {
+     "0.4s | ease-in-out": 1,
+     "0.3s | ease": 152
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/loader.js",
+     "https://publicdomainreview.org/webpack-runtime-9fe9dcfba3f597a6d4bd.js",
+     "https://publicdomainreview.org/app-a1df3854799cdd4da45a.js",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/foxycart.jsonp.sidecart.with-jquery.min.1796336670.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "Alegreya",
+     "Open Sans"
+    ]
+   },
+   "inlineLen": 0,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     47.3
+    ],
+    [
+     "#f2f5f5",
+     18.1
+    ],
+    [
+     "#342e29",
+     7.4
+    ],
+    [
+     "#747d7c",
+     6.4
+    ],
+    [
+     "#615144",
+     5.5
+    ],
+    [
+     "#3f4e4e",
+     5.4
+    ],
+    [
+     "#b6b29c",
+     5.3
+    ],
+    [
+     "#d6d5d0",
+     3.4
+    ],
+    [
+     "#f1f4f4",
+     1.0
+    ],
+    [
+     "#fafafa",
+     0.1
+    ],
+    [
+     "#f4f4f5",
+     0.1
+    ],
+    [
+     "#f2f5f7",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "desk",
+   "label": "essay",
+   "url": "https://publicdomainreview.org/essay/bickering-buildings/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-essay-desk-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-essay-desk-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 1440,
+     "text": "Support PDR\nEssays\nCollections\nExplore\nS"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Alegreya, serif",
+     "size": "37.75px",
+     "weight": "700",
+     "lh": "43.4125px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 665,
+     "text": "Bickering Buildings\nA Dialogue Between t"
+    },
+    "h2": null,
+    "h3": null,
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Alegreya, serif",
+     "size": "19.63px",
+     "weight": "400",
+     "lh": "32.3895px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 665,
+     "text": "Accordingly, three less indigenous struc",
+     "parentW": 665,
+     "chars": 995
+    },
+    "link": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "18.12px",
+     "weight": "500",
+     "lh": "20.838px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 136,
+     "text": "Nikos Magouliotis"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 640,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Open Sans\", sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": ""
+    },
+    "win": {
+     "w": 1440,
+     "h": 900,
+     "scrollW": 1440,
+     "scrollH": 32083
+    },
+    "maxContainerW": 1440,
+    "mainW": null,
+    "rootProps": {},
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://publicdomainreview.org/styles.165f67987770d64eaa93.css",
+     "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600|Alegreya:400,400i,500,500i,700,700i&display=swap",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/responsive_styles.1796336670.css"
+    ],
+    "elements": 1857,
+    "computedTransitions": {
+     "0.4s | ease-in-out": 1,
+     "0.3s | ease": 297,
+     "0.1s | ease": 2,
+     "0.2s | ease": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/loader.js",
+     "https://publicdomainreview.org/webpack-runtime-9fe9dcfba3f597a6d4bd.js",
+     "https://publicdomainreview.org/app-a1df3854799cdd4da45a.js",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/foxycart.jsonp.sidecart.with-jquery.min.1796336670.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "Alegreya",
+     "Open Sans"
+    ]
+   },
+   "inlineLen": 0,
+   "anims": [
+    {
+     "at": "load",
+     "anims": []
+    },
+    {
+     "at": "hover nav a, header a",
+     "anims": []
+    }
+   ],
+   "scrollAnim": null,
+   "palette12": [
+    [
+     "#ffffff",
+     70.7
+    ],
+    [
+     "#f2f5f5",
+     18.3
+    ],
+    [
+     "#e2d3c4",
+     2.9
+    ],
+    [
+     "#e8e0d7",
+     2.4
+    ],
+    [
+     "#1a2027",
+     1.5
+    ],
+    [
+     "#3e4750",
+     1.4
+    ],
+    [
+     "#8a8789",
+     1.2
+    ],
+    [
+     "#e9e5e0",
+     0.9
+    ],
+    [
+     "#cebc85",
+     0.8
+    ],
+    [
+     "#fbfbfb",
+     0.1
+    ],
+    [
+     "#f5f5f6",
+     0.1
+    ],
+    [
+     "#f2f5f7",
+     0.0
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "home",
+   "url": "https://publicdomainreview.org/",
+   "status": 200,
+   "cookie": "refused",
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-home-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-home-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "JUST 6 DAYS LEFT OF OUR FUNDRAISER\nWe ne"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Alegreya, serif",
+     "size": "32px",
+     "weight": "700",
+     "lh": "36.8px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 232,
+     "text": ""
+    },
+    "h2": null,
+    "h3": null,
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 372,
+     "text": "In 1912, Rainer Maria Rilke travelled to",
+     "parentW": 387,
+     "chars": 390
+    },
+    "link": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "29.6px",
+     "weight": "700",
+     "lh": "34.04px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 318,
+     "text": "\u201cCan You Feel the Angel?\u201d: Rilke in Spai"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "32px",
+     "weight": "700",
+     "lh": "36.8px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 232,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Open Sans\", sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": ""
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 13383
+    },
+    "maxContainerW": 412,
+    "mainW": null,
+    "rootProps": {},
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://publicdomainreview.org/styles.165f67987770d64eaa93.css",
+     "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600|Alegreya:400,400i,500,500i,700,700i&display=swap",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/responsive_styles.1796336670.css"
+    ],
+    "elements": 831,
+    "computedTransitions": {
+     "0.4s | ease-in-out": 1,
+     "0.3s | ease": 152
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/loader.js",
+     "https://publicdomainreview.org/webpack-runtime-9fe9dcfba3f597a6d4bd.js",
+     "https://publicdomainreview.org/app-a1df3854799cdd4da45a.js",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/foxycart.jsonp.sidecart.with-jquery.min.1796336670.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "Alegreya",
+     "Open Sans"
+    ]
+   },
+   "inlineLen": 0,
+   "palette12": [
+    [
+     "#ffffff",
+     44.5
+    ],
+    [
+     "#f2f5f5",
+     24.1
+    ],
+    [
+     "#1e2427",
+     4.5
+    ],
+    [
+     "#b2ae97",
+     4.3
+    ],
+    [
+     "#5c4d3f",
+     4.2
+    ],
+    [
+     "#5a6f74",
+     4.0
+    ],
+    [
+     "#3b3126",
+     3.7
+    ],
+    [
+     "#3d4a48",
+     3.6
+    ],
+    [
+     "#cfd1cc",
+     3.3
+    ],
+    [
+     "#89827b",
+     3.3
+    ],
+    [
+     "#fbfbfb",
+     0.3
+    ],
+    [
+     "#f5f5f6",
+     0.1
+    ]
+   ]
+  },
+  {
+   "vp": "phone",
+   "label": "essay",
+   "url": "https://publicdomainreview.org/essay/bickering-buildings/",
+   "status": 200,
+   "shots": {
+    "first": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-essay-phone-first.png",
+    "full": "/tmp/claude-0/s/649138669794/scratchpad/web/shots/pdr-essay-phone-full.png"
+   },
+   "d": {
+    "body": {
+     "tag": "body",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 412,
+     "text": "JUST 6 DAYS LEFT OF OUR FUNDRAISER\nWe ne"
+    },
+    "bodyBgChain": {
+     "body": "rgba(0, 0, 0, 0)",
+     "html": "rgba(0, 0, 0, 0)"
+    },
+    "h1": {
+     "tag": "h1",
+     "font": "Alegreya, serif",
+     "size": "37px",
+     "weight": "700",
+     "lh": "42.55px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 387,
+     "text": "Bickering Buildings\nA Dialogue Between t"
+    },
+    "h2": null,
+    "h3": null,
+    "h4": null,
+    "h5": null,
+    "longestP": {
+     "tag": "p",
+     "font": "Alegreya, serif",
+     "size": "19.24px",
+     "weight": "400",
+     "lh": "31.746px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 387,
+     "text": "Accordingly, three less indigenous struc",
+     "parentW": 387,
+     "chars": 995
+    },
+    "link": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "17.76px",
+     "weight": "500",
+     "lh": "20.424px",
+     "ls": "normal",
+     "color": "rgb(29, 39, 49)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 133,
+     "text": "Nikos Magouliotis"
+    },
+    "navLink": {
+     "tag": "a",
+     "font": "Alegreya, serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 238)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 232,
+     "text": ""
+    },
+    "button": {
+     "tag": "button",
+     "font": "\"Open Sans\", sans-serif",
+     "size": "16px",
+     "weight": "400",
+     "lh": "18.4px",
+     "ls": "normal",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "w": 0,
+     "text": ""
+    },
+    "win": {
+     "w": 412,
+     "h": 915,
+     "scrollW": 412,
+     "scrollH": 40263
+    },
+    "maxContainerW": 412,
+    "mainW": null,
+    "rootProps": {},
+    "sheetsBlocked": 2,
+    "sheetHrefs": [
+     "https://publicdomainreview.org/styles.165f67987770d64eaa93.css",
+     "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600|Alegreya:400,400i,500,500i,700,700i&display=swap",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/responsive_styles.1796336670.css"
+    ],
+    "elements": 1847,
+    "computedTransitions": {
+     "0.4s | ease-in-out": 1,
+     "0.3s | ease": 297,
+     "0.1s | ease": 2,
+     "0.2s | ease": 1
+    },
+    "computedAnimations": {},
+    "vtn": 1,
+    "scripts": [
+     "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/loader.js",
+     "https://publicdomainreview.org/webpack-runtime-9fe9dcfba3f597a6d4bd.js",
+     "https://publicdomainreview.org/app-a1df3854799cdd4da45a.js",
+     "https://cdn.foxycart.com/checkout.publicdomainreview.org/foxycart.jsonp.sidecart.with-jquery.min.1796336670.js"
+    ],
+    "globals": [],
+    "hasStartVT": true,
+    "fonts": [
+     "Alegreya",
+     "Open Sans"
+    ]
+   },
+   "inlineLen": 0,
+   "palette12": [
+    [
+     "#ffffff",
+     63.4
+    ],
+    [
+     "#f2f5f5",
+     23.7
+    ],
+    [
+     "#e0d7cb",
+     2.9
+    ],
+    [
+     "#1d2731",
+     2.5
+    ],
+    [
+     "#e9e8e4",
+     1.6
+    ],
+    [
+     "#858d93",
+     1.6
+    ],
+    [
+     "#cac1a4",
+     1.5
+    ],
+    [
+     "#50585f",
+     1.4
+    ],
+    [
+     "#29323b",
+     0.7
+    ],
+    [
+     "#fbfbfb",
+     0.4
+    ],
+    [
+     "#f5f5f6",
+     0.2
+    ],
+    [
+     "#080808",
+     0.1
+    ]
+   ]
+  }
+ ],
+ "cssStats": {
+  "bytes": 920410,
+  "cubicBezier": [
+   [
+    "cubic-bezier(0.785, 0.135, 0.15, 0.86)",
+    3
+   ],
+   [
+    "cubic-bezier(0.2, 0, 0.4, 0.9)",
+    2
+   ],
+   [
+    "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+    1
+   ],
+   [
+    "cubic-bezier(0.17, 0.17, 0.32, 1)",
+    1
+   ],
+   [
+    "cubic-bezier(0.41, 0, 0.49, 1)",
+    1
+   ],
+   [
+    "cubic-bezier(0.29, 0, 0.26, 1)",
+    1
+   ],
+   [
+    "cubic-bezier(1, 0, 0.78, 1)",
+    1
+   ]
+  ],
+  "linearFn": 0,
+  "transitionDur": [
+   [
+    ".3s",
+    238
+   ],
+   [
+    "0.2s",
+    152
+   ],
+   [
+    ".1s",
+    19
+   ],
+   [
+    "0.1s",
+    19
+   ],
+   [
+    "0.5s",
+    14
+   ],
+   [
+    "0.6s",
+    11
+   ],
+   [
+    "0.4s",
+    11
+   ],
+   [
+    "0.3s",
+    10
+   ],
+   [
+    "0.15s",
+    9
+   ],
+   [
+    "0.25s",
+    3
+   ],
+   [
+    ".5s",
+    1
+   ],
+   [
+    ".25s",
+    1
+   ],
+   [
+    ".2s",
+    1
+   ]
+  ],
+  "animationDur": [
+   [
+    "0.2s",
+    15
+   ],
+   [
+    "0.1s",
+    6
+   ],
+   [
+    "1.4s",
+    5
+   ],
+   [
+    "1s",
+    4
+   ],
+   [
+    "2s",
+    3
+   ],
+   [
+    "2.06s",
+    3
+   ],
+   [
+    "1.5s",
+    1
+   ]
+  ],
+  "viewTransitionAt": 0,
+  "vtName": 0,
+  "vtPseudo": 0,
+  "reducedMotion": 4,
+  "clampFont": [],
+  "maxWidths": [
+   [
+    "640px",
+    66
+   ],
+   [
+    "960px",
+    37
+   ],
+   [
+    "480px",
+    22
+   ],
+   [
+    "767px",
+    19
+   ],
+   [
+    "840px",
+    14
+   ],
+   [
+    "800px",
+    14
+   ],
+   [
+    "440px",
+    11
+   ],
+   [
+    "991px",
+    11
+   ],
+   [
+    "400px",
+    10
+   ],
+   [
+    "1080px",
+    9
+   ],
+   [
+    "880px",
+    8
+   ],
+   [
+    "1220px",
+    8
+   ]
+  ]
+ },
+ "cssFiles": [
+  "https://publicdomainreview.org/styles.165f67987770d64eaa93.css",
+  "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600|Alegreya:400,400i,500,500i,700,700i&display=swap",
+  "https://cdn.foxycart.com/checkout.publicdomainreview.org/responsive_styles.1796336670.css",
+  "inline:home:desk",
+  "inline:essay:desk",
+  "inline:home:phone",
+  "inline:essay:phone"
+ ]
+}

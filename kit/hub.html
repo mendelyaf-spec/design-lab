@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design lab</title>
+<link rel="stylesheet" href="palettes.css">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<main class="lab-hub">
+  <h1 class="display">Design lab</h1>
+  <p class="reading quiet" style="margin-top:12px;max-width:38em" id="intro">Each page below proposes one change, with its options side by
+    side. Press an option in the dark strip at the top; the address keeps your choice, so a link shows exactly what you saw.
+    "Why" shows the research behind each option and the rules it passes and fails.</p>
+  <div class="cards" id="cards"></div>
+</main>
+<script src="lab.js"></script>
+<script>
+/* A project copies this file to lab/index.html and lists its own pages here.
+   state: "proposed" | "chosen: B" | "built" | "today" (pictures of how it is now). */
+const PAGES = [
+  { href: "example.html", title: "Opening a source", note: "Three ways a quoted source can open without losing the reader's place: beside, over, or today's notes at the end.", state: "example" },
+];
+Lab.page({ title: "Design lab", hub: "hub.html" });
+const box = document.getElementById("cards");
+PAGES.forEach((p) => box.append(Lab.h("a", { class: "card", href: p.href },
+  Lab.h("div", { class: "head", text: p.title }),
+  Lab.h("p", { class: "small", style: "margin-top:6px", text: p.note }),
+  Lab.h("span", { class: "state" + (/^chosen|^built/.test(p.state) ? " chosen" : ""), text: p.state }))));
+</script>
+</body>
+</html>

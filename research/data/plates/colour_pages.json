@@ -1,0 +1,3494 @@
+[
+{
+"book": "b1",
+"page": 1,
+"share": 0.9383,
+"nonpaper": 0.99
+},
+{
+"book": "b1",
+"page": 5,
+"share": 0.2845,
+"nonpaper": 0.412
+},
+{
+"book": "b1",
+"page": 25,
+"share": 0.0906,
+"nonpaper": 0.405
+},
+{
+"book": "b1",
+"page": 37,
+"share": 0.0427,
+"nonpaper": 0.314
+},
+{
+"book": "b1",
+"page": 48,
+"share": 0.2452,
+"nonpaper": 0.471
+},
+{
+"book": "b1",
+"page": 49,
+"share": 0.3961,
+"nonpaper": 0.516
+},
+{
+"book": "b1",
+"page": 54,
+"share": 0.0452,
+"nonpaper": 0.262
+},
+{
+"book": "b1",
+"page": 55,
+"share": 0.3118,
+"nonpaper": 0.459
+},
+{
+"book": "b1",
+"page": 56,
+"share": 0.0914,
+"nonpaper": 0.491
+},
+{
+"book": "b1",
+"page": 58,
+"share": 0.1168,
+"nonpaper": 0.338
+},
+{
+"book": "b1",
+"page": 60,
+"share": 0.1055,
+"nonpaper": 0.382
+},
+{
+"book": "b1",
+"page": 61,
+"share": 0.0564,
+"nonpaper": 0.298
+},
+{
+"book": "b1",
+"page": 62,
+"share": 0.0496,
+"nonpaper": 0.471
+},
+{
+"book": "b1",
+"page": 63,
+"share": 0.1503,
+"nonpaper": 0.269
+},
+{
+"book": "b1",
+"page": 64,
+"share": 0.0833,
+"nonpaper": 0.212
+},
+{
+"book": "b1",
+"page": 67,
+"share": 0.1451,
+"nonpaper": 0.389
+},
+{
+"book": "b1",
+"page": 68,
+"share": 0.0958,
+"nonpaper": 0.289
+},
+{
+"book": "b1",
+"page": 83,
+"share": 0.0658,
+"nonpaper": 0.31
+},
+{
+"book": "b1",
+"page": 89,
+"share": 0.0646,
+"nonpaper": 0.195
+},
+{
+"book": "b1",
+"page": 108,
+"share": 0.0381,
+"nonpaper": 0.324
+},
+{
+"book": "b1",
+"page": 131,
+"share": 0.1319,
+"nonpaper": 0.349
+},
+{
+"book": "b1",
+"page": 132,
+"share": 0.0605,
+"nonpaper": 0.191
+},
+{
+"book": "b1",
+"page": 134,
+"share": 0.2324,
+"nonpaper": 0.406
+},
+{
+"book": "b1",
+"page": 163,
+"share": 0.0666,
+"nonpaper": 0.315
+},
+{
+"book": "b1",
+"page": 167,
+"share": 0.3939,
+"nonpaper": 0.602
+},
+{
+"book": "b1",
+"page": 168,
+"share": 0.089,
+"nonpaper": 0.315
+},
+{
+"book": "b1",
+"page": 172,
+"share": 0.1881,
+"nonpaper": 0.283
+},
+{
+"book": "b1",
+"page": 174,
+"share": 0.1006,
+"nonpaper": 0.3
+},
+{
+"book": "b1",
+"page": 177,
+"share": 0.1563,
+"nonpaper": 0.443
+},
+{
+"book": "b1",
+"page": 179,
+"share": 0.2698,
+"nonpaper": 0.337
+},
+{
+"book": "b1",
+"page": 182,
+"share": 0.0611,
+"nonpaper": 0.456
+},
+{
+"book": "b1",
+"page": 186,
+"share": 0.2207,
+"nonpaper": 0.286
+},
+{
+"book": "b1",
+"page": 190,
+"share": 0.056,
+"nonpaper": 0.286
+},
+{
+"book": "b1",
+"page": 192,
+"share": 0.0701,
+"nonpaper": 0.204
+},
+{
+"book": "b1",
+"page": 196,
+"share": 0.2524,
+"nonpaper": 0.403
+},
+{
+"book": "b1",
+"page": 202,
+"share": 0.0866,
+"nonpaper": 0.302
+},
+{
+"book": "b1",
+"page": 207,
+"share": 0.2206,
+"nonpaper": 0.281
+},
+{
+"book": "b1",
+"page": 208,
+"share": 0.0427,
+"nonpaper": 0.236
+},
+{
+"book": "b1",
+"page": 213,
+"share": 0.3215,
+"nonpaper": 0.424
+},
+{
+"book": "b1",
+"page": 227,
+"share": 0.1379,
+"nonpaper": 0.301
+},
+{
+"book": "b1",
+"page": 233,
+"share": 0.0548,
+"nonpaper": 0.356
+},
+{
+"book": "b1",
+"page": 249,
+"share": 0.1276,
+"nonpaper": 0.335
+},
+{
+"book": "b1",
+"page": 283,
+"share": 0.0369,
+"nonpaper": 0.325
+},
+{
+"book": "b1",
+"page": 288,
+"share": 0.0672,
+"nonpaper": 0.139
+},
+{
+"book": "b1",
+"page": 301,
+"share": 0.0364,
+"nonpaper": 0.33
+},
+{
+"book": "b1",
+"page": 315,
+"share": 0.0838,
+"nonpaper": 0.303
+},
+{
+"book": "b1",
+"page": 316,
+"share": 0.0682,
+"nonpaper": 0.36
+},
+{
+"book": "b1",
+"page": 332,
+"share": 0.1028,
+"nonpaper": 0.339
+},
+{
+"book": "b1",
+"page": 338,
+"share": 0.1411,
+"nonpaper": 0.28
+},
+{
+"book": "b1",
+"page": 341,
+"share": 0.1782,
+"nonpaper": 0.547
+},
+{
+"book": "b1",
+"page": 359,
+"share": 0.1375,
+"nonpaper": 0.26
+},
+{
+"book": "b1",
+"page": 360,
+"share": 0.2157,
+"nonpaper": 0.339
+},
+{
+"book": "b1",
+"page": 361,
+"share": 0.0434,
+"nonpaper": 0.355
+},
+{
+"book": "b1",
+"page": 362,
+"share": 0.211,
+"nonpaper": 0.346
+},
+{
+"book": "b1",
+"page": 393,
+"share": 0.0729,
+"nonpaper": 0.568
+},
+{
+"book": "b1",
+"page": 395,
+"share": 0.5368,
+"nonpaper": 0.585
+},
+{
+"book": "b1",
+"page": 397,
+"share": 0.0509,
+"nonpaper": 0.479
+},
+{
+"book": "b1",
+"page": 409,
+"share": 0.1359,
+"nonpaper": 0.274
+},
+{
+"book": "b1",
+"page": 413,
+"share": 0.0822,
+"nonpaper": 0.247
+},
+{
+"book": "b1",
+"page": 421,
+"share": 0.0794,
+"nonpaper": 0.267
+},
+{
+"book": "b1",
+"page": 422,
+"share": 0.1145,
+"nonpaper": 0.311
+},
+{
+"book": "b1",
+"page": 423,
+"share": 0.1601,
+"nonpaper": 0.289
+},
+{
+"book": "b1",
+"page": 426,
+"share": 0.0844,
+"nonpaper": 0.427
+},
+{
+"book": "b1",
+"page": 428,
+"share": 0.195,
+"nonpaper": 0.295
+},
+{
+"book": "b1",
+"page": 433,
+"share": 0.0312,
+"nonpaper": 0.368
+},
+{
+"book": "b1",
+"page": 436,
+"share": 0.0973,
+"nonpaper": 0.289
+},
+{
+"book": "b1",
+"page": 447,
+"share": 0.0735,
+"nonpaper": 0.578
+},
+{
+"book": "b1",
+"page": 451,
+"share": 0.0931,
+"nonpaper": 0.252
+},
+{
+"book": "b1",
+"page": 491,
+"share": 0.9267,
+"nonpaper": 0.983
+},
+{
+"book": "b2",
+"page": 1,
+"share": 0.9263,
+"nonpaper": 0.966
+},
+{
+"book": "b2",
+"page": 6,
+"share": 0.328,
+"nonpaper": 0.468
+},
+{
+"book": "b2",
+"page": 17,
+"share": 0.0845,
+"nonpaper": 0.394
+},
+{
+"book": "b2",
+"page": 19,
+"share": 0.1307,
+"nonpaper": 0.298
+},
+{
+"book": "b2",
+"page": 26,
+"share": 0.0452,
+"nonpaper": 0.223
+},
+{
+"book": "b2",
+"page": 27,
+"share": 0.0302,
+"nonpaper": 0.342
+},
+{
+"book": "b2",
+"page": 54,
+"share": 0.0765,
+"nonpaper": 0.185
+},
+{
+"book": "b2",
+"page": 61,
+"share": 0.0385,
+"nonpaper": 0.155
+},
+{
+"book": "b2",
+"page": 95,
+"share": 0.3151,
+"nonpaper": 0.437
+},
+{
+"book": "b2",
+"page": 96,
+"share": 0.0467,
+"nonpaper": 0.226
+},
+{
+"book": "b2",
+"page": 100,
+"share": 0.0509,
+"nonpaper": 0.256
+},
+{
+"book": "b2",
+"page": 101,
+"share": 0.332,
+"nonpaper": 0.587
+},
+{
+"book": "b2",
+"page": 111,
+"share": 0.2708,
+"nonpaper": 0.577
+},
+{
+"book": "b2",
+"page": 133,
+"share": 0.1173,
+"nonpaper": 0.366
+},
+{
+"book": "b2",
+"page": 139,
+"share": 0.0525,
+"nonpaper": 0.372
+},
+{
+"book": "b2",
+"page": 141,
+"share": 0.0771,
+"nonpaper": 0.586
+},
+{
+"book": "b2",
+"page": 147,
+"share": 0.0357,
+"nonpaper": 0.256
+},
+{
+"book": "b2",
+"page": 161,
+"share": 0.0358,
+"nonpaper": 0.439
+},
+{
+"book": "b2",
+"page": 162,
+"share": 0.0871,
+"nonpaper": 0.27
+},
+{
+"book": "b2",
+"page": 164,
+"share": 0.0711,
+"nonpaper": 0.288
+},
+{
+"book": "b2",
+"page": 165,
+"share": 0.0594,
+"nonpaper": 0.314
+},
+{
+"book": "b2",
+"page": 172,
+"share": 0.0487,
+"nonpaper": 0.15
+},
+{
+"book": "b2",
+"page": 176,
+"share": 0.0567,
+"nonpaper": 0.562
+},
+{
+"book": "b2",
+"page": 179,
+"share": 0.038,
+"nonpaper": 0.384
+},
+{
+"book": "b2",
+"page": 180,
+"share": 0.0907,
+"nonpaper": 0.404
+},
+{
+"book": "b2",
+"page": 181,
+"share": 0.0331,
+"nonpaper": 0.364
+},
+{
+"book": "b2",
+"page": 186,
+"share": 0.0338,
+"nonpaper": 0.27
+},
+{
+"book": "b2",
+"page": 187,
+"share": 0.2198,
+"nonpaper": 0.409
+},
+{
+"book": "b2",
+"page": 188,
+"share": 0.2161,
+"nonpaper": 0.608
+},
+{
+"book": "b2",
+"page": 189,
+"share": 0.13,
+"nonpaper": 0.561
+},
+{
+"book": "b2",
+"page": 201,
+"share": 0.069,
+"nonpaper": 0.321
+},
+{
+"book": "b2",
+"page": 204,
+"share": 0.0715,
+"nonpaper": 0.23
+},
+{
+"book": "b2",
+"page": 213,
+"share": 0.1297,
+"nonpaper": 0.317
+},
+{
+"book": "b2",
+"page": 214,
+"share": 0.0411,
+"nonpaper": 0.184
+},
+{
+"book": "b2",
+"page": 225,
+"share": 0.0468,
+"nonpaper": 0.39
+},
+{
+"book": "b2",
+"page": 226,
+"share": 0.106,
+"nonpaper": 0.183
+},
+{
+"book": "b2",
+"page": 228,
+"share": 0.3612,
+"nonpaper": 0.585
+},
+{
+"book": "b2",
+"page": 229,
+"share": 0.3589,
+"nonpaper": 0.586
+},
+{
+"book": "b2",
+"page": 241,
+"share": 0.1075,
+"nonpaper": 0.459
+},
+{
+"book": "b2",
+"page": 242,
+"share": 0.1842,
+"nonpaper": 0.49
+},
+{
+"book": "b2",
+"page": 243,
+"share": 0.0935,
+"nonpaper": 0.287
+},
+{
+"book": "b2",
+"page": 244,
+"share": 0.042,
+"nonpaper": 0.294
+},
+{
+"book": "b2",
+"page": 251,
+"share": 0.1774,
+"nonpaper": 0.277
+},
+{
+"book": "b2",
+"page": 258,
+"share": 0.033,
+"nonpaper": 0.207
+},
+{
+"book": "b2",
+"page": 259,
+"share": 0.1101,
+"nonpaper": 0.343
+},
+{
+"book": "b2",
+"page": 262,
+"share": 0.0725,
+"nonpaper": 0.335
+},
+{
+"book": "b2",
+"page": 263,
+"share": 0.0777,
+"nonpaper": 0.326
+},
+{
+"book": "b2",
+"page": 264,
+"share": 0.0958,
+"nonpaper": 0.38
+},
+{
+"book": "b2",
+"page": 280,
+"share": 0.0604,
+"nonpaper": 0.327
+},
+{
+"book": "b2",
+"page": 281,
+"share": 0.0338,
+"nonpaper": 0.305
+},
+{
+"book": "b2",
+"page": 306,
+"share": 0.245,
+"nonpaper": 0.508
+},
+{
+"book": "b2",
+"page": 307,
+"share": 0.1207,
+"nonpaper": 0.586
+},
+{
+"book": "b2",
+"page": 309,
+"share": 0.0407,
+"nonpaper": 0.264
+},
+{
+"book": "b2",
+"page": 310,
+"share": 0.0741,
+"nonpaper": 0.389
+},
+{
+"book": "b2",
+"page": 311,
+"share": 0.2277,
+"nonpaper": 0.536
+},
+{
+"book": "b2",
+"page": 315,
+"share": 0.129,
+"nonpaper": 0.46
+},
+{
+"book": "b2",
+"page": 333,
+"share": 0.0707,
+"nonpaper": 0.238
+},
+{
+"book": "b2",
+"page": 346,
+"share": 0.1446,
+"nonpaper": 0.335
+},
+{
+"book": "b2",
+"page": 353,
+"share": 0.0544,
+"nonpaper": 0.32
+},
+{
+"book": "b2",
+"page": 357,
+"share": 0.0587,
+"nonpaper": 0.264
+},
+{
+"book": "b2",
+"page": 358,
+"share": 0.0454,
+"nonpaper": 0.242
+},
+{
+"book": "b2",
+"page": 376,
+"share": 0.1741,
+"nonpaper": 0.317
+},
+{
+"book": "b2",
+"page": 382,
+"share": 0.035,
+"nonpaper": 0.203
+},
+{
+"book": "b2",
+"page": 394,
+"share": 0.1163,
+"nonpaper": 0.256
+},
+{
+"book": "b2",
+"page": 401,
+"share": 0.1021,
+"nonpaper": 0.409
+},
+{
+"book": "b2",
+"page": 402,
+"share": 0.0486,
+"nonpaper": 0.322
+},
+{
+"book": "b2",
+"page": 407,
+"share": 0.1378,
+"nonpaper": 0.329
+},
+{
+"book": "b2",
+"page": 410,
+"share": 0.1387,
+"nonpaper": 0.316
+},
+{
+"book": "b2",
+"page": 418,
+"share": 0.0923,
+"nonpaper": 0.223
+},
+{
+"book": "b2",
+"page": 419,
+"share": 0.0777,
+"nonpaper": 0.314
+},
+{
+"book": "b2",
+"page": 422,
+"share": 0.1274,
+"nonpaper": 0.312
+},
+{
+"book": "b2",
+"page": 424,
+"share": 0.2466,
+"nonpaper": 0.353
+},
+{
+"book": "b2",
+"page": 425,
+"share": 0.1601,
+"nonpaper": 0.578
+},
+{
+"book": "b2",
+"page": 426,
+"share": 0.2095,
+"nonpaper": 0.331
+},
+{
+"book": "b2",
+"page": 430,
+"share": 0.1721,
+"nonpaper": 0.31
+},
+{
+"book": "b2",
+"page": 431,
+"share": 0.2162,
+"nonpaper": 0.425
+},
+{
+"book": "b2",
+"page": 433,
+"share": 0.0318,
+"nonpaper": 0.4
+},
+{
+"book": "b2",
+"page": 444,
+"share": 0.108,
+"nonpaper": 0.319
+},
+{
+"book": "b2",
+"page": 445,
+"share": 0.0843,
+"nonpaper": 0.238
+},
+{
+"book": "b2",
+"page": 446,
+"share": 0.0331,
+"nonpaper": 0.253
+},
+{
+"book": "b2",
+"page": 449,
+"share": 0.0752,
+"nonpaper": 0.248
+},
+{
+"book": "b2",
+"page": 458,
+"share": 0.0549,
+"nonpaper": 0.284
+},
+{
+"book": "b2",
+"page": 459,
+"share": 0.0925,
+"nonpaper": 0.321
+},
+{
+"book": "b2",
+"page": 460,
+"share": 0.0352,
+"nonpaper": 0.221
+},
+{
+"book": "b2",
+"page": 461,
+"share": 0.1119,
+"nonpaper": 0.377
+},
+{
+"book": "b2",
+"page": 464,
+"share": 0.0742,
+"nonpaper": 0.257
+},
+{
+"book": "b2",
+"page": 474,
+"share": 0.0453,
+"nonpaper": 0.149
+},
+{
+"book": "b2",
+"page": 477,
+"share": 0.0656,
+"nonpaper": 0.336
+},
+{
+"book": "b2",
+"page": 478,
+"share": 0.1181,
+"nonpaper": 0.243
+},
+{
+"book": "b2",
+"page": 485,
+"share": 0.0797,
+"nonpaper": 0.269
+},
+{
+"book": "b2",
+"page": 493,
+"share": 0.0739,
+"nonpaper": 0.324
+},
+{
+"book": "b2",
+"page": 498,
+"share": 0.0914,
+"nonpaper": 0.311
+},
+{
+"book": "b2",
+"page": 506,
+"share": 0.1499,
+"nonpaper": 0.221
+},
+{
+"book": "b2",
+"page": 510,
+"share": 0.1285,
+"nonpaper": 0.316
+},
+{
+"book": "b2",
+"page": 586,
+"share": 0.1511,
+"nonpaper": 0.353
+},
+{
+"book": "b2",
+"page": 593,
+"share": 0.0486,
+"nonpaper": 0.287
+},
+{
+"book": "b2",
+"page": 603,
+"share": 0.0343,
+"nonpaper": 0.273
+},
+{
+"book": "b2",
+"page": 604,
+"share": 0.124,
+"nonpaper": 0.409
+},
+{
+"book": "b2",
+"page": 611,
+"share": 0.0458,
+"nonpaper": 0.313
+},
+{
+"book": "b2",
+"page": 617,
+"share": 0.0426,
+"nonpaper": 0.341
+},
+{
+"book": "b2",
+"page": 618,
+"share": 0.0419,
+"nonpaper": 0.187
+},
+{
+"book": "b2",
+"page": 619,
+"share": 0.2165,
+"nonpaper": 0.524
+},
+{
+"book": "b2",
+"page": 620,
+"share": 0.0364,
+"nonpaper": 0.35
+},
+{
+"book": "b2",
+"page": 621,
+"share": 0.0562,
+"nonpaper": 0.298
+},
+{
+"book": "b2",
+"page": 623,
+"share": 0.0725,
+"nonpaper": 0.425
+},
+{
+"book": "b2",
+"page": 629,
+"share": 0.0525,
+"nonpaper": 0.33
+},
+{
+"book": "b2",
+"page": 631,
+"share": 0.1733,
+"nonpaper": 0.465
+},
+{
+"book": "b2",
+"page": 632,
+"share": 0.0537,
+"nonpaper": 0.27
+},
+{
+"book": "b2",
+"page": 633,
+"share": 0.0517,
+"nonpaper": 0.145
+},
+{
+"book": "b2",
+"page": 634,
+"share": 0.0649,
+"nonpaper": 0.517
+},
+{
+"book": "b2",
+"page": 635,
+"share": 0.0388,
+"nonpaper": 0.228
+},
+{
+"book": "b2",
+"page": 638,
+"share": 0.0384,
+"nonpaper": 0.358
+},
+{
+"book": "b2",
+"page": 642,
+"share": 0.0408,
+"nonpaper": 0.299
+},
+{
+"book": "b2",
+"page": 644,
+"share": 0.0705,
+"nonpaper": 0.222
+},
+{
+"book": "b2",
+"page": 645,
+"share": 0.2593,
+"nonpaper": 0.54
+},
+{
+"book": "b2",
+"page": 646,
+"share": 0.1567,
+"nonpaper": 0.357
+},
+{
+"book": "b2",
+"page": 647,
+"share": 0.1097,
+"nonpaper": 0.344
+},
+{
+"book": "b2",
+"page": 648,
+"share": 0.0789,
+"nonpaper": 0.546
+},
+{
+"book": "b2",
+"page": 650,
+"share": 0.0709,
+"nonpaper": 0.639
+},
+{
+"book": "b2",
+"page": 651,
+"share": 0.0491,
+"nonpaper": 0.599
+},
+{
+"book": "b2",
+"page": 658,
+"share": 0.9324,
+"nonpaper": 0.984
+},
+{
+"book": "b3",
+"page": 1,
+"share": 0.9684,
+"nonpaper": 0.998
+},
+{
+"book": "b3",
+"page": 6,
+"share": 0.0336,
+"nonpaper": 0.537
+},
+{
+"book": "b3",
+"page": 24,
+"share": 0.0728,
+"nonpaper": 0.344
+},
+{
+"book": "b3",
+"page": 25,
+"share": 0.0676,
+"nonpaper": 0.176
+},
+{
+"book": "b3",
+"page": 27,
+"share": 0.0335,
+"nonpaper": 0.298
+},
+{
+"book": "b3",
+"page": 30,
+"share": 0.3183,
+"nonpaper": 0.494
+},
+{
+"book": "b3",
+"page": 31,
+"share": 0.2405,
+"nonpaper": 0.419
+},
+{
+"book": "b3",
+"page": 33,
+"share": 0.0837,
+"nonpaper": 0.448
+},
+{
+"book": "b3",
+"page": 53,
+"share": 0.2451,
+"nonpaper": 0.42
+},
+{
+"book": "b3",
+"page": 60,
+"share": 0.0798,
+"nonpaper": 0.477
+},
+{
+"book": "b3",
+"page": 66,
+"share": 0.0611,
+"nonpaper": 0.302
+},
+{
+"book": "b3",
+"page": 67,
+"share": 0.1719,
+"nonpaper": 0.484
+},
+{
+"book": "b3",
+"page": 68,
+"share": 0.0919,
+"nonpaper": 0.536
+},
+{
+"book": "b3",
+"page": 71,
+"share": 0.1782,
+"nonpaper": 0.451
+},
+{
+"book": "b3",
+"page": 72,
+"share": 0.1675,
+"nonpaper": 0.522
+},
+{
+"book": "b3",
+"page": 74,
+"share": 0.0867,
+"nonpaper": 0.314
+},
+{
+"book": "b3",
+"page": 75,
+"share": 0.1083,
+"nonpaper": 0.207
+},
+{
+"book": "b3",
+"page": 76,
+"share": 0.1085,
+"nonpaper": 0.34
+},
+{
+"book": "b3",
+"page": 77,
+"share": 0.3141,
+"nonpaper": 0.421
+},
+{
+"book": "b3",
+"page": 78,
+"share": 0.1431,
+"nonpaper": 0.294
+},
+{
+"book": "b3",
+"page": 80,
+"share": 0.1482,
+"nonpaper": 0.355
+},
+{
+"book": "b3",
+"page": 87,
+"share": 0.3066,
+"nonpaper": 0.412
+},
+{
+"book": "b3",
+"page": 92,
+"share": 0.0964,
+"nonpaper": 0.279
+},
+{
+"book": "b3",
+"page": 95,
+"share": 0.0941,
+"nonpaper": 0.289
+},
+{
+"book": "b3",
+"page": 96,
+"share": 0.1475,
+"nonpaper": 0.483
+},
+{
+"book": "b3",
+"page": 100,
+"share": 0.0959,
+"nonpaper": 0.301
+},
+{
+"book": "b3",
+"page": 101,
+"share": 0.3419,
+"nonpaper": 0.626
+},
+{
+"book": "b3",
+"page": 106,
+"share": 0.0834,
+"nonpaper": 0.277
+},
+{
+"book": "b3",
+"page": 110,
+"share": 0.0673,
+"nonpaper": 0.193
+},
+{
+"book": "b3",
+"page": 111,
+"share": 0.0975,
+"nonpaper": 0.296
+},
+{
+"book": "b3",
+"page": 114,
+"share": 0.0301,
+"nonpaper": 0.591
+},
+{
+"book": "b3",
+"page": 118,
+"share": 0.0662,
+"nonpaper": 0.452
+},
+{
+"book": "b3",
+"page": 120,
+"share": 0.4377,
+"nonpaper": 0.597
+},
+{
+"book": "b3",
+"page": 121,
+"share": 0.1802,
+"nonpaper": 0.38
+},
+{
+"book": "b3",
+"page": 122,
+"share": 0.186,
+"nonpaper": 0.582
+},
+{
+"book": "b3",
+"page": 123,
+"share": 0.1282,
+"nonpaper": 0.395
+},
+{
+"book": "b3",
+"page": 126,
+"share": 0.1198,
+"nonpaper": 0.629
+},
+{
+"book": "b3",
+"page": 127,
+"share": 0.0981,
+"nonpaper": 0.504
+},
+{
+"book": "b3",
+"page": 129,
+"share": 0.0696,
+"nonpaper": 0.223
+},
+{
+"book": "b3",
+"page": 135,
+"share": 0.0623,
+"nonpaper": 0.293
+},
+{
+"book": "b3",
+"page": 138,
+"share": 0.248,
+"nonpaper": 0.59
+},
+{
+"book": "b3",
+"page": 139,
+"share": 0.1954,
+"nonpaper": 0.593
+},
+{
+"book": "b3",
+"page": 140,
+"share": 0.2679,
+"nonpaper": 0.617
+},
+{
+"book": "b3",
+"page": 162,
+"share": 0.1581,
+"nonpaper": 0.488
+},
+{
+"book": "b3",
+"page": 164,
+"share": 0.187,
+"nonpaper": 0.399
+},
+{
+"book": "b3",
+"page": 168,
+"share": 0.0421,
+"nonpaper": 0.232
+},
+{
+"book": "b3",
+"page": 178,
+"share": 0.2296,
+"nonpaper": 0.602
+},
+{
+"book": "b3",
+"page": 179,
+"share": 0.2031,
+"nonpaper": 0.64
+},
+{
+"book": "b3",
+"page": 180,
+"share": 0.2608,
+"nonpaper": 0.536
+},
+{
+"book": "b3",
+"page": 181,
+"share": 0.0961,
+"nonpaper": 0.418
+},
+{
+"book": "b3",
+"page": 185,
+"share": 0.056,
+"nonpaper": 0.291
+},
+{
+"book": "b3",
+"page": 193,
+"share": 0.1408,
+"nonpaper": 0.284
+},
+{
+"book": "b3",
+"page": 194,
+"share": 0.2747,
+"nonpaper": 0.494
+},
+{
+"book": "b3",
+"page": 195,
+"share": 0.232,
+"nonpaper": 0.49
+},
+{
+"book": "b3",
+"page": 199,
+"share": 0.104,
+"nonpaper": 0.199
+},
+{
+"book": "b3",
+"page": 202,
+"share": 0.0581,
+"nonpaper": 0.286
+},
+{
+"book": "b3",
+"page": 203,
+"share": 0.0365,
+"nonpaper": 0.293
+},
+{
+"book": "b3",
+"page": 213,
+"share": 0.0703,
+"nonpaper": 0.369
+},
+{
+"book": "b3",
+"page": 216,
+"share": 0.2157,
+"nonpaper": 0.517
+},
+{
+"book": "b3",
+"page": 217,
+"share": 0.03,
+"nonpaper": 0.304
+},
+{
+"book": "b3",
+"page": 220,
+"share": 0.0481,
+"nonpaper": 0.716
+},
+{
+"book": "b3",
+"page": 224,
+"share": 0.0364,
+"nonpaper": 0.626
+},
+{
+"book": "b3",
+"page": 225,
+"share": 0.2944,
+"nonpaper": 0.591
+},
+{
+"book": "b3",
+"page": 236,
+"share": 0.2436,
+"nonpaper": 0.6
+},
+{
+"book": "b3",
+"page": 238,
+"share": 0.122,
+"nonpaper": 0.263
+},
+{
+"book": "b3",
+"page": 244,
+"share": 0.1139,
+"nonpaper": 0.272
+},
+{
+"book": "b3",
+"page": 246,
+"share": 0.1164,
+"nonpaper": 0.374
+},
+{
+"book": "b3",
+"page": 247,
+"share": 0.1546,
+"nonpaper": 0.314
+},
+{
+"book": "b3",
+"page": 248,
+"share": 0.1171,
+"nonpaper": 0.329
+},
+{
+"book": "b3",
+"page": 257,
+"share": 0.059,
+"nonpaper": 0.33
+},
+{
+"book": "b3",
+"page": 261,
+"share": 0.1274,
+"nonpaper": 0.471
+},
+{
+"book": "b3",
+"page": 262,
+"share": 0.0422,
+"nonpaper": 0.336
+},
+{
+"book": "b3",
+"page": 263,
+"share": 0.1454,
+"nonpaper": 0.35
+},
+{
+"book": "b3",
+"page": 264,
+"share": 0.0609,
+"nonpaper": 0.37
+},
+{
+"book": "b3",
+"page": 265,
+"share": 0.1704,
+"nonpaper": 0.334
+},
+{
+"book": "b3",
+"page": 266,
+"share": 0.1588,
+"nonpaper": 0.449
+},
+{
+"book": "b3",
+"page": 267,
+"share": 0.0441,
+"nonpaper": 0.143
+},
+{
+"book": "b3",
+"page": 268,
+"share": 0.0487,
+"nonpaper": 0.313
+},
+{
+"book": "b3",
+"page": 269,
+"share": 0.0676,
+"nonpaper": 0.374
+},
+{
+"book": "b3",
+"page": 270,
+"share": 0.0316,
+"nonpaper": 0.303
+},
+{
+"book": "b3",
+"page": 271,
+"share": 0.068,
+"nonpaper": 0.433
+},
+{
+"book": "b3",
+"page": 272,
+"share": 0.0397,
+"nonpaper": 0.137
+},
+{
+"book": "b3",
+"page": 288,
+"share": 0.0784,
+"nonpaper": 0.204
+},
+{
+"book": "b3",
+"page": 296,
+"share": 0.041,
+"nonpaper": 0.301
+},
+{
+"book": "b3",
+"page": 297,
+"share": 0.0573,
+"nonpaper": 0.256
+},
+{
+"book": "b3",
+"page": 304,
+"share": 0.2205,
+"nonpaper": 0.369
+},
+{
+"book": "b3",
+"page": 305,
+"share": 0.1641,
+"nonpaper": 0.31
+},
+{
+"book": "b3",
+"page": 312,
+"share": 0.0906,
+"nonpaper": 0.25
+},
+{
+"book": "b3",
+"page": 314,
+"share": 0.0603,
+"nonpaper": 0.28
+},
+{
+"book": "b3",
+"page": 315,
+"share": 0.041,
+"nonpaper": 0.18
+},
+{
+"book": "b3",
+"page": 317,
+"share": 0.0353,
+"nonpaper": 0.217
+},
+{
+"book": "b3",
+"page": 318,
+"share": 0.03,
+"nonpaper": 0.12
+},
+{
+"book": "b3",
+"page": 321,
+"share": 0.2723,
+"nonpaper": 0.32
+},
+{
+"book": "b3",
+"page": 324,
+"share": 0.0923,
+"nonpaper": 0.291
+},
+{
+"book": "b3",
+"page": 336,
+"share": 0.0798,
+"nonpaper": 0.344
+},
+{
+"book": "b3",
+"page": 341,
+"share": 0.0597,
+"nonpaper": 0.288
+},
+{
+"book": "b3",
+"page": 352,
+"share": 0.1179,
+"nonpaper": 0.21
+},
+{
+"book": "b3",
+"page": 353,
+"share": 0.0712,
+"nonpaper": 0.232
+},
+{
+"book": "b3",
+"page": 355,
+"share": 0.0511,
+"nonpaper": 0.165
+},
+{
+"book": "b3",
+"page": 359,
+"share": 0.0591,
+"nonpaper": 0.141
+},
+{
+"book": "b3",
+"page": 361,
+"share": 0.1465,
+"nonpaper": 0.306
+},
+{
+"book": "b3",
+"page": 371,
+"share": 0.069,
+"nonpaper": 0.303
+},
+{
+"book": "b3",
+"page": 375,
+"share": 0.0382,
+"nonpaper": 0.261
+},
+{
+"book": "b3",
+"page": 380,
+"share": 0.0433,
+"nonpaper": 0.369
+},
+{
+"book": "b3",
+"page": 383,
+"share": 0.0601,
+"nonpaper": 0.287
+},
+{
+"book": "b3",
+"page": 385,
+"share": 0.0846,
+"nonpaper": 0.464
+},
+{
+"book": "b3",
+"page": 387,
+"share": 0.0674,
+"nonpaper": 0.337
+},
+{
+"book": "b3",
+"page": 389,
+"share": 0.133,
+"nonpaper": 0.282
+},
+{
+"book": "b3",
+"page": 390,
+"share": 0.0852,
+"nonpaper": 0.4
+},
+{
+"book": "b3",
+"page": 391,
+"share": 0.0478,
+"nonpaper": 0.321
+},
+{
+"book": "b3",
+"page": 392,
+"share": 0.0349,
+"nonpaper": 0.266
+},
+{
+"book": "b3",
+"page": 393,
+"share": 0.1029,
+"nonpaper": 0.329
+},
+{
+"book": "b3",
+"page": 394,
+"share": 0.107,
+"nonpaper": 0.369
+},
+{
+"book": "b3",
+"page": 401,
+"share": 0.0484,
+"nonpaper": 0.302
+},
+{
+"book": "b3",
+"page": 403,
+"share": 0.2429,
+"nonpaper": 0.437
+},
+{
+"book": "b3",
+"page": 405,
+"share": 0.4198,
+"nonpaper": 0.491
+},
+{
+"book": "b3",
+"page": 406,
+"share": 0.3222,
+"nonpaper": 0.494
+},
+{
+"book": "b3",
+"page": 413,
+"share": 0.0973,
+"nonpaper": 0.221
+},
+{
+"book": "b3",
+"page": 416,
+"share": 0.0329,
+"nonpaper": 0.183
+},
+{
+"book": "b3",
+"page": 422,
+"share": 0.0768,
+"nonpaper": 0.228
+},
+{
+"book": "b3",
+"page": 423,
+"share": 0.062,
+"nonpaper": 0.348
+},
+{
+"book": "b3",
+"page": 425,
+"share": 0.114,
+"nonpaper": 0.328
+},
+{
+"book": "b3",
+"page": 428,
+"share": 0.0952,
+"nonpaper": 0.265
+},
+{
+"book": "b3",
+"page": 429,
+"share": 0.2108,
+"nonpaper": 0.423
+},
+{
+"book": "b3",
+"page": 430,
+"share": 0.2247,
+"nonpaper": 0.53
+},
+{
+"book": "b3",
+"page": 431,
+"share": 0.1836,
+"nonpaper": 0.572
+},
+{
+"book": "b3",
+"page": 434,
+"share": 0.0804,
+"nonpaper": 0.329
+},
+{
+"book": "b3",
+"page": 435,
+"share": 0.058,
+"nonpaper": 0.315
+},
+{
+"book": "b3",
+"page": 437,
+"share": 0.1107,
+"nonpaper": 0.256
+},
+{
+"book": "b3",
+"page": 440,
+"share": 0.0841,
+"nonpaper": 0.301
+},
+{
+"book": "b3",
+"page": 442,
+"share": 0.2407,
+"nonpaper": 0.595
+},
+{
+"book": "b3",
+"page": 443,
+"share": 0.1416,
+"nonpaper": 0.584
+},
+{
+"book": "b3",
+"page": 444,
+"share": 0.0461,
+"nonpaper": 0.164
+},
+{
+"book": "b3",
+"page": 445,
+"share": 0.1914,
+"nonpaper": 0.609
+},
+{
+"book": "b3",
+"page": 446,
+"share": 0.1144,
+"nonpaper": 0.232
+},
+{
+"book": "b3",
+"page": 448,
+"share": 0.2448,
+"nonpaper": 0.674
+},
+{
+"book": "b3",
+"page": 450,
+"share": 0.2416,
+"nonpaper": 0.326
+},
+{
+"book": "b3",
+"page": 451,
+"share": 0.0935,
+"nonpaper": 0.201
+},
+{
+"book": "b3",
+"page": 452,
+"share": 0.4618,
+"nonpaper": 0.68
+},
+{
+"book": "b3",
+"page": 454,
+"share": 0.1288,
+"nonpaper": 0.332
+},
+{
+"book": "b3",
+"page": 455,
+"share": 0.1111,
+"nonpaper": 0.458
+},
+{
+"book": "b3",
+"page": 456,
+"share": 0.0769,
+"nonpaper": 0.419
+},
+{
+"book": "b3",
+"page": 457,
+"share": 0.1822,
+"nonpaper": 0.246
+},
+{
+"book": "b3",
+"page": 460,
+"share": 0.0536,
+"nonpaper": 0.304
+},
+{
+"book": "b3",
+"page": 469,
+"share": 0.0817,
+"nonpaper": 0.231
+},
+{
+"book": "b3",
+"page": 474,
+"share": 0.1742,
+"nonpaper": 0.414
+},
+{
+"book": "b3",
+"page": 475,
+"share": 0.4207,
+"nonpaper": 0.482
+},
+{
+"book": "b3",
+"page": 476,
+"share": 0.1034,
+"nonpaper": 0.379
+},
+{
+"book": "b3",
+"page": 478,
+"share": 0.0489,
+"nonpaper": 0.402
+},
+{
+"book": "b3",
+"page": 480,
+"share": 0.3012,
+"nonpaper": 0.4
+},
+{
+"book": "b3",
+"page": 482,
+"share": 0.1912,
+"nonpaper": 0.405
+},
+{
+"book": "b3",
+"page": 484,
+"share": 0.0461,
+"nonpaper": 0.364
+},
+{
+"book": "b3",
+"page": 485,
+"share": 0.1228,
+"nonpaper": 0.33
+},
+{
+"book": "b3",
+"page": 486,
+"share": 0.1751,
+"nonpaper": 0.482
+},
+{
+"book": "b3",
+"page": 487,
+"share": 0.3262,
+"nonpaper": 0.353
+},
+{
+"book": "b3",
+"page": 488,
+"share": 0.1181,
+"nonpaper": 0.428
+},
+{
+"book": "b3",
+"page": 489,
+"share": 0.0991,
+"nonpaper": 0.378
+},
+{
+"book": "b3",
+"page": 490,
+"share": 0.032,
+"nonpaper": 0.414
+},
+{
+"book": "b3",
+"page": 491,
+"share": 0.0849,
+"nonpaper": 0.2
+},
+{
+"book": "b3",
+"page": 492,
+"share": 0.1872,
+"nonpaper": 0.38
+},
+{
+"book": "b3",
+"page": 502,
+"share": 0.0939,
+"nonpaper": 0.218
+},
+{
+"book": "b3",
+"page": 503,
+"share": 0.1069,
+"nonpaper": 0.425
+},
+{
+"book": "b3",
+"page": 504,
+"share": 0.0432,
+"nonpaper": 0.377
+},
+{
+"book": "b3",
+"page": 506,
+"share": 0.2092,
+"nonpaper": 0.541
+},
+{
+"book": "b3",
+"page": 508,
+"share": 0.0431,
+"nonpaper": 0.366
+},
+{
+"book": "b3",
+"page": 510,
+"share": 0.0386,
+"nonpaper": 0.273
+},
+{
+"book": "b3",
+"page": 518,
+"share": 0.1204,
+"nonpaper": 0.416
+},
+{
+"book": "b3",
+"page": 523,
+"share": 0.101,
+"nonpaper": 0.324
+},
+{
+"book": "b3",
+"page": 525,
+"share": 0.1264,
+"nonpaper": 0.404
+},
+{
+"book": "b3",
+"page": 527,
+"share": 0.1635,
+"nonpaper": 0.325
+},
+{
+"book": "b3",
+"page": 531,
+"share": 0.1381,
+"nonpaper": 0.289
+},
+{
+"book": "b3",
+"page": 535,
+"share": 0.0759,
+"nonpaper": 0.291
+},
+{
+"book": "b3",
+"page": 539,
+"share": 0.3104,
+"nonpaper": 0.618
+},
+{
+"book": "b3",
+"page": 546,
+"share": 0.1364,
+"nonpaper": 0.331
+},
+{
+"book": "b3",
+"page": 547,
+"share": 0.1458,
+"nonpaper": 0.305
+},
+{
+"book": "b3",
+"page": 549,
+"share": 0.177,
+"nonpaper": 0.59
+},
+{
+"book": "b3",
+"page": 550,
+"share": 0.0373,
+"nonpaper": 0.301
+},
+{
+"book": "b3",
+"page": 552,
+"share": 0.039,
+"nonpaper": 0.339
+},
+{
+"book": "b3",
+"page": 553,
+"share": 0.0771,
+"nonpaper": 0.371
+},
+{
+"book": "b3",
+"page": 554,
+"share": 0.1676,
+"nonpaper": 0.269
+},
+{
+"book": "b3",
+"page": 558,
+"share": 0.0603,
+"nonpaper": 0.295
+},
+{
+"book": "b3",
+"page": 560,
+"share": 0.0359,
+"nonpaper": 0.365
+},
+{
+"book": "b3",
+"page": 561,
+"share": 0.0406,
+"nonpaper": 0.362
+},
+{
+"book": "b3",
+"page": 563,
+"share": 0.0608,
+"nonpaper": 0.355
+},
+{
+"book": "b3",
+"page": 564,
+"share": 0.1616,
+"nonpaper": 0.546
+},
+{
+"book": "b3",
+"page": 566,
+"share": 0.0814,
+"nonpaper": 0.345
+},
+{
+"book": "b3",
+"page": 568,
+"share": 0.072,
+"nonpaper": 0.454
+},
+{
+"book": "b3",
+"page": 569,
+"share": 0.1244,
+"nonpaper": 0.404
+},
+{
+"book": "b3",
+"page": 570,
+"share": 0.0335,
+"nonpaper": 0.301
+},
+{
+"book": "b3",
+"page": 571,
+"share": 0.0768,
+"nonpaper": 0.18
+},
+{
+"book": "b3",
+"page": 572,
+"share": 0.0411,
+"nonpaper": 0.345
+},
+{
+"book": "b3",
+"page": 577,
+"share": 0.2271,
+"nonpaper": 0.41
+},
+{
+"book": "b3",
+"page": 578,
+"share": 0.1585,
+"nonpaper": 0.345
+},
+{
+"book": "b3",
+"page": 579,
+"share": 0.0923,
+"nonpaper": 0.293
+},
+{
+"book": "b3",
+"page": 587,
+"share": 0.0434,
+"nonpaper": 0.3
+},
+{
+"book": "b3",
+"page": 588,
+"share": 0.0965,
+"nonpaper": 0.331
+},
+{
+"book": "b3",
+"page": 591,
+"share": 0.1047,
+"nonpaper": 0.307
+},
+{
+"book": "b3",
+"page": 597,
+"share": 0.2141,
+"nonpaper": 0.356
+},
+{
+"book": "b3",
+"page": 598,
+"share": 0.1177,
+"nonpaper": 0.471
+},
+{
+"book": "b3",
+"page": 603,
+"share": 0.1569,
+"nonpaper": 0.418
+},
+{
+"book": "b3",
+"page": 606,
+"share": 0.1869,
+"nonpaper": 0.289
+},
+{
+"book": "b3",
+"page": 607,
+"share": 0.2362,
+"nonpaper": 0.528
+},
+{
+"book": "b3",
+"page": 609,
+"share": 0.1495,
+"nonpaper": 0.36
+},
+{
+"book": "b3",
+"page": 610,
+"share": 0.1548,
+"nonpaper": 0.323
+},
+{
+"book": "b3",
+"page": 611,
+"share": 0.0621,
+"nonpaper": 0.268
+},
+{
+"book": "b3",
+"page": 612,
+"share": 0.0532,
+"nonpaper": 0.212
+},
+{
+"book": "b3",
+"page": 613,
+"share": 0.0963,
+"nonpaper": 0.502
+},
+{
+"book": "b3",
+"page": 614,
+"share": 0.0572,
+"nonpaper": 0.334
+},
+{
+"book": "b3",
+"page": 615,
+"share": 0.0688,
+"nonpaper": 0.244
+},
+{
+"book": "b3",
+"page": 616,
+"share": 0.1142,
+"nonpaper": 0.281
+},
+{
+"book": "b3",
+"page": 617,
+"share": 0.0787,
+"nonpaper": 0.334
+},
+{
+"book": "b3",
+"page": 618,
+"share": 0.3841,
+"nonpaper": 0.422
+},
+{
+"book": "b3",
+"page": 620,
+"share": 0.2253,
+"nonpaper": 0.479
+},
+{
+"book": "b3",
+"page": 623,
+"share": 0.2014,
+"nonpaper": 0.3
+},
+{
+"book": "b3",
+"page": 624,
+"share": 0.2192,
+"nonpaper": 0.326
+},
+{
+"book": "b3",
+"page": 625,
+"share": 0.0302,
+"nonpaper": 0.534
+},
+{
+"book": "b3",
+"page": 626,
+"share": 0.0424,
+"nonpaper": 0.309
+},
+{
+"book": "b3",
+"page": 628,
+"share": 0.0316,
+"nonpaper": 0.134
+},
+{
+"book": "b3",
+"page": 631,
+"share": 0.1749,
+"nonpaper": 0.332
+},
+{
+"book": "b3",
+"page": 632,
+"share": 0.0319,
+"nonpaper": 0.143
+},
+{
+"book": "b3",
+"page": 633,
+"share": 0.1362,
+"nonpaper": 0.313
+},
+{
+"book": "b3",
+"page": 635,
+"share": 0.2842,
+"nonpaper": 0.582
+},
+{
+"book": "b3",
+"page": 637,
+"share": 0.345,
+"nonpaper": 0.51
+},
+{
+"book": "b3",
+"page": 638,
+"share": 0.2045,
+"nonpaper": 0.337
+},
+{
+"book": "b3",
+"page": 639,
+"share": 0.5507,
+"nonpaper": 0.617
+},
+{
+"book": "b3",
+"page": 640,
+"share": 0.1695,
+"nonpaper": 0.346
+},
+{
+"book": "b3",
+"page": 641,
+"share": 0.1086,
+"nonpaper": 0.235
+},
+{
+"book": "b3",
+"page": 642,
+"share": 0.169,
+"nonpaper": 0.605
+},
+{
+"book": "b3",
+"page": 644,
+"share": 0.1893,
+"nonpaper": 0.377
+},
+{
+"book": "b3",
+"page": 645,
+"share": 0.05,
+"nonpaper": 0.342
+},
+{
+"book": "b3",
+"page": 647,
+"share": 0.1108,
+"nonpaper": 0.32
+},
+{
+"book": "b3",
+"page": 648,
+"share": 0.0512,
+"nonpaper": 0.22
+},
+{
+"book": "b3",
+"page": 649,
+"share": 0.1828,
+"nonpaper": 0.419
+},
+{
+"book": "b3",
+"page": 650,
+"share": 0.4314,
+"nonpaper": 0.552
+},
+{
+"book": "b3",
+"page": 655,
+"share": 0.0435,
+"nonpaper": 0.267
+},
+{
+"book": "b3",
+"page": 656,
+"share": 0.3035,
+"nonpaper": 0.405
+},
+{
+"book": "b3",
+"page": 657,
+"share": 0.1018,
+"nonpaper": 0.497
+},
+{
+"book": "b3",
+"page": 659,
+"share": 0.0696,
+"nonpaper": 0.332
+},
+{
+"book": "b3",
+"page": 663,
+"share": 0.275,
+"nonpaper": 0.585
+},
+{
+"book": "b3",
+"page": 664,
+"share": 0.1342,
+"nonpaper": 0.295
+},
+{
+"book": "b3",
+"page": 665,
+"share": 0.1031,
+"nonpaper": 0.607
+},
+{
+"book": "b3",
+"page": 666,
+"share": 0.1006,
+"nonpaper": 0.649
+},
+{
+"book": "b3",
+"page": 667,
+"share": 0.1074,
+"nonpaper": 0.554
+},
+{
+"book": "b3",
+"page": 669,
+"share": 0.1521,
+"nonpaper": 0.217
+},
+{
+"book": "b3",
+"page": 673,
+"share": 0.0639,
+"nonpaper": 0.423
+},
+{
+"book": "b3",
+"page": 677,
+"share": 0.0591,
+"nonpaper": 0.354
+},
+{
+"book": "b3",
+"page": 680,
+"share": 0.0424,
+"nonpaper": 0.272
+},
+{
+"book": "b3",
+"page": 682,
+"share": 0.0435,
+"nonpaper": 0.32
+},
+{
+"book": "b3",
+"page": 683,
+"share": 0.0954,
+"nonpaper": 0.391
+},
+{
+"book": "b3",
+"page": 687,
+"share": 0.0894,
+"nonpaper": 0.318
+},
+{
+"book": "b3",
+"page": 688,
+"share": 0.0495,
+"nonpaper": 0.426
+},
+{
+"book": "b3",
+"page": 714,
+"share": 0.9351,
+"nonpaper": 0.985
+},
+{
+"book": "b4",
+"page": 1,
+"share": 0.9607,
+"nonpaper": 1.0
+},
+{
+"book": "b4",
+"page": 21,
+"share": 0.0525,
+"nonpaper": 0.075
+},
+{
+"book": "b4",
+"page": 27,
+"share": 0.1174,
+"nonpaper": 0.24
+},
+{
+"book": "b4",
+"page": 28,
+"share": 0.0348,
+"nonpaper": 0.191
+},
+{
+"book": "b4",
+"page": 52,
+"share": 0.0898,
+"nonpaper": 0.399
+},
+{
+"book": "b4",
+"page": 53,
+"share": 0.0422,
+"nonpaper": 0.225
+},
+{
+"book": "b4",
+"page": 56,
+"share": 0.0463,
+"nonpaper": 0.365
+},
+{
+"book": "b4",
+"page": 58,
+"share": 0.5053,
+"nonpaper": 0.622
+},
+{
+"book": "b4",
+"page": 59,
+"share": 0.1404,
+"nonpaper": 0.46
+},
+{
+"book": "b4",
+"page": 61,
+"share": 0.241,
+"nonpaper": 0.569
+},
+{
+"book": "b4",
+"page": 62,
+"share": 0.0571,
+"nonpaper": 0.389
+},
+{
+"book": "b4",
+"page": 63,
+"share": 0.1494,
+"nonpaper": 0.65
+},
+{
+"book": "b4",
+"page": 64,
+"share": 0.0626,
+"nonpaper": 0.214
+},
+{
+"book": "b4",
+"page": 66,
+"share": 0.1267,
+"nonpaper": 0.206
+},
+{
+"book": "b4",
+"page": 70,
+"share": 0.1468,
+"nonpaper": 0.34
+},
+{
+"book": "b4",
+"page": 71,
+"share": 0.0696,
+"nonpaper": 0.353
+},
+{
+"book": "b4",
+"page": 74,
+"share": 0.0352,
+"nonpaper": 0.16
+},
+{
+"book": "b4",
+"page": 75,
+"share": 0.1684,
+"nonpaper": 0.291
+},
+{
+"book": "b4",
+"page": 82,
+"share": 0.0802,
+"nonpaper": 0.239
+},
+{
+"book": "b4",
+"page": 87,
+"share": 0.592,
+"nonpaper": 0.655
+},
+{
+"book": "b4",
+"page": 100,
+"share": 0.1119,
+"nonpaper": 0.455
+},
+{
+"book": "b4",
+"page": 105,
+"share": 0.138,
+"nonpaper": 0.463
+},
+{
+"book": "b4",
+"page": 106,
+"share": 0.0508,
+"nonpaper": 0.554
+},
+{
+"book": "b4",
+"page": 110,
+"share": 0.1494,
+"nonpaper": 0.639
+},
+{
+"book": "b4",
+"page": 111,
+"share": 0.0525,
+"nonpaper": 0.51
+},
+{
+"book": "b4",
+"page": 120,
+"share": 0.1398,
+"nonpaper": 0.325
+},
+{
+"book": "b4",
+"page": 122,
+"share": 0.1862,
+"nonpaper": 0.233
+},
+{
+"book": "b4",
+"page": 123,
+"share": 0.1766,
+"nonpaper": 0.445
+},
+{
+"book": "b4",
+"page": 125,
+"share": 0.1156,
+"nonpaper": 0.453
+},
+{
+"book": "b4",
+"page": 126,
+"share": 0.0564,
+"nonpaper": 0.294
+},
+{
+"book": "b4",
+"page": 127,
+"share": 0.2162,
+"nonpaper": 0.464
+},
+{
+"book": "b4",
+"page": 133,
+"share": 0.1805,
+"nonpaper": 0.444
+},
+{
+"book": "b4",
+"page": 134,
+"share": 0.1395,
+"nonpaper": 0.292
+},
+{
+"book": "b4",
+"page": 135,
+"share": 0.1599,
+"nonpaper": 0.312
+},
+{
+"book": "b4",
+"page": 138,
+"share": 0.0356,
+"nonpaper": 0.416
+},
+{
+"book": "b4",
+"page": 139,
+"share": 0.0381,
+"nonpaper": 0.239
+},
+{
+"book": "b4",
+"page": 140,
+"share": 0.0701,
+"nonpaper": 0.407
+},
+{
+"book": "b4",
+"page": 141,
+"share": 0.137,
+"nonpaper": 0.496
+},
+{
+"book": "b4",
+"page": 144,
+"share": 0.1293,
+"nonpaper": 0.366
+},
+{
+"book": "b4",
+"page": 145,
+"share": 0.1055,
+"nonpaper": 0.639
+},
+{
+"book": "b4",
+"page": 147,
+"share": 0.0469,
+"nonpaper": 0.491
+},
+{
+"book": "b4",
+"page": 148,
+"share": 0.134,
+"nonpaper": 0.369
+},
+{
+"book": "b4",
+"page": 149,
+"share": 0.1014,
+"nonpaper": 0.362
+},
+{
+"book": "b4",
+"page": 152,
+"share": 0.0692,
+"nonpaper": 0.307
+},
+{
+"book": "b4",
+"page": 167,
+"share": 0.2355,
+"nonpaper": 0.607
+},
+{
+"book": "b4",
+"page": 175,
+"share": 0.1489,
+"nonpaper": 0.477
+},
+{
+"book": "b4",
+"page": 178,
+"share": 0.0497,
+"nonpaper": 0.204
+},
+{
+"book": "b4",
+"page": 179,
+"share": 0.0472,
+"nonpaper": 0.39
+},
+{
+"book": "b4",
+"page": 181,
+"share": 0.3846,
+"nonpaper": 0.642
+},
+{
+"book": "b4",
+"page": 182,
+"share": 0.1712,
+"nonpaper": 0.441
+},
+{
+"book": "b4",
+"page": 183,
+"share": 0.0532,
+"nonpaper": 0.409
+},
+{
+"book": "b4",
+"page": 184,
+"share": 0.0927,
+"nonpaper": 0.372
+},
+{
+"book": "b4",
+"page": 185,
+"share": 0.3527,
+"nonpaper": 0.419
+},
+{
+"book": "b4",
+"page": 186,
+"share": 0.1598,
+"nonpaper": 0.464
+},
+{
+"book": "b4",
+"page": 187,
+"share": 0.5448,
+"nonpaper": 0.585
+},
+{
+"book": "b4",
+"page": 188,
+"share": 0.0563,
+"nonpaper": 0.474
+},
+{
+"book": "b4",
+"page": 189,
+"share": 0.0457,
+"nonpaper": 0.389
+},
+{
+"book": "b4",
+"page": 190,
+"share": 0.3324,
+"nonpaper": 0.555
+},
+{
+"book": "b4",
+"page": 191,
+"share": 0.3272,
+"nonpaper": 0.563
+},
+{
+"book": "b4",
+"page": 192,
+"share": 0.1048,
+"nonpaper": 0.367
+},
+{
+"book": "b4",
+"page": 194,
+"share": 0.2368,
+"nonpaper": 0.328
+},
+{
+"book": "b4",
+"page": 195,
+"share": 0.1506,
+"nonpaper": 0.27
+},
+{
+"book": "b4",
+"page": 196,
+"share": 0.1594,
+"nonpaper": 0.385
+},
+{
+"book": "b4",
+"page": 197,
+"share": 0.1699,
+"nonpaper": 0.563
+},
+{
+"book": "b4",
+"page": 198,
+"share": 0.1816,
+"nonpaper": 0.357
+},
+{
+"book": "b4",
+"page": 199,
+"share": 0.041,
+"nonpaper": 0.278
+},
+{
+"book": "b4",
+"page": 200,
+"share": 0.152,
+"nonpaper": 0.345
+},
+{
+"book": "b4",
+"page": 201,
+"share": 0.3902,
+"nonpaper": 0.529
+},
+{
+"book": "b4",
+"page": 202,
+"share": 0.0872,
+"nonpaper": 0.457
+},
+{
+"book": "b4",
+"page": 203,
+"share": 0.1864,
+"nonpaper": 0.541
+},
+{
+"book": "b4",
+"page": 204,
+"share": 0.1103,
+"nonpaper": 0.239
+},
+{
+"book": "b4",
+"page": 205,
+"share": 0.226,
+"nonpaper": 0.403
+},
+{
+"book": "b4",
+"page": 206,
+"share": 0.1034,
+"nonpaper": 0.378
+},
+{
+"book": "b4",
+"page": 207,
+"share": 0.1014,
+"nonpaper": 0.332
+},
+{
+"book": "b4",
+"page": 208,
+"share": 0.0757,
+"nonpaper": 0.345
+},
+{
+"book": "b4",
+"page": 209,
+"share": 0.3478,
+"nonpaper": 0.554
+},
+{
+"book": "b4",
+"page": 210,
+"share": 0.2242,
+"nonpaper": 0.31
+},
+{
+"book": "b4",
+"page": 211,
+"share": 0.1577,
+"nonpaper": 0.441
+},
+{
+"book": "b4",
+"page": 213,
+"share": 0.164,
+"nonpaper": 0.632
+},
+{
+"book": "b4",
+"page": 214,
+"share": 0.3192,
+"nonpaper": 0.403
+},
+{
+"book": "b4",
+"page": 215,
+"share": 0.3243,
+"nonpaper": 0.486
+},
+{
+"book": "b4",
+"page": 217,
+"share": 0.4371,
+"nonpaper": 0.618
+},
+{
+"book": "b4",
+"page": 218,
+"share": 0.1369,
+"nonpaper": 0.343
+},
+{
+"book": "b4",
+"page": 219,
+"share": 0.0666,
+"nonpaper": 0.351
+},
+{
+"book": "b4",
+"page": 220,
+"share": 0.1599,
+"nonpaper": 0.327
+},
+{
+"book": "b4",
+"page": 221,
+"share": 0.0564,
+"nonpaper": 0.269
+},
+{
+"book": "b4",
+"page": 222,
+"share": 0.2407,
+"nonpaper": 0.398
+},
+{
+"book": "b4",
+"page": 223,
+"share": 0.5458,
+"nonpaper": 0.601
+},
+{
+"book": "b4",
+"page": 224,
+"share": 0.209,
+"nonpaper": 0.431
+},
+{
+"book": "b4",
+"page": 225,
+"share": 0.05,
+"nonpaper": 0.646
+},
+{
+"book": "b4",
+"page": 226,
+"share": 0.136,
+"nonpaper": 0.318
+},
+{
+"book": "b4",
+"page": 227,
+"share": 0.3532,
+"nonpaper": 0.6
+},
+{
+"book": "b4",
+"page": 228,
+"share": 0.1456,
+"nonpaper": 0.471
+},
+{
+"book": "b4",
+"page": 229,
+"share": 0.2844,
+"nonpaper": 0.676
+},
+{
+"book": "b4",
+"page": 231,
+"share": 0.2938,
+"nonpaper": 0.551
+},
+{
+"book": "b4",
+"page": 232,
+"share": 0.2716,
+"nonpaper": 0.512
+},
+{
+"book": "b4",
+"page": 233,
+"share": 0.2707,
+"nonpaper": 0.418
+},
+{
+"book": "b4",
+"page": 234,
+"share": 0.0932,
+"nonpaper": 0.452
+},
+{
+"book": "b4",
+"page": 236,
+"share": 0.1741,
+"nonpaper": 0.425
+},
+{
+"book": "b4",
+"page": 238,
+"share": 0.0344,
+"nonpaper": 0.23
+},
+{
+"book": "b4",
+"page": 239,
+"share": 0.3795,
+"nonpaper": 0.57
+},
+{
+"book": "b4",
+"page": 240,
+"share": 0.042,
+"nonpaper": 0.307
+},
+{
+"book": "b4",
+"page": 241,
+"share": 0.2147,
+"nonpaper": 0.481
+},
+{
+"book": "b4",
+"page": 242,
+"share": 0.2143,
+"nonpaper": 0.386
+},
+{
+"book": "b4",
+"page": 243,
+"share": 0.2971,
+"nonpaper": 0.653
+},
+{
+"book": "b4",
+"page": 244,
+"share": 0.0702,
+"nonpaper": 0.34
+},
+{
+"book": "b4",
+"page": 245,
+"share": 0.2615,
+"nonpaper": 0.458
+},
+{
+"book": "b4",
+"page": 246,
+"share": 0.1289,
+"nonpaper": 0.331
+},
+{
+"book": "b4",
+"page": 247,
+"share": 0.1365,
+"nonpaper": 0.412
+},
+{
+"book": "b4",
+"page": 248,
+"share": 0.1056,
+"nonpaper": 0.275
+},
+{
+"book": "b4",
+"page": 249,
+"share": 0.3141,
+"nonpaper": 0.437
+},
+{
+"book": "b4",
+"page": 251,
+"share": 0.1474,
+"nonpaper": 0.328
+},
+{
+"book": "b4",
+"page": 252,
+"share": 0.0502,
+"nonpaper": 0.186
+},
+{
+"book": "b4",
+"page": 255,
+"share": 0.1811,
+"nonpaper": 0.656
+},
+{
+"book": "b4",
+"page": 263,
+"share": 0.3593,
+"nonpaper": 0.58
+},
+{
+"book": "b4",
+"page": 264,
+"share": 0.3421,
+"nonpaper": 0.599
+},
+{
+"book": "b4",
+"page": 265,
+"share": 0.0763,
+"nonpaper": 0.383
+},
+{
+"book": "b4",
+"page": 268,
+"share": 0.2843,
+"nonpaper": 0.361
+},
+{
+"book": "b4",
+"page": 275,
+"share": 0.0703,
+"nonpaper": 0.346
+},
+{
+"book": "b4",
+"page": 276,
+"share": 0.0657,
+"nonpaper": 0.346
+},
+{
+"book": "b4",
+"page": 299,
+"share": 0.0501,
+"nonpaper": 0.461
+},
+{
+"book": "b4",
+"page": 300,
+"share": 0.0559,
+"nonpaper": 0.193
+},
+{
+"book": "b4",
+"page": 301,
+"share": 0.0302,
+"nonpaper": 0.287
+},
+{
+"book": "b4",
+"page": 302,
+"share": 0.1326,
+"nonpaper": 0.366
+},
+{
+"book": "b4",
+"page": 304,
+"share": 0.0381,
+"nonpaper": 0.369
+},
+{
+"book": "b4",
+"page": 305,
+"share": 0.1309,
+"nonpaper": 0.44
+},
+{
+"book": "b4",
+"page": 307,
+"share": 0.1666,
+"nonpaper": 0.466
+},
+{
+"book": "b4",
+"page": 308,
+"share": 0.41,
+"nonpaper": 0.613
+},
+{
+"book": "b4",
+"page": 309,
+"share": 0.2081,
+"nonpaper": 0.499
+},
+{
+"book": "b4",
+"page": 310,
+"share": 0.1424,
+"nonpaper": 0.703
+},
+{
+"book": "b4",
+"page": 311,
+"share": 0.1074,
+"nonpaper": 0.372
+},
+{
+"book": "b4",
+"page": 312,
+"share": 0.2676,
+"nonpaper": 0.443
+},
+{
+"book": "b4",
+"page": 313,
+"share": 0.4225,
+"nonpaper": 0.653
+},
+{
+"book": "b4",
+"page": 315,
+"share": 0.0511,
+"nonpaper": 0.326
+},
+{
+"book": "b4",
+"page": 326,
+"share": 0.1555,
+"nonpaper": 0.338
+},
+{
+"book": "b4",
+"page": 328,
+"share": 0.1448,
+"nonpaper": 0.285
+},
+{
+"book": "b4",
+"page": 330,
+"share": 0.143,
+"nonpaper": 0.239
+},
+{
+"book": "b4",
+"page": 335,
+"share": 0.108,
+"nonpaper": 0.36
+},
+{
+"book": "b4",
+"page": 379,
+"share": 0.037,
+"nonpaper": 0.534
+},
+{
+"book": "b4",
+"page": 380,
+"share": 0.9175,
+"nonpaper": 0.987
+}
+]
